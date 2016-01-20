@@ -1,4 +1,4 @@
-### golang installation on centos
+## golang installation on centos
 
 > you need to be root or do this with sudo
 
