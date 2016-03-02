@@ -47,7 +47,9 @@
 ## 3) Writing Angular components with wires to the REST API
 
 # Not yet defined, but planned
-- Introducing [Docker](https://www.docker.com/) (Where "It works on my computer ends")
+- Introducing [Docker](https://www.docker.com/) (Where "It works on my computer" ends)
+- Hands-on bootstrap 3 (http://getbootstrap.com/)
+- What is [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) ?
 - Using [Swagger](http://swagger.io/)
 - Javascript introduction (ES6)
 - Javascript tips and tricks
