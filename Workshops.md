@@ -37,6 +37,7 @@
 ### What will be covered?
 - Concept of Agile
 - What are epics in agile and why we need them?
+- Stand Ups
 - Practice of planning poker and sprint planning on the real project
 - Using git flow for the real user stories
 - Building first angular components and sticking them together
