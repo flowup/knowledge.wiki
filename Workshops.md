@@ -47,6 +47,7 @@
 ## 3) Writing Angular components with wires to the REST API
 
 # Not yet defined, but planned
+- Introducing [Docker](https://www.docker.com/) (Where "It works on my computer ends")
 - Using [Swagger](http://swagger.io/)
 - Javascript introduction (ES6)
 - Javascript tips and tricks
