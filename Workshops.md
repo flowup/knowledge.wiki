@@ -31,7 +31,7 @@
 
 ### Prerequisites
 - Base knowledge of the Scrum (stories, release, sprinting, planning poker)
-- Git flow theory based on the previous workshop
+- [Git flow](http://danielkummer.github.io/git-flow-cheatsheet/) theory based on the previous workshop
 - [Angular architecture](https://angular.io/docs/ts/latest/guide/architecture.html) basics
 
 ### What will be covered?
@@ -51,6 +51,7 @@
 - Hands-on bootstrap 3 (http://getbootstrap.com/)
 - What is [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) ?
 - Using [Swagger](http://swagger.io/)
+- Using [Gulp](http://gulpjs.com/)
 - Javascript introduction (ES6)
 - Javascript tips and tricks
 - Typescript introduction (built on the Javascript introduction)
