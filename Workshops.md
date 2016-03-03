@@ -76,3 +76,15 @@
 
 ### Resources
 - [Gulp](http://gulpjs.com/) official documentation
+
+## x) Introduction to Agile development
+
+### What will be covered?
+
+### Resources
+
+## x) Scrum
+
+### What will be covered?
+
+### Resources
