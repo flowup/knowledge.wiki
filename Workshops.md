@@ -1,5 +1,6 @@
 > When talking about Angular, we mean the new Angular 2, located on [angular.io](https://angular.io/) website.
-> When talking about javascript, we mean the ES6 standard. [Feature list](https://github.com/lukehoban/es6features)
+> When talking about javascript, we mean the ES6 standard. [Feature list](https://github.com/lukehoban/es6features).
+> If no prerequisites are mentioned, there are simply no prerequisites :) .
 
 ## 1) Introduction
 
@@ -51,8 +52,27 @@
 - Hands-on bootstrap 3 (http://getbootstrap.com/)
 - What is [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) ?
 - Using [Swagger](http://swagger.io/)
-- Using [Gulp](http://gulpjs.com/)
 - Javascript introduction (ES6)
 - Javascript tips and tricks
 - Typescript introduction (built on the Javascript introduction)
 - Deep dive into the [Sass](http://sass-lang.com/)
+
+## x) Working with [Gulp](http://gulpjs.com/)
+
+### Prerequisites
+- Installed [Nodejs > 5.6.0](https://nodejs.org/en/)
+- Basics of Javascript (Typescript is welcome)
+
+### What will be covered?
+- Theory
+  - What is gulp and why we need it?
+  - What are pipes?
+  - Diving into gulp tasks
+  - Standard gulp methods (source, destination, watch)
+- Hands-on
+  - Building a Typescript, Sass project with vendor libraries
+  - Watching for changes in the project
+  - Distributing the minimal project (generating `dist` folder)
+
+### Resources
+- [Gulp](http://gulpjs.com/) official documentation
