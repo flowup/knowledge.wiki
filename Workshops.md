@@ -84,3 +84,15 @@
 - What is Scrum?
 
 ### Resources
+
+## x) Material design introduction
+
+### What will be covered?
+- What is material design?
+- MD surface
+- Content and animation
+- Icons and colors
+- Universal UI design
+
+### Resources
+- [Material design](https://goo.gl/06wzEi) official documentation
