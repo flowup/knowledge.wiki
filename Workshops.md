@@ -85,7 +85,7 @@
 
 ### Resources
 
-## x) Material design introduction
+## x) [Material design](https://goo.gl/06wzEi) introduction
 
 ### What will be covered?
 - What is material design?
