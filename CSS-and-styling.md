@@ -1,1 +1,2 @@
 ![css_cheatsheet](https://i2.wp.com/codingsec.net/wp-content/uploads/2016/04/css-cheat-sheet-0-e1459874948392.png)
+![css_cheatsheet2](https://i0.wp.com/codingsec.net/wp-content/uploads/2016/04/css-cheat-sheet-1.png?w=2480&ssl=1)
