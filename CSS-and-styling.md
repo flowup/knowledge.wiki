@@ -6,6 +6,8 @@
 
 ## CSS best practice guide
 
+[css guide](https://github.com/grvcoelho/css)
+
 
 ## CSS cheat sheets
 ![css_cheatsheet](https://i2.wp.com/codingsec.net/wp-content/uploads/2016/04/css-cheat-sheet-0-e1459874948392.png)
