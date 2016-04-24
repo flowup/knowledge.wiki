@@ -1,2 +1,7 @@
+## CSS best practice guide
+https://medium.com/@fat/mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06#.nw0z7fxga
+
+
+## CSS cheat sheets
 ![css_cheatsheet](https://i2.wp.com/codingsec.net/wp-content/uploads/2016/04/css-cheat-sheet-0-e1459874948392.png)
 ![css_cheatsheet2](https://i0.wp.com/codingsec.net/wp-content/uploads/2016/04/css-cheat-sheet-1.png?w=2480&ssl=1)
