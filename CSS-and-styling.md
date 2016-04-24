@@ -1,5 +1,10 @@
-## CSS best practice guide
+[https://github.com/sotayamashita/awesome-css](https://github.com/sotayamashita/awesome-css)
+
+## CSS large scale developing
+
 [Medium’s CSS is actually pretty f***ing good.](https://medium.com/@fat/mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06#.nw0z7fxga)
+
+## CSS best practice guide
 
 
 ## CSS cheat sheets
