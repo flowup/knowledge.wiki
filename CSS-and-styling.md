@@ -1,5 +1,5 @@
 ## CSS best practice guide
-https://medium.com/@fat/mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06#.nw0z7fxga
+[Medium’s CSS is actually pretty f***ing good.](https://medium.com/@fat/mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06#.nw0z7fxga)
 
 
 ## CSS cheat sheets
