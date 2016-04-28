@@ -96,3 +96,18 @@
 
 ### Resources
 - [Material design](https://goo.gl/06wzEi) official documentation
+
+# FlowUp knowledge base workshop
+
+ng2gen
+using ng2gen to generate components
+
+Emmet
+https://designshack.net/articles/css/7-awesome-emmet-html-time-saving-tips/
+http://www.sitepoint.com/faster-workflow-mastering-emmet-part-3/
+Cheat-sheet
+Syntax
+
+Plugins and stuff
+Atom
+pluginy "atom beautify"  "atom-typescript" "emmet" "linter"
