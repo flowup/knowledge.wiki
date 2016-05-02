@@ -4,7 +4,7 @@
 
 Everything is a singleton already. Let's see it with a few examples:
 
-```
+```ts
 class Service {}
 
 @Component({})
@@ -19,7 +19,7 @@ At this point Service is the same instance for the entire application. So if you
 
 Now, what if I want Service to be visible in just one component? So you use "providers"
 
-```
+```ts
 class Service {}
 
 @Component({})
@@ -44,7 +44,7 @@ With this Service is visible only to the component itself and its children and a
 
 Well, again, what if I want my main component have one instance and its children have another one? Very simple, you just override the instance by specifying providers in the children component.
 
-```
+```ts
 class Service {}
 
 @Component({ providers : [Service] }) // Override parent's Service instance
