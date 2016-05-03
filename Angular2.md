@@ -1,6 +1,11 @@
 # Services and injections
 
-[Angular 2 Services Singleton confusion](https://groups.google.com/forum/#!topic/angular/Sh-iKbW4RWs)
+[origonal source Angular 2 Services Singleton confusion](https://groups.google.com/forum/#!topic/angular/Sh-iKbW4RWs)
+
+### tl;dr
+Singleton is by default. Every child has same singleton as the parent. It means that if if you want factory you need to add provider for every component (child) that wants its own factory.
+
+## Longer explanation
 
 Everything is a singleton already. Let's see it with a few examples:
 
