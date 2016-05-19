@@ -1,4 +1,12 @@
-## golang installation on centos
+## Editor extensions
+
+**VSCode**
+- https://github.com/Microsoft/vscode-go
+
+**IntelliJ Idea**
+- https://github.com/go-lang-plugin-org/go-lang-idea-plugin
+
+## Golang installation on centos
 
 > you need to be root or do this with sudo
 
