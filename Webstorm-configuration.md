@@ -18,6 +18,7 @@
   </option>
   <option name="RIGHT_MARGIN" value="140" />
   <TypeScriptCodeStyleSettings>
+    <option name="SPACE_AFTER_TYPE_COLON" value="true" />
     <option name="SPACES_WITHIN_IMPORTS" value="true" />
   </TypeScriptCodeStyleSettings>
   <XML>
