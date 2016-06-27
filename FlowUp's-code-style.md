@@ -88,7 +88,7 @@
 </code_scheme>
 ```
 
-#### 2) Open Webstorm
+#### 2) Open Webstorm/Idea
 
 **File**->**Settings**->**Editor**->**Code Style**->**Manage**->**Import**
 
