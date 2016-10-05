@@ -94,3 +94,6 @@
 **File**->**Settings**->**Editor**->**Code Style**->**Manage**->**Import**
 
 Navigate to the previously saved file
+
+
+Please check if  `Settings -> Editor -> Code Style -> Typescript` tab `Other` at the end item `Generated code` is set `Quote marks` to `Single quote`
