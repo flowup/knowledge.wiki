@@ -17,8 +17,9 @@
     </value>
   </option>
   <option name="RIGHT_MARGIN" value="140" />
+  <option name="HTML_KEEP_WHITESPACES_INSIDE" value="pre,textarea" />
   <TypeScriptCodeStyleSettings>
-    <option name="SPACE_AFTER_TYPE_COLON" value="true" />
+    <option name="USE_DOUBLE_QUOTES" value="false" />
     <option name="SPACES_WITHIN_IMPORTS" value="true" />
   </TypeScriptCodeStyleSettings>
   <XML>
