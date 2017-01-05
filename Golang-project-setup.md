@@ -107,3 +107,20 @@ This step can be executed every time you want to start developing the project. I
 ```bash
 $ make dev
 ```
+
+### Installing libraries
+
+Libraries can be installed via docker by using the `lib` command. The library link will be passed directly into `glide get`.
+
+```bash
+$ # e.g. install the Echo framework
+$ make lib LIB=github.com/labstack/echo
+```
+
+### Building docker images
+
+Docker images for development should be automatically built. However, if you change `Dockerfile`, you need to manually rebuild the images.
+
+```bash
+$ make build
+```
