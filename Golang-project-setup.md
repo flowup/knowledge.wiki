@@ -1,4 +1,4 @@
-## Orchestration
+## Initialization
 
 ### Makefile
 
@@ -58,7 +58,7 @@ services:
     volumes:
      - .:${PROJECT_PATH}:Z
     working_dir: ${PROJECT_PATH}
-    command: bash -c "glide install &&"
+    command: bash -c "glide install && go install ${CMD_GOPATH} && ${PROJECT_CMD_NAME}"
     ports:
       - 3000:3000
       - 3001:3001
@@ -86,4 +86,24 @@ services:
      - POSTGRES_PASSWORD=goo
     ports:
      - 5432:5432
+```
+
+## Orchestration
+
+### Initializing the project
+
+This step should only be done once, when the project is created.
+
+```bash
+$ make init
+```
+
+### Development mode
+
+This step can be executed every time you want to start developing the project. It automatically starts tests and re-execution when a file is saved.
+
+> This is future feature. The project is only executed for now.
+
+```bash
+$ make dev
 ```
