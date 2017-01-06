@@ -68,6 +68,7 @@ services:
     ports:
       - 3000:3000
       - 3001:3001
+      - 8080:8080
     links:
      - dev_db
   test-dev:
