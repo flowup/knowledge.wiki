@@ -31,6 +31,10 @@ clean:
 	docker-compose down
 ```
 
+#### 🐞  Error: Missing separator. Stop.
+
+Makefile only supports tabs, not spaces. When this error occurs, use your IDE to convert indent from spaces to tabs.
+
 ### Dockerfile
 
 ```dockerfile
