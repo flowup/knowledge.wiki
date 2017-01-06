@@ -130,6 +130,7 @@ Docker images for development should be automatically built. However, if you cha
 
 ```bash
 $ make build
+```
 
 ### Stopping the project after the development
 
