@@ -23,6 +23,12 @@ dev:
 
 lib:
 	docker-compose up -d empty && docker exec ${ESCAPED_PROJECT_NAME}_empty_1 glide get --non-interactive $(LIB) && docker-compose stop empty
+
+stop:
+	docker-compose stop
+
+clean:
+	docker-compose down
 ```
 
 ### Dockerfile
@@ -123,4 +129,15 @@ Docker images for development should be automatically built. However, if you cha
 
 ```bash
 $ make build
+
+### Stopping the project after the development
+
+```bash
+$ make stop
+```
+
+### Cleaning the images created by the project
+
+```bash
+$ make clean
 ```
