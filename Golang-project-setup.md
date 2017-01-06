@@ -24,6 +24,9 @@ dev:
 lib:
 	docker-compose up -d empty && docker exec ${ESCAPED_PROJECT_NAME}_empty_1 glide get --non-interactive $(LIB) && docker-compose stop empty
 
+attach:
+	docker-compose up -d empty && docker exec -it ${ESCAPED_PROJECT_NAME}_empty_1 /bin/bash && docker-compose stop empty
+
 stop:
 	docker-compose stop
 
