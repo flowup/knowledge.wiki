@@ -2,6 +2,8 @@
 
 All projects in Golang will use Docker as a development and production environments. There is a public FlowUp docker image (our own) which we use to develop. This image will be downloaded only once for all project operations. In case you need to extend the image, please talk to us first.
 
+The image can be found [here](https://hub.docker.com/r/flowup/godev/).
+
 ### Makefile
 
 ```makefile
