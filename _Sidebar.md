@@ -1,7 +1,7 @@
 - Project setup
   - [Golang](https://github.com/flowup/knowledge/wiki/Golang-project-setup)
 
-- Angular2 lib references
+- Angular2 references
   - [Tether](https://github.com/flowup/knowledge/wiki/Tether)
 
 - [Editorconfig](https://github.com/flowup/knowledge/wiki/Editorconfig)
