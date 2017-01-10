@@ -6,6 +6,7 @@
 
 - Golang references
   - [Echo](https://github.com/flowup/knowledge/wiki/Iris)
+  - [Testing](https://github.com/flowup/knowledge/wiki/Golang-Testing)
 
 - Web references
   - [CSS](https://github.com/flowup/knowledge/wiki/CSS-and-styling)
