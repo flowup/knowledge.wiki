@@ -1,8 +1,12 @@
 - Angular2
+  - [Project Orchestration](https://github.com/flowup/knowledge/wiki/Angular-Project-Orchestration)
+  - [RxJS](https://github.com/flowup/knowledge/wiki/RxJS)
+  - [NgRx Store](https://github.com/flowup/knowledge/wiki/NgRx-Store)
+  - [Moment.js](https://github.com/flowup/knowledge/wiki/Moment.js)
   - [Tether](https://github.com/flowup/knowledge/wiki/Tether)
 
 - Golang
-  - [Project Setup](https://github.com/flowup/knowledge/wiki/Golang-project-setup)
+  - [Project Orchestration](https://github.com/flowup/knowledge/wiki/Golang-Project-Orchestration)
   - [Echo](https://github.com/flowup/knowledge/wiki/Iris)
   - [Testing](https://github.com/flowup/knowledge/wiki/Golang-Testing)
 
