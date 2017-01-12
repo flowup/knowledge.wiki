@@ -1,10 +1,8 @@
-- Project setup
-  - [Golang](https://github.com/flowup/knowledge/wiki/Golang-project-setup)
-
-- Angular2 references
+- Angular2
   - [Tether](https://github.com/flowup/knowledge/wiki/Tether)
 
-- Golang references
+- Golang
+  - [Project Setup](https://github.com/flowup/knowledge/wiki/Golang-project-setup)
   - [Echo](https://github.com/flowup/knowledge/wiki/Iris)
   - [Testing](https://github.com/flowup/knowledge/wiki/Golang-Testing)
 
