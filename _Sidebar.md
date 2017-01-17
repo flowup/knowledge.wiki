@@ -11,6 +11,9 @@
   - [Concurrency](https://github.com/flowup/knowledge/wiki/Golang-concurrency)
   - [Testing](https://github.com/flowup/knowledge/wiki/Golang-Testing)
 
+- Deployment
+  - [AWS Lambda](http://apex.run/)
+
 - Web references
   - [CSS](https://github.com/flowup/knowledge/wiki/CSS-and-styling)
   - [HTML](https://github.com/flowup/knowledge/wiki/HTML)
