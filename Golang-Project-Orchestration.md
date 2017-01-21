@@ -106,6 +106,27 @@ services:
      - 5432:5432
 ```
 
+### CI configuration for OS projects: .travis.yml
+
+This file will automatically test against 3 major Golang releases. It will also support Glide vendoring and create coverage reports for Coveralls
+
+```
+language: go
+go:
+  - 1.6
+  - 1.7.x
+  - master
+install:
+  - go get -v github.com/Masterminds/glide
+  - cd $GOPATH/src/github.com/Masterminds/glide && git checkout f0314e471b505236db53f6bf114ca44d0e1b2989 && go install && cd -
+  - glide install
+  - go get golang.org/x/tools/cmd/cover
+  - go get github.com/mattn/goveralls
+script:
+  - go test -v -covermode=count -coverprofile=coverage.out
+  - $HOME/gopath/bin/goveralls -coverprofile=coverage.out -service=travis-ci -repotoken $COVERALLS_TOKEN
+```
+
 ## Orchestration
 
 ### Initializing the project
