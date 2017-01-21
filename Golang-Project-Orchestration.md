@@ -110,7 +110,7 @@ services:
 
 This file will automatically test against 3 major Golang releases. It will also support Glide vendoring and create coverage reports for Coveralls
 
-```
+```yml
 language: go
 go:
   - 1.6
