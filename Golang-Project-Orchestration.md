@@ -175,3 +175,20 @@ $ make stop
 ```bash
 $ make clean
 ```
+
+### Deploying project to server
+Build all services:
+```bash
+$ make prod
+```
+Save image for each service into folder `prod`, push these images and configs to remote server(rsync/scp), and then load images to docker on remote server:
+```bash
+$ docker save -o filename organization/project:latest
+$ rsync -a --progress prod user@server:/home/pathtoproject/.
+$ docker load -i filename
+```
+After loading images, you can restart docker-compose:
+```bash
+$ docker-compose down
+$ docker-compose up
+```
