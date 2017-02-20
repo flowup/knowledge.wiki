@@ -177,18 +177,7 @@ $ make clean
 ```
 
 ### Deploying project to server
-Build all services:
+Command below builds all services and pushes images of them to docker registry defined in makefile. Then production docker-compose and nginx configuration is pushed to folder ~/prod of server. Old docker-compose is stopped, new images are pulled and new docker-compose is started.
 ```bash
-$ make prod
-```
-Save image for each service into folder `prod`, push these images and configs to remote server(rsync/scp), and then load images to docker on remote server:
-```bash
-$ docker save -o filename organization/project:latest
-$ rsync -a --progress prod user@server:/home/pathtoproject/.
-$ docker load -i filename
-```
-After loading images, you can restart docker-compose:
-```bash
-$ docker-compose down
-$ docker-compose up
+$ make deploy SSH_KEY=path_to_key SSH_CREDENTIALS=user@server
 ```
