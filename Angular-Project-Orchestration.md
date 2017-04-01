@@ -1,4 +1,13 @@
-## Creating new Angular project (or sandbox)
+# Creating new Angular project (or sandbox)
+
+## Generate project
+ - When creating new project always use the Angular CLI tool (`ng`)
+   - if already installed verify that it is in version **^1.0.0** with `ng -v`, reinstall it if at old version [guide here](https://github.com/angular/angular-cli#updating-angular-cli)
+ - generate new project with `ng new {{customer-project}} --style=scss --prefix={{prefix}}`
+    - `{{customer-project}}` is pair of customer name and project name, for example: `kvasar-permweb`, `kiwi-kapla` or `flowup-web`
+      - sometimes there needs to be added a frontend suffix like `customer-project-fe`
+    - `--style=scss` will set default style to SCSS
+    - `{{prefix}}` will represent application prefix, in most of the existing projects we have the default `app` prefix, however, the best prefix is something that will identify projects components *(name of the project or customer, alternatively combination of customer and project initials)*
 
 ### wercker.yml
 
