@@ -9,6 +9,8 @@
     - `--style=scss` will set default style to SCSS
     - `{{prefix}}` will represent application prefix, in most of the existing projects we have the default `app` prefix, however, the best prefix is something that will identify projects components *(name of the project or customer, alternatively combination of customer and project initials)*
 
+## Additonal useful files for project
+
 ### wercker.yml
 
 ```yml
@@ -18,7 +20,7 @@ build:
   steps:
     - script:
       name: install yarn
-      code: npm install -g yarn@0.17.9
+      code: npm install -g yarn@latest
     - script:
       name: report yarn version
       code: yarn --version
@@ -28,6 +30,9 @@ build:
     - script:
       name: install dependencies
       code: HOME=$YARN_CACHE yarn
+    - script:
+      name: check code quality
+      code: yarn lint
     - script:
       name: build
       code: yarn build:dev
