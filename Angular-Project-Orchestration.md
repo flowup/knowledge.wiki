@@ -268,9 +268,9 @@ __karma__.loaded = function(): any {
  - add compiler option to `tsconfig.json` in project's root
 ```json
   "compilerOptions": {
-    /* ... */
+      ...
     "noImplicitAny": true,
-    /* ... */
+      ...
   }
 ```
 
