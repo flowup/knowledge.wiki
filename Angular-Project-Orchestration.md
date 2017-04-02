@@ -137,7 +137,6 @@ deploy-s3:
     "no-access-missing-member": true,
     "no-arg": true,
     "no-bitwise": true,
-    "no-boolean-literal-compare": true,
     "no-conditional-assignment": true,
     "no-console": [
       true,
@@ -154,7 +153,6 @@ deploy-s3:
     "no-empty": true,
     "no-empty-interface": true,
     "no-eval": true,
-    "no-for-in-array": true,
     "no-inferrable-types": [true, "ignore-params"],
     "no-input-rename": true,
     "no-invalid-this": true,
@@ -172,7 +170,6 @@ deploy-s3:
     "no-string-throw": true,
     "no-switch-case-fall-through": true,
     "no-trailing-whitespace": true,
-    "no-unnecessary-callback-wrapper": true,
     "no-unnecessary-initializer": true,
     "no-unsafe-finally": true,
     "no-unused-expression": true,
@@ -195,7 +192,6 @@ deploy-s3:
       "single"
     ],
     "radix": true,
-    "return-undefined": true,
     "semicolon": [
       true,
       "always",
