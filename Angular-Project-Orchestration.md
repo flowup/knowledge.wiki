@@ -1,4 +1,5 @@
 # Creating new Angular project (or sandbox)
+ - **Important**: Please do not skip steps when creating a new Angular project
 
 ## Generate project
  - When creating new project always use the Angular CLI tool (`ng`)
@@ -9,7 +10,9 @@
     - `--style=scss` will set default style to SCSS
     - `{{prefix}}` will represent application prefix, in most of the existing projects we have the default `app` prefix, however, the best prefix is something that will identify projects components *(name of the project or customer, alternatively combination of customer and project initials)*
 
-## Additonal useful files for project
+## First steps after generating new project
+ - run `npm install @angular/language-service --save-dev` to activate Angular language service support in WebStorm (or other supported IDE)
+ - copypaste these additional useful files to the project's root
 
 ### wercker.yml
 
@@ -240,6 +243,30 @@ deploy-s3:
     ]
   }
 }
+```
+ - **NOTE** after adding this TSLint, you might need to resolve some errors in generated files, these are some of them:
+   - methods return types in `app.po.ts`
+```
+import { browser, by, element } from 'protractor';
+import { promise as wdpromise } from 'selenium-webdriver';
+
+export class FlowupWebPage {
+  navigateTo(): wdpromise.Promise<any> {
+    return browser.get('/');
+  }
+
+  getParagraphText(): Promise<string> {
+    return element(by.css('fu-root h1')).getText();
+  }
+}
+
+```
+    - karma loaded function in `test.ts`
+```
+// Prevent Karma from running prematurely.
+__karma__.loaded = function(): any {
+  /* comment */
+};
 ```
 
 ## Orchestration
