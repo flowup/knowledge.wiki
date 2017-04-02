@@ -241,24 +241,24 @@ deploy-s3:
 ```
 **NOTE** after adding this TSLint, you might need to resolve some errors in generated files, these are some of them:
  - methods return types in `app.po.ts`
-```
+```typescript
 import { browser, by, element } from 'protractor';
 import { promise as wdpromise } from 'selenium-webdriver';
 
-export class FlowupWebPage {
+export class /* CLI generated class name */ {
   navigateTo(): wdpromise.Promise<any> {
     return browser.get('/');
   }
 
   getParagraphText(): Promise<string> {
-    return element(by.css('fu-root h1')).getText();
+    return element(by.css(/* css selector (for example 'app-root h1') */)).getText();
   }
 }
 ```
 
  - karma loaded function in `test.ts`
 
-```
+```typescript
 // Prevent Karma from running prematurely.
 __karma__.loaded = function(): any {
   /* useless but needed comment */
