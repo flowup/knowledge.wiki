@@ -115,7 +115,6 @@ deploy-s3:
     ],
     "interface-over-type-literal": true,
     "invoke-injectable": true,
-    "jsdoc-format": true,
     "label-position": true,
     "linebreak-style": [
       true,
@@ -244,8 +243,8 @@ deploy-s3:
   }
 }
 ```
- - **NOTE** after adding this TSLint, you might need to resolve some errors in generated files, these are some of them:
-   - methods return types in `app.po.ts`
+**NOTE** after adding this TSLint, you might need to resolve some errors in generated files, these are some of them:
+ - methods return types in `app.po.ts`
 ```
 import { browser, by, element } from 'protractor';
 import { promise as wdpromise } from 'selenium-webdriver';
@@ -259,13 +258,14 @@ export class FlowupWebPage {
     return element(by.css('fu-root h1')).getText();
   }
 }
-
 ```
-    - karma loaded function in `test.ts`
+
+ - karma loaded function in `test.ts`
+
 ```
 // Prevent Karma from running prematurely.
 __karma__.loaded = function(): any {
-  /* comment */
+  /* useless but needed comment */
 };
 ```
 
