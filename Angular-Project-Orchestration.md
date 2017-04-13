@@ -156,13 +156,6 @@ deploy-s3:
     "no-inferrable-types": [true, "ignore-params"],
     "no-input-rename": true,
     "no-invalid-this": true,
-    "no-magic-numbers": [
-      true,
-      0,
-      1,
-      2,
-      3
-    ],
     "no-misused-new": true,
     "no-output-rename": true,
     "no-shadowed-variable": true,
@@ -197,7 +190,14 @@ deploy-s3:
       "always",
       "ignore-bound-class-methods"
     ],
-    "space-before-function-paren": [true, "never"],
+    "space-before-function-paren": [
+      true,
+      {
+        "anonymous": "always",
+        "named": "never",
+        "asyncArrow": "always"
+      }
+    ],
     "templates-use-public": true,
     "triple-equals": [
       true,
