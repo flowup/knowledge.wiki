@@ -23,7 +23,7 @@ build:
   steps:
     - script:
       name: install yarn
-      code: npm install -g yarn@latest
+      code: npm install -g yarn
     - script:
       name: report yarn version
       code: yarn --version
