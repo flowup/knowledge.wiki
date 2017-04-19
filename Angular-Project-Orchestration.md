@@ -38,7 +38,7 @@ build:
       code: yarn lint
     - script:
       name: build
-      code: yarn build:dev
+      code: yarn build
 
 deploy-s3:
   steps:
