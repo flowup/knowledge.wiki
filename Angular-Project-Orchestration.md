@@ -14,6 +14,17 @@
  - run `npm install @angular/language-service --save-dev` to activate Angular language service support in WebStorm (or other supported IDE)
  - copypaste these additional useful files to the project's root
 
+### Angular CLI configuration
+
+add the following to .angular-cli.json's `apps[0]` property:
+```json
+      "stylePreprocessorOptions": {
+        "includePaths": [
+          "."
+        ]
+      },
+```
+
 ### Continues deployment (Wercker)
 
 put [wercker.yaml](https://github.com/flowup/knowledge/blob/master/wercker.yaml) into the project root
