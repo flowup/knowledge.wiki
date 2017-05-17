@@ -26,6 +26,12 @@ add the following to .angular-cli.json's `apps[0]` property:
       },
 ```
 
+- thanks to include paths `"."` you should be able to import scss files with relative path names
+```scss
+@import 'variables'; // style located at src/
+@import '~@angular/material/prebuilt-themes/indigo-pink.css'; // style from node_modules
+``` 
+
 ### Continues deployment (Wercker)
 
 put [wercker.yaml](https://github.com/flowup/knowledge/blob/master/wercker.yaml) into the project root
