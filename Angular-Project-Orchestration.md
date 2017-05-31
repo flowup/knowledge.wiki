@@ -39,7 +39,7 @@ put [wercker.yaml](https://github.com/flowup/knowledge/blob/master/wercker.yaml)
 ### TS lint
 
 put [tslint.json](https://github.com/flowup/knowledge/blob/master/tslint.json) into the project root
-
+**note** do not forget to change the component prefix rule to match the project `{{prefix}}`
 **note** do not forget that after adding this TS Lint, you might need to resolve some errors in generated files, these are some of them:
  - methods return types in `app.po.ts`
 ```typescript
