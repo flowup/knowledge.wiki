@@ -34,7 +34,7 @@ add the following to .angular-cli.json's `apps[0]` property:
 
 ### Continues deployment (Wercker)
 
-put [wercker.yaml](https://github.com/flowup/knowledge/blob/master/wercker.yaml) into the project root
+put [wercker.yml](https://github.com/flowup/knowledge/blob/master/wercker.yml) into the project root
 
 ### TS lint
 
