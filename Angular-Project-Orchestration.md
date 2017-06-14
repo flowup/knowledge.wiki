@@ -91,7 +91,7 @@ scripts: {
 }
 ``` 
 
-add this script in wercker.yml if it's not already there!
+add this script in `wercker.yml` if it's not already there!
 
 ```
  - script:
