@@ -1,4 +1,4 @@
-- Angular2
+- Angular4
   - [Project Orchestration](https://github.com/flowup/knowledge/wiki/Angular-Project-Orchestration)
   - [RxJS](https://github.com/flowup/knowledge/wiki/RxJS)
   - [NgRx Store](https://github.com/flowup/knowledge/wiki/NgRx-Store)
