@@ -77,6 +77,28 @@ __karma__.loaded = function(): any {
   }
 ```
 
+### Style lint
+
+put [.stylelintrc.json](https://github.com/flowup/knowledge/blob/master/.stylelintrc.json) into the project root
+
+run `npm install stylelint --save-dev`
+add this line in `package.json`
+```typescript
+scripts: {
+...
+"stylelint": "stylelint 'src/**/*.scss'",
+...
+}
+``` 
+
+add this script in wercker.yml if it's not already there!
+
+```
+ - script:
+      name: scss lint
+      code: npm run stylelint
+```
+
 ## Orchestration
 
 ## Project Structure
