@@ -41,6 +41,10 @@ html, body {
   height: 100%;
 }
 
+body {
+  line-height: 1;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -51,10 +55,6 @@ html, body {
 input {
   border: none;
   background: none;
-}
-
-body {
-  line-height: 1;
 }
 ```
 
