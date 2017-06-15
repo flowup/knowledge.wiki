@@ -3,7 +3,7 @@
 
 ## Generate project
  - When creating new project always use the Angular CLI tool (`ng`)
-   - if already installed verify that it is in version **^1.0.3** with `ng -v`, reinstall it if at old version [guide here](https://github.com/angular/angular-cli#updating-angular-cli)
+   - if already installed verify that it is in version **^1.1.1** with `ng -v`, reinstall it if you have the old `angular-cli` version [guide here](https://github.com/angular/angular-cli#updating-angular-cli)
  - generate new project with 
    `ng new {{customer-project}} --style=scss --prefix={{prefix}} --routing=true`
     - `{{customer-project}}` is pair of customer name and project name, for example: `kvasar-permweb`, `kiwi-kapla` or `flowup-web`
@@ -31,6 +31,32 @@ add the following to .angular-cli.json's `apps[0]` property:
 @import 'variables'; // style located at src/
 @import '~@angular/material/prebuilt-themes/indigo-pink.css'; // style from node_modules
 ``` 
+
+### Defualut style reset
+
+put this style to your `style.scss` in `src`
+
+```css
+html, body {
+  height: 100%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  box-sizing: border-box;
+}
+
+input {
+  border: none;
+  background: none;
+}
+
+body {
+  line-height: 1;
+}
+```
 
 ### Continues deployment (Wercker)
 
