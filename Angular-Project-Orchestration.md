@@ -52,7 +52,7 @@ body {
   box-sizing: border-box;
 }
 
-input {
+input {  /* stylelint-disable-line selector-no-type */
   border: none;
   background: none;
 }
