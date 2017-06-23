@@ -37,6 +37,8 @@ add the following to .angular-cli.json's `apps[0]` property:
 put this style to your `style.scss` in `src`
 
 ```css
+/** WARNING: Do NOT import this file in any component style */
+
 html, body {
   height: 100%;
 }
