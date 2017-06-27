@@ -127,6 +127,24 @@ add this script in `wercker.yml` if it's not already there!
       code: npm run stylelint
 ```
 
+## Not generating spec file
+Add this in `angular-cli.json`
+
+```json
+  "defaults": {
+      ...
+    "spec": {
+      "class": false,
+      "component": false,
+      "directive": false,
+      "module": false,
+      "pipe": false,
+      "service": false
+    }
+      ...
+  }
+```
+
 ## Orchestration
 
 ## Project Structure
