@@ -3,7 +3,7 @@
 
 ## Generate project
  - When creating new project always use the Angular CLI tool (`ng`)
-   - if already installed verify that it is in version **^1.1.1** with `ng -v`, reinstall it if you have the old `angular-cli` version [guide here](https://github.com/angular/angular-cli#updating-angular-cli)
+   - if already installed verify that it is in version **^1.3.1** with `ng -v`, reinstall it if you have the old `angular-cli` version [guide here](https://github.com/angular/angular-cli#updating-angular-cli)
  - generate new project with 
    `ng new {{customer-project}} --style=scss --prefix={{prefix}} --routing=true`
     - `{{customer-project}}` is pair of customer name and project name, for example: `kvasar-permweb`, `kiwi-kapla` or `flowup-web`
