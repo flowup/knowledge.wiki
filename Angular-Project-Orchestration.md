@@ -108,6 +108,7 @@ __karma__.loaded = function(): any {
 ### Style lint
 
 put [.stylelintrc.json](https://github.com/flowup/knowledge/blob/master/.stylelintrc.json) into the project root
+for "stylelint": "^8.2.0"
 
 run `npm install stylelint --save-dev`
 add this line in `package.json`
