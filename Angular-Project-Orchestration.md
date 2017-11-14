@@ -150,7 +150,5 @@ Add this in `angular-cli.json`
 
 `yarn add @ngrx/core @ngrx/store @ngrx/effects @ngrx/store-devtools`
 
-## Orchestration
-
 ## Project Structure
 
