@@ -5,10 +5,11 @@
  - When creating new project always use the Angular CLI tool (`ng`)
    - if already installed **verify** that it is in version **^1.5.0** with `ng -v`, reinstall it if you have the old `angular-cli` version [guide here](https://github.com/angular/angular-cli#updating-angular-cli)
  - generate new project with 
-   `ng new {{customer-project}} --style=scss --prefix={{prefix}} --routing=true`
+   `ng new {{customer-project}} --style=scss --prefix={{prefix}} --routing=true --service-worker`
     - `{{customer-project}}` is pair of customer name and project name, for example: `kvasar-permweb`, `kiwi-kapla` or `flowup-web`
       - sometimes there needs to be added a frontend suffix like `customer-project-fe`
     - `--style=scss` will set default style to SCSS
+    - `--service-worker` should be included so application will be generated as base for a PWA with service workers
     - `{{prefix}}` will represent application prefix, in most of the existing projects we have the default `app` prefix, however, the best prefix is something that will identify projects components *(name of the project or customer, alternatively combination of customer and project initials)*
 
 ## First steps after generating new project
