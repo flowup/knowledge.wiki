@@ -1,7 +1,7 @@
 
 # Enums
 
-## Map enum to array of its values
+## Map (string) enum to array of its values
 ```ts
 export enum ShipmentPickUpTime {
   PUT_NONE = "PUT_NONE",
