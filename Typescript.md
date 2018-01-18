@@ -11,8 +11,7 @@ export enum ShipmentPickUpTime {
   PUT_NIGHT = "PUT_NIGHT",
 }
 
-const keys = Object.keys(ShipmentPickUpTime)
-  .map(k => ShipmentPickUpTime[k as any]);
+const keys = Object.keys(ShipmentPickUpTime);
 
 console.log(keys);
 // output
