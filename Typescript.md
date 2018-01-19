@@ -12,6 +12,7 @@ export enum ShipmentPickUpTime {
 }
 
 const keys = Object.keys(ShipmentPickUpTime);
+// eventualy use `Object.values(ShipmentPickUpTime);` to get the values instead
 
 console.log(keys);
 // output
