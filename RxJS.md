@@ -1,7 +1,10 @@
-**Reference**
+- **Reference**
 https://github.com/Reactive-Extensions/RxJS
-_____________
 
-**Interactive diagrams of Rx Observables**
+- **Interactive diagrams of Rx Observables**
 http://rxmarbles.com/
-_____________
+
+- Choose operator based on what you need
+http://reactivex.io/rxjs/
+  - navigate through the options at the end of the page and find your operator
+
