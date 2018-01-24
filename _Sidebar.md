@@ -1,10 +1,11 @@
 - Angular
-  - [Project Orchestration](https://github.com/flowup/knowledge/wiki/Angular-Project-Orchestration)
+  - [Kickstart + Project Orchestration](https://github.com/flowup/knowledge/wiki/Angular-Project-Orchestration)
   - [Typescript](https://github.com/flowup/knowledge/wiki/Typescript)
   - [RxJS](https://github.com/flowup/knowledge/wiki/RxJS)
   - [NgRx](https://github.com/flowup/knowledge/wiki/NgRx)
   - [Moment.js](https://github.com/flowup/knowledge/wiki/Moment.js)
   - [Tether](https://github.com/flowup/knowledge/wiki/Tether)
+  - [Common project modules](https://github.com/flowup/knowledge/wiki/Common-project-modules)
 
 - Golang
   - [Project Orchestration](https://github.com/flowup/knowledge/wiki/Golang-Project-Orchestration)
