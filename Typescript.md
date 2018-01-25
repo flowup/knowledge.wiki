@@ -22,4 +22,15 @@ console.log(keys);
   'PUT_AFTERNOON',
   'PUT_NIGHT' ]
 
+
 ```
+
+# Buildins
+
+### Timeout and Interval
+
+- https://github.com/Microsoft/TypeScript/issues/842#issuecomment-339860768
+  - in node environment type is `NodeJS.Timer` use `global.setTimeout`
+  - in **Browser** environment type is `number` use `window.setTimeout`
+
+- **CONCLUSION**: when using timeout or interval use the `window` parental prefix
