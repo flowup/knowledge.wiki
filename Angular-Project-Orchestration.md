@@ -106,6 +106,9 @@ __karma__.loaded = function(): any {
   }
 ```
 
+### TS Lint immutable
+- run `npm install tslint-immutable --save-dev` to install tslint-immutable
+
 ### Style lint
 
 put [.stylelintrc.json](https://github.com/flowup/knowledge/blob/master/.stylelintrc.json) into the project root
