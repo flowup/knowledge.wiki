@@ -91,6 +91,8 @@ export class /* CLI generated class name */ {
  - karma loaded function in `test.ts`
 
 ```typescript
+declare const __karma__: any;
+
 // Prevent Karma from running prematurely.
 __karma__.loaded = function(): any {
   /* useless but needed comment */
