@@ -107,7 +107,7 @@ __karma__.loaded = function(): any {
 ```
 
 ### TS Lint immutable
-- run `npm install tslint-immutable --save-dev`or `yarn add tslint-immutable` to install tslint-immutable
+- run `npm install tslint-immutable --save-dev` or `yarn add tslint-immutable` to install tslint-immutable
 
 ### Style lint
 
