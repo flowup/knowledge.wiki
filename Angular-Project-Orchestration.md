@@ -158,8 +158,5 @@ Add this in `angular-cli.json`
 ```
 
 # NGRX store, effect, tools
-
-`yarn add @ngrx/core @ngrx/store @ngrx/effects @ngrx/store-devtools`
-
-## Project Structure
+- if project will use NGRX for state management, continue with setup https://github.com/flowup/knowledge/wiki/NgRx 
 
