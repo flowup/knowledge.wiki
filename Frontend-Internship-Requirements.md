@@ -17,7 +17,7 @@ Here are handy links that may teach you how to use these tools:
 ## Technologies
 
 Frontend internships are gonna teach you a lot about [Angular](https://angular.io/), but there are several prerequisites that you should be familiar with.
-
+- [Angular](https://malcoded.com/posts/angular-beginners-guide) beginner's guide
 - [HTML & CSS at Codecademy](https://www.codecademy.com/learn/web) should help you to understand basics of web pages if you are a newcomer
 - [SCSS](http://sass-lang.com/) helps to better organize CSS code and is widely used within FlowUp
 - [JavaScript at Codecaemy](https://www.codecademy.com/learn/javascript) will help you to understand basics of web scripting. You will be using [TypeScript](https://www.typescriptlang.org/docs/tutorial.html) here, but JS is a prerequisite to this
