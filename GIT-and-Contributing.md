@@ -21,9 +21,9 @@ The **header** (short commit message) is required and needs to have a correct sy
 
 The **body** is optional. It should include the motivation for the change and contrast this with previous behavior.
 
-The **footer** should contain a closing reference to an issue if any. For example: `closes #42` or `fixes #110, fixes #111 and closes #125` can be separated like this or each on one line. Do not forget to use a keyword for each issue, else it will not be recognized and tagged correctly. It usually also includes a description of what has changed mentioning the **breaking changes**.
+The **footer** should contain a closing reference to an issue if any. For example: `closes #42` or `fixes #110, fixes #111 and closes #125` can be separated from this or each on one line. Do not forget to use a keyword for each issue, else it will not be recognized and tagged correctly. It usually also includes a description of what has changed mentioning the **breaking changes**.
 
-**Breaking Changes** should start with the word BREAKING CHANGE: with a space or two newlines. The rest of the commit message is then used for this.
+**Breaking Changes** should start with the word BREAKING CHANGE: with space or two newlines. The rest of the commit message is then used for this.
 
 A detailed explanation can be found in this [document](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/preview).
 
@@ -36,7 +36,7 @@ A detailed explanation can be found in this [document](https://docs.google.com/d
  - **refactor**: A code change that neither fixes a bug nor adds a feature
  - **perf**: A code change that improves performance
  - **test**: Adding missing tests or correcting existing tests
- - **build**: Changes that affect the build system or external dependencies (example scopes: gulp, broccoli, npm)
+ - **build**: Changes that affect the build system or external dependencies (example scopes: gulp, broccoli, NPM)
  - **ci**: Changes to our CI configuration files and scripts (example scopes: Wercker, BrowserStack, SauceLabs)
  - **chore**: Other changes that don't modify src or test files
 
@@ -58,16 +58,15 @@ The subject contains a succinct description of the change:
  ```
 fix(tooltip): provide a maximum width
 
-Adds a `max-width` to the tooltip, in order to wrap longer lines of text. The value is arbitrary since it was not in the spec.
+Adds a `max-width` to the tooltip, in order to wrap long lines of text. The value is arbitrary since it was not in the spec.
 
 fixes #2671
 closes #123
 ```
 
-
 ## GIT flow (branches)
 
-Branching system is separated to:
+Branching system is separated into:
 * **master** branch
 * **develop** branch
 * **feature** branches
@@ -82,8 +81,15 @@ Branching system is separated to:
 * **release** branch
  * this branch is created from the *develop* branch when doing release
 
+## Issues
+ * use the `[<scope>]: <subject>` format
+   * both `<scope>` and `<subject>` are in **lower case** letters (except abbreviations like URL, HTTP, ...)
+   * `<scope>` is the `dash-case` name of the logical part of the project targeted by the issue
+   * `<subject>` is the brief description of the issue purpose applied to the `<scope>`
+ * body should contain more detail description with specified steps for implementation or reproduction of bug
+
 ## [Pull requests](https://help.github.com/articles/about-pull-requests/)
  * it is usually the only way how you can contribute your code our repositories
  * it is automatically built, deployed, checked and then reviewed by its reviewer (or other colleagues)
- * should have commit like name (see commit name syntax)
+ * should have commit like format (see commit name syntax)
  * you should tag at least one reviewer for each PR
