@@ -24,7 +24,7 @@
   - [Golang](https://github.com/flowup/knowledge/wiki/Golang-editorconfig)
   - [Angular](https://github.com/flowup/knowledge/wiki/Angular2-editorconfig)
 
-- [GIT](https://github.com/flowup/knowledge/wiki/GIT)
+- [GIT and Contributing](https://github.com/flowup/knowledge/wiki/GIT)
 
 - Internship
   - [FE Requirements](https://github.com/flowup/knowledge/wiki/Frontend-Internship-Requirements)
