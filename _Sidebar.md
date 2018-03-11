@@ -1,4 +1,4 @@
-- Angular
+- FE / Angular
   - [Kickstart + Project Orchestration](https://github.com/flowup/knowledge/wiki/Angular-Project-Orchestration)
   - [Typescript](https://github.com/flowup/knowledge/wiki/Typescript)
   - [RxJS](https://github.com/flowup/knowledge/wiki/RxJS)
@@ -6,6 +6,7 @@
   - [Moment.js](https://github.com/flowup/knowledge/wiki/Moment.js)
   - [Tether](https://github.com/flowup/knowledge/wiki/Tether)
   - [Common project modules](https://github.com/flowup/knowledge/wiki/Common-project-modules)
+  - [Code constructions](https://github.com/flowup/knowledge/wiki/Code)
 
 - Golang
   - [Project Orchestration](https://github.com/flowup/knowledge/wiki/Golang-Project-Orchestration)
