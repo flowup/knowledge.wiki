@@ -2,6 +2,8 @@
   - [Angular](https://github.com/flowup/knowledge/wiki/Angular)
   - [Kickstart + Project Orchestration](https://github.com/flowup/knowledge/wiki/Angular-Project-Orchestration)
   - [Typescript](https://github.com/flowup/knowledge/wiki/Typescript)
+  - [CSS](https://github.com/flowup/knowledge/wiki/CSS-and-styling)
+  - [HTML](https://github.com/flowup/knowledge/wiki/HTML)
   - [RxJS](https://github.com/flowup/knowledge/wiki/RxJS)
   - [NgRx](https://github.com/flowup/knowledge/wiki/NgRx)
   - [Moment.js](https://github.com/flowup/knowledge/wiki/Moment.js)
@@ -17,10 +19,6 @@
 
 - Deployment
   - [AWS Lambda](http://apex.run/)
-
-- Web references
-  - [CSS](https://github.com/flowup/knowledge/wiki/CSS-and-styling)
-  - [HTML](https://github.com/flowup/knowledge/wiki/HTML)
 
 - [Editorconfig](https://github.com/flowup/knowledge/wiki/Editorconfig)
   - [Golang](https://github.com/flowup/knowledge/wiki/Golang-editorconfig)
