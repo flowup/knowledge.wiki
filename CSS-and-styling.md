@@ -1,6 +1,7 @@
 ## Safari transparent bug
 Never use css keyword `transparent` in gradients, it is [bugged on Safari](https://stackoverflow.com/questions/11829410/css3-gradient-rendering-issues-from-transparent-to-white). Instead use `rgba(255, 255, 255, 0)`.
 
+## Awesome CSS
 [https://github.com/sotayamashita/awesome-css](https://github.com/sotayamashita/awesome-css)
 
 ## CSS large scale developing
