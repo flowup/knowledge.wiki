@@ -7,3 +7,6 @@
 
 
 
+## JWT helpers
+`npm i --save @auth0/angular-jwt` 
+https://github.com/auth0/angular2-jwt
