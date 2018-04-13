@@ -128,14 +128,6 @@ scripts: {
 }
 ``` 
 
-add this script in `wercker.yml` if it's not already there!
-
-```
- - script:
-      name: scss lint
-      code: npm run stylelint
-```
-
 ## Not generating spec file
 Add this in `angular-cli.json`
 
