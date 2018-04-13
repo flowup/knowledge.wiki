@@ -105,6 +105,7 @@ __karma__.loaded = function(): any {
     "noImplicitReturns": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
+    "strictNullChecks": true,
       ...
   }
 ```
