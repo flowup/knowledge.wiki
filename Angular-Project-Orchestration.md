@@ -61,10 +61,6 @@ input {  /* stylelint-disable-line selector-no-type */
 }
 ```
 
-### Continues deployment (Wercker)
-
-put [wercker.yml](https://github.com/flowup/knowledge/blob/master/wercker.yml) into the project root
-
 ### TS lint
 
 put [tslint.json](https://github.com/flowup/knowledge/blob/master/tslint.json) into the project root
