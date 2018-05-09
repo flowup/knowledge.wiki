@@ -22,7 +22,7 @@ add the following to .angular-cli.json's `architect.build.options` property:
 ```json
       "stylePreprocessorOptions": {
         "includePaths": [
-          "."
+          "src"
         ]
       },
 ```
