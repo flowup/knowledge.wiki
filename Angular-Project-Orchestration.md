@@ -128,22 +128,31 @@ scripts: {
 }
 ``` 
 
-## Not generating spec file
-Add this in `angular-cli.json`
-
+## Additional schematics
+Add this in `angular.json` to the root where the `version` and `projects` are
+(you might want to remove the `"spec": false` if you want the spec files to be generated
 ```json
-  "defaults": {
-      ...
-    "spec": {
-      "class": false,
-      "component": false,
-      "directive": false,
-      "module": false,
-      "pipe": false,
-      "service": false
+  "schematics": {
+    "@schematics/angular:component": {
+      "changeDetection": "OnPush",
+      "spec": false
+    },
+    "@schematics/angular:directive": {
+      "spec": false
+    },
+    "@schematics/angular:module": {
+      "spec": false
+    },
+    "@schematics/angular:service": {
+      "spec": false
+    },
+    "@schematics/angular:pipe": {
+      "spec": false
+    },
+    "@schematics/angular:class": {
+      "spec": false
     }
-      ...
-  }
+  },
 ```
 
 # NGRX store, effect, tools
