@@ -13,7 +13,7 @@
     - `{{prefix}}` will represent application prefix, in most of the existing projects we have the default `app` prefix, however, the best prefix is something that will identify projects components *(name of the project or customer, alternatively combination of customer and project initials)*
 
 ## First steps after generating new project
- - run `npm install @angular/language-service --save-dev` or `yarn add @angular/language-service` to activate Angular language service support in WebStorm (or other supported IDE)
+ - run `npm install @angular/language-service --save-dev` to activate Angular language service support in WebStorm (or other supported IDE)
  - copypaste these additional useful files to the project's root
 
 ### Angular CLI configuration
@@ -111,7 +111,7 @@ __karma__.loaded = function(): any {
 ```
 
 ### TS Lint immutable
-- run `npm install tslint-immutable --save-dev` or `yarn add tslint-immutable` to install tslint-immutable
+- run `npm install tslint-immutable --save-dev` to install tslint-immutable
 
 ### Style lint
 
