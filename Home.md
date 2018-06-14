@@ -6,4 +6,4 @@ All workshop materials can be found after workshops [here](https://drive.google.
 
 ### Contribution notes
 
-- contact Peter or Vojto for now.
+- contact [Peter](https://github.com/petomalina) or [Vojto](https://github.com/vmasek) for now.
