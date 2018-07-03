@@ -1,7 +1,7 @@
 # Golang Stack
 
 ## Database
-### [GORM](http://gorm.io/docs/)
+### :zap: [GORM](http://gorm.io/docs/)
 ORM (postgres, mysql...)
 - "code first"
 - Auto-migration
@@ -23,15 +23,17 @@ ORM (postgres, mysql...)
 - [Datastore](https://cloud.google.com/datastore/docs/concepts/overview) - cloud based from Google
 
 ## HTTP Endpoints
- - [Echo](https://echo.labstack.com/)
- - [GRPC-Gateway](https://github.com/grpc-ecosystem/grpc-gateway)
-
+ - :bulb: [Echo](https://echo.labstack.com/)
+ - :bulb: [GRPC-Gateway](https://github.com/grpc-ecosystem/grpc-gateway)
+## Dependencies
+ - :zap: [Dep](https://github.com/golang/dep)
+ - [vgo](https://github.com/golang/vgo) - future
 ## Testing
  - [Testify](https://github.com/stretchr/testify)
  - [GoConvey](https://github.com/smartystreets/goconvey)
    - UI
 ## Tools
-- [MMO](https://github.com/flowup/mmo)
+- :bulb: [MMO](https://github.com/flowup/mmo)
   - used for orchestration
   - gRPC service plugin (protobuf)
   - gRPC HTTP gateway plugin
