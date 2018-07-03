@@ -14,12 +14,6 @@
 
 - Golang
   - [Project Orchestration](https://github.com/flowup/knowledge/wiki/Golang-Project-Orchestration)
-  - [Echo](https://github.com/flowup/knowledge/wiki/Iris)
-  - [Concurrency](https://github.com/flowup/knowledge/wiki/Golang-concurrency)
-  - [Testing](https://github.com/flowup/knowledge/wiki/Golang-Testing)
-
-- Deployment
-  - [AWS Lambda](http://apex.run/)
 
 - [Editorconfig](https://github.com/flowup/knowledge/wiki/Editorconfig)
   - [Golang](https://github.com/flowup/knowledge/wiki/Golang-editorconfig)
