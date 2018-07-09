@@ -1,38 +1,21 @@
 ## Initialization
 
-All projects in Golang will use Docker as a development and production environments. There is a public FlowUp docker image (our own) which we use to develop. This image will be downloaded only once for all project operations. In case you need to extend the image, please talk to us first.
-
-The image can be found [here](https://hub.docker.com/r/flowup/godev/).
+All Golang projects use Docker with Kubernetes as a development and production environments. Please follow the [Golang installation guide](https://golang.org/doc/install) to set up a proper environment. Nothing else will be needed.
 
 ### Makefile
 
 ```makefile
-export ORGANIZATION=flowup
-export PROJECT_NAME=goo
-export ESCAPED_PROJECT_NAME=goo
-export PROJECT_CMD_NAME=goo
+deps:
+	docker-compose up deps
 
-export PROJECT_GOPATH=github.com/${ORGANIZATION}/${PROJECT_NAME}
-export PROJECT_PATH=/go/src/${PROJECT_GOPATH}
-export CMD_GOPATH=${PROJECT_GOPATH}/cmd/${PROJECT_CMD_NAME}
-
-init:
-	docker-compose up init
-
-build:
+build: deps
 	docker-compose build
 
 dev:
 	docker-compose up dev
 
-lib:
-	docker-compose up -d empty && docker exec ${ESCAPED_PROJECT_NAME}_empty_1 glide get --non-interactive $(LIB) && docker-compose stop empty
-
-attach:
-	docker-compose up -d empty && docker exec -it ${ESCAPED_PROJECT_NAME}_empty_1 /bin/bash && docker-compose stop empty
-
-stop:
-	docker-compose stop
+deploy:
+	docker-compose up deploy
 
 clean:
 	docker-compose down
@@ -106,54 +89,12 @@ services:
      - 5432:5432
 ```
 
-### CI configuration for OS projects: .travis.yml
-
-This file will automatically test against 3 major Golang releases. It will also support Glide vendoring and create coverage reports for Coveralls
-
-```yml
-language: go
-go:
-  - 1.6
-  - 1.7.x
-  - master
-install:
-  - go get -v github.com/Masterminds/glide
-  - cd $GOPATH/src/github.com/Masterminds/glide && git checkout f0314e471b505236db53f6bf114ca44d0e1b2989 && go install && cd -
-  - glide install
-  - go get golang.org/x/tools/cmd/cover
-  - go get github.com/mattn/goveralls
-script:
-  - go test -v -covermode=count -coverprofile=coverage.out
-  - $HOME/gopath/bin/goveralls -coverprofile=coverage.out -service=travis-ci -repotoken $COVERALLS_TOKEN
-```
-
-## Orchestration
-
-### Initializing the project
-
-This step should only be done once, when the project is created.
-
-```bash
-$ make init
-```
-
 ### Development mode
 
 This step can be executed every time you want to start developing the project. It automatically starts tests and re-execution when a file is saved.
 
-> This is future feature. The project is only executed for now.
-
 ```bash
 $ make dev
-```
-
-### Installing libraries
-
-Libraries can be installed via docker by using the `lib` command. The library link will be passed directly into `glide get`.
-
-```bash
-$ # e.g. install the Echo framework
-$ make lib LIB=github.com/labstack/echo
 ```
 
 ### Building docker images
@@ -164,20 +105,12 @@ Docker images for development should be automatically built. However, if you cha
 $ make build
 ```
 
-### Stopping the project after the development
-
-```bash
-$ make stop
-```
-
-### Cleaning the images created by the project
+### Cleaning images created by the project
 
 ```bash
 $ make clean
 ```
 
 ### Deploying project to server
-Command below builds all services and pushes images of them to docker registry defined in makefile. Then production docker-compose and nginx configuration is pushed to folder ~/prod of server. Old docker-compose is stopped, new images are pulled and new docker-compose is started.
-```bash
-$ make deploy SSH_KEY=path_to_key SSH_CREDENTIALS=user@server
-```
+
+@TODO
