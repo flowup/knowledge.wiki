@@ -15,6 +15,7 @@
 - Golang
   - [Project Orchestration](https://github.com/flowup/knowledge/wiki/Golang-Project-Orchestration)
   - [Stack](https://github.com/flowup/knowledge/wiki/Golang-Stack)
+  - [Logging and Reporting](https://github.com/flowup/knowledge/wiki/Logging-and-Error-reporting)
   - [GRPC](https://github.com/flowup/knowledge/wiki/GRPC)
   - [Monolithic Microservice](https://github.com/flowup/knowledge/wiki/Monolithic-Microservice)
 
