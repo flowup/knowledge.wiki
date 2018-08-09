@@ -18,6 +18,7 @@
   - [Logging and Reporting](https://github.com/flowup/knowledge/wiki/Logging-and-Error-reporting)
   - [GRPC](https://github.com/flowup/knowledge/wiki/GRPC)
   - [Monolithic Microservice](https://github.com/flowup/knowledge/wiki/Monolithic-Microservice)
+  - [Project code checks](https://github.com/flowup/knowledge/wiki/Project-code-checks)
 
 - [Editorconfig](https://github.com/flowup/knowledge/wiki/Editorconfig)
   - [Golang](https://github.com/flowup/knowledge/wiki/Golang-editorconfig)
