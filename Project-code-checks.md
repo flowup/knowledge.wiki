@@ -68,5 +68,6 @@ warningCode = 11
 ```
 
 Description of used configuration can be found [here](https://github.com/mgechev/revive#configuration).
+
 The list of available rules with description can be found here [here](https://github.com/mgechev/revive#available-rules).
 
