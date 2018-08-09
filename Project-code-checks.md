@@ -1,5 +1,5 @@
 # How to enable Golang code checks during builds
-_The guide uses [mgechev/revive](https://github.com/mgechev/revive) project._
+_The guide describes the use of the [mgechev/revive](https://github.com/mgechev/revive) project._
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/mgechev/revive/master/assets/demo.svg?sanitize=true" alt="" width="700">
