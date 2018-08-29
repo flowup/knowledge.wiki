@@ -5,14 +5,14 @@
  - When creating new project always use the Angular CLI tool (`ng`)
    - if already installed **verify** that it is in version **^6.0.0** with `ng -v`
  - generate new project with 
-   `ng new {{customer-project}} --style=scss --prefix={{prefix}} --routing=true --service-worker`
+   `ng new {{customer-project}} --style=scss --prefix={{prefix}} --routing=true`
     - `{{customer-project}}` is pair of customer name and project name, for example: `kvasar-permweb`, `kiwi-kapla` or `flowup-web`
       - sometimes there needs to be added a frontend suffix like `customer-project-fe`
     - `--style=scss` will set default style to SCSS
-    - `--service-worker` should be included so application will be generated as base for a PWA with service workers
     - `{{prefix}}` will represent application prefix, in most of the existing projects we have the default `app` prefix, however, the best prefix is something that will identify projects components *(name of the project or customer, alternatively combination of customer and project initials)*
 
 ## First steps after generating new project
+ - run `npm audit fix --all` to audit and update packages with vulnerabilities
  - run `npm install @angular/language-service --save-dev` to activate Angular language service support in WebStorm (or other supported IDE)
  - copypaste these additional useful files to the project's root
 
@@ -33,7 +33,7 @@ add the following to .angular-cli.json's `architect.build.options` property:
 @import '~@angular/material/prebuilt-themes/indigo-pink.css'; // style from node_modules
 ``` 
 
-### Defualut style reset
+### Default style reset
 
 put this style to your `style.scss` in `src`
 
@@ -55,13 +55,16 @@ body {
   box-sizing: border-box;
 }
 
-input {  /* stylelint-disable-line selector-no-type */
+input {  /* stylelint-disable-line selector-max-type */
   border: none;
   background: none;
 }
 ```
 
-### TS lint
+### TS Lint immutable
+- run `npm install tslint-immutable --save-dev` to install tslint-immutable
+
+### TS Lint
 
 put [tslint.json](https://github.com/flowup/knowledge/blob/master/tslint.json) into the project root
 
@@ -95,6 +98,13 @@ __karma__.loaded = function(): any {
 };
 ```
 
+- rewrite console.log to console.info
+
+```typescript
+platformBrowserDynamic().bootstrapModule(AppModule)
+  .catch(err => console.info(err));
+```
+
  - add compiler option to `tsconfig.json` in project's root
 ```json
   "compilerOptions": {
@@ -109,9 +119,7 @@ __karma__.loaded = function(): any {
       ...
   }
 ```
-
-### TS Lint immutable
-- run `npm install tslint-immutable --save-dev` to install tslint-immutable
+ - run `ng lint --fix` or `ng-lint {{project-source-code}} --fix` if it fails because of multiple projects (e2e)
 
 ### Style lint
 
@@ -129,32 +137,13 @@ scripts: {
 ``` 
 
 ## Additional schematics
-Add this in `angular.json` to the root where the `version` and `projects` are
-(you might want to remove the `"spec": false` if you want the spec files to be generated
-```json
-  "schematics": {
-    "@schematics/angular:component": {
-      "changeDetection": "OnPush",
-      "spec": false
-    },
-    "@schematics/angular:directive": {
-      "spec": false
-    },
-    "@schematics/angular:module": {
-      "spec": false
-    },
-    "@schematics/angular:service": {
-      "spec": false
-    },
-    "@schematics/angular:pipe": {
-      "spec": false
-    },
-    "@schematics/angular:class": {
-      "spec": false
-    }
-  },
+Add this in `angular.json` to the `schematics` inside the `@schematics/angular:component`
+```
+"changeDetection": "OnPush",
 ```
 
 # NGRX store, effect, tools
-- if project will use NGRX for state management, continue with setup https://github.com/flowup/knowledge/wiki/NgRx 
+- if project will use NGRX for state management, run `ng add @ngrx/store`, `ng add @ngrx/store-devtools`, `ng add @ngrx/effects`, `ng add @ngrx/entity`. Adding `entity` might show error about not supporting schematics, it is not a problem.
 
+# Material design
+- if project will use material design, run `ng add @angular/material`
