@@ -16,3 +16,8 @@ Because Infrastructural changes can affect many teams outside of FlowUp, it's im
 - Communicate any possible downtimes and reserve time of teams to take a look if the change didn't break something
 
 ## Postmortems
+
+## Links to helpful repositories
+
+- [Infrastructure repository for the main GCP project](https://github.com/flowup/knowledge)
+- [Terraform modules used across all projects](https://github.com/flowup/terraform)
