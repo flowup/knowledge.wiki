@@ -4,6 +4,10 @@
 
 ## Attendance
 
+**On-site**
+
+**Home Office**
+
 ## Communication
 
 ## Creating Issues
