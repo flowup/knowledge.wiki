@@ -22,7 +22,7 @@ Naming may be the most important part when searching for an issue or trying to d
 
 **How NOT to write issues - examples**:
 - `CORS` (where? when? which endpoints are affected? is it feature request or bug?)
-- `
+- `backend should return the correct model` (what model? which service? what endpoints? when?)
 
 **Feature request examples**:
 - `add support for Cloud Pub/Sub sink in notification service` (describe high-level of feature)
@@ -30,6 +30,11 @@ Naming may be the most important part when searching for an issue or trying to d
 - `products should be automatically backed up Zipped on a Cloud Bucket every 24h` (use self-descriptive text that helps to decide who should be responsible even by the title - in this case, products maintainer)
 - `consider switching to the Go1.11` (use *consider* for non-blocking, nice to have features such as dependency update)
 - `switch to Go1.11 to get rid of the Sort() security flaw` (this describes a need to switch for the security reasons - this issues should also be labeled accordingly)
+
+**How not to write feature requests - examples**:
+- `add statistics` (what statistics/metrics are to be used? Which service?)
+- `redirect users to dashboard` (when should we redirect the users? Good issue can be found above)
+- `research Istio` (always be specific. When creating such a big research it can't be named easily, split it into multiple issues)
 
 **Using labels**
 
