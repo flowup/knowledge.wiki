@@ -28,7 +28,7 @@ Naming may be the most important part when searching for an issue or trying to d
 - `add support for Cloud Pub/Sub sink in notification service` (describe high-level of feature)
 - `users should automatically redirect to dashboard after login` (use *should* when the feature is non-blocking but important)
 - `products should be automatically backed up Zipped on a Cloud Bucket every 24h` (use self-descriptive text that helps to decide who should be responsible even by the title - in this case, products maintainer)
-- `consider switching to the Go1.11` (use *consider* for non-blocking, nice to have features such as dependency update)
+- `consider switching to the Go1.11 (avg. perf. boost 20%)` (use *consider* for non-blocking, nice to have features such as dependency update)
 - `switch to Go1.11 to get rid of the Sort() security flaw` (this describes a need to switch for the security reasons - this issues should also be labeled accordingly)
 
 **How not to write feature requests - examples**:
