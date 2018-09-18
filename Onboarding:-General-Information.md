@@ -1,5 +1,13 @@
 ## Freedom & Responsibility
 
+## Ownership
+
+> These are only notes, TODO: make it nice
+- everything has an owner, from issue to product feature, to the whole product team/s
+- owner of the whole product is a customer
+- as the name of `owner` does not reflect his rights, we will call these people captains
+- the captain has a sole responsibility for the chunk of work (issue, feature, service, etc.)
+
 ## Language
 
 ## Attendance
