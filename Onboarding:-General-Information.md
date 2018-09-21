@@ -1,5 +1,10 @@
 ## Freedom & Responsibility
 
+- TODO: dress code
+- TODO: cultural values 
+- TODO: issue responsibility (informed captains), solving problems instead of ignoring them
+- TODO: knowledge sharing
+- **TODO: cleanness in office**
 
 ## Ownership
 
@@ -11,9 +16,14 @@
 
 ## Language
 
+- TODO: contract language
+- TODO: communication in the client's native language
+
 Our official language is English - Github, internal guidelines, researches, presentations, code documentation. Everything that has a company name on it should be written in English. Everywhere else, feel free to use any language you want, _amigo_! :) 
 
 ## Attendance
+
+- TODO: full-time attendance refactor
 
 The amount of time to be spend at work depends on what kind of contract you have. Full-timers are expected to work 40 hours a week, but there is no strict working time, you are free to manage it on your own. Most of our colleagues come at 9 AM and leave at 5 PM. It is considered as our main working time, although you can always find someone in the office during the whole day.
 
@@ -21,9 +31,9 @@ Part-timers, usually students, are a little bit more flexible. They are allowed 
 
 **On-site**
 
-Especially during your first weeks in FlowUp, we highly recommend working in the office with many experienced colleagues that come handy in a case of any sort of troubles. The fastest way to solve issues that randomly appear during a development is to directly speak with a person or a team responsible for the tricky part. Many of our projects combine frontend and backend, which requires regular interactions between both teams and meeting related to a design of common parts (e.g. API). Delicious coffee, regular refreshments, chilling room, desk games, friendly atmosphere and mindblowing conversations are a few of the many benefits that come with our office.
+Especially during your first weeks in FlowUp, we highly recommend working in the office with many experienced colleagues that come in handy in a case of any sort of troubles. The fastest way to solve issues that randomly appear during a development is to directly speak with a person or a team responsible for the tricky part. Many of our projects combine frontend and backend, which requires regular interactions between both teams and meeting related to a design of common parts (e.g. API). Delicious coffee, regular refreshments, chilling room, desk games, friendly atmosphere and mindblowing conversations are a few of the many benefits that come with our office.
 
-**Home Office**
+**Home office**
 
 Work at home is based on a mutual trust. Before any longer home office, we want to see that you are able to do your job promptly and before the deadline, even without a supervisor. It is essential for our project managers to be able to rely on every member of the team to ensure their maximal productivity and stress-free environment. After proving yourself as reliable, home office is just a matter of verbal agreement of both sides.
 
@@ -78,4 +88,4 @@ Each project should have blue labels `comp: <component>` which can be used to te
 
 Every day, we try to do a step towards perfection. It is a long way to make something work in the desired way and you can contribute by simply sharing a feedback with us. Do not be afraid to criticise and tell us what is wrong, what is good a what should we improve, we will be grateful for every tip for improvement. If you are too shy or you just prefer to keep your feedback anonymous, please, use the following form: 
 
-> TODO: anonymous feedback form
+- TODO: anonymous feedback form
