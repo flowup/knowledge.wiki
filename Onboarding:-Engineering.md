@@ -26,6 +26,9 @@ Policy hierarchy:
 
 3) **Ask your team leader** - If none of these helped and you are still not sure about the solution, reach out to your team leader. The team leader will either decide the solution. Same escalation policies apply to them, so they can reach to more seniors during decisions.
 
+## Pair Programming
+
+
 ## Tooling
 
 - Please install Golang version you want to use via [Gimme](https://github.com/travis-ci/gimme). This will allow you to quickly change between Golang versions when projects get updated
