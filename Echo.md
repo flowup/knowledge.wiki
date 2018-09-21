@@ -1,1 +1,0 @@
-This page will be about [Echo](https://github.com/labstack/echo) web framework.
