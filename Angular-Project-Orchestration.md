@@ -18,7 +18,7 @@
 
 ### Angular CLI configuration
 
-add the following to .angular-cli.json's `architect.build.options` property:
+add the following to angular.json's `architect.build.options` property:
 ```json
       "stylePreprocessorOptions": {
         "includePaths": [
