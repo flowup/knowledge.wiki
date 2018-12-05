@@ -1,5 +1,7 @@
 # General info
 
+Documentation is [here](https://cloud.google.com/cloud-build/docs/)
+
 ## Dev vs Prod environment
 
 It's nice to have two configurations - `cloudbuild.yaml` which is invoked automatically on push. This configuration represents development pipeline, therefore it should build everything in development mode and deploy to staging environment. 
@@ -62,7 +64,7 @@ options:
 ```
 
 Dockerfile is in the root of project and is named `ci.Dockerfile`:
-```
+```Dockerfile
 FROM alpine:latest
 
 WORKDIR /root/
@@ -116,7 +118,8 @@ options:
 When frontend is server from container, it needs to have Docker image build and pushed to repository. Deployment is similar to deployment of backend and it is described in [next section](#Deployment)
 
 `cloudbuilder.yaml`:
-```
+```yaml
+steps:
 - id: build-docker-frontend
   name: gcr.io/cloud-builders/docker
   dir: ui
@@ -137,7 +140,7 @@ options:
 ```
 
 and `ui/Dockerfile` contains following:
-```
+```Dockerfile
 FROM node:10
 
 WORKDIR /app
@@ -162,7 +165,8 @@ Steps in Dockerfile are equivalent to steps in cloudbuilder.yaml for building fr
 
 Application is deployed using Helm, which has special cloud builder step, which runs only on `master` branch. Helm step can look as following: 
 
-```
+```yaml
+steps:
 - id: deploy-backend
   name: gcr.io/$PROJECT_ID/helm
   args:
@@ -187,7 +191,7 @@ Application is deployed using Helm, which has special cloud builder step, which 
 
 # Questions & Answers
 
-## Why are not images pushed by providing list of images to push? 
+## Why are not images pushed by providing [list of images](https://cloud.google.com/cloud-build/docs/configuring-builds/build-test-deploy-artifacts#building_container_images) to push? 
 
 Because images are pushed after all steps are successful. Despite that, application cannot be deployed correctly in one of the steps, because deployment depends on pushing images to Docker registry.
 
