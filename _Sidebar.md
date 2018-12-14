@@ -22,6 +22,7 @@
 
 - DevOps
   - [CI/CD: Google Cloud Builder](https://github.com/flowup/knowledge/wiki/Google-Cloud-Builder)
+  - [Helm](https://github.com/flowup/knowledge/wiki/Helm)
 
 - [Editorconfig](https://github.com/flowup/knowledge/wiki/Editorconfig)
   - [Golang](https://github.com/flowup/knowledge/wiki/Golang-editorconfig)
