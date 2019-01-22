@@ -13,3 +13,11 @@ To set up automatic GIT hooks triggered by commits, pushes, etc. (which can be e
   // ...
 }
 ```
+
+Finally, add a `commitlint.config.js` file to project root with the following content:
+
+```javascript
+module.exports = {
+  extends: ['@commitlint/config-conventional']
+};
+```
