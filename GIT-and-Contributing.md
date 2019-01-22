@@ -68,18 +68,18 @@ closes #123
 
 Branching system is separated into:
 * **master** branch
-* **develop** branch
 * **feature** branches
- * here is located development of new features
- * usually starts from the *develop* branch (sometimes can start from another feature branch if needed)
- * after finishing the feature it can be by *Pull Request* (PR) merged back to develop
- * naming: `feature/<name-of-feature-branch>` or more specifically `feature/<scope>-<simplified-task>`  for example: `feature/top-bar`, `feature/
-* **hotfix** branch
- * used for hot fixing *production* bugs
- * non-production (non-master) bugs shouldn't be fixed here
- * is merged to master (in case of serious bugs both master and develop)
-* **release** branch
- * this branch is created from the *develop* branch when doing release
+  * here is located development of new features
+  * usually starts from the *master* branch (sometimes can start from another feature branch if needed)
+  * after finishing the feature it can be merged via a *pull request* (PR) back into master
+  * naming: `feature/<name-of-feature-branch>` or more specifically `feature/<scope>-<simplified-task>`  for example: `feature/top-bar`
+* **bugfix** branches
+  * used for fixing (non-hotfix) bugs
+  * otherwise same rules apply as for feature branches
+
+**Hotfixes** are performed directly on master branch. **Releases** are tagged using `git tag` (versioned according to [semver](https://semver.org/)).
+
+![GIT flow](https://raw.githubusercontent.com/flowup/knowledge/master/branching.png)
 
 ## Issues
  * use the `[<scope>]: <subject>` format
