@@ -134,7 +134,18 @@ scripts: {
 "stylelint": "stylelint 'src/**/*.scss'",
 ...
 }
-``` 
+```
+
+### HTML lint
+
+For basic HTML linting add [.htmlhintrc](https://github.com/flowup/knowledge/blob/master/.htmlhintrc) into the project root, run `npm install htmlhint --save-dev` and add the following line to `package.json`:
+```typescript
+scripts: {
+...
+"htmllint": "htmlhint 'src/**/*.html'",
+...
+}
+```
 
 ## Additional schematics
 Add this in `angular.json` to the `schematics` inside the `@schematics/angular:component`
