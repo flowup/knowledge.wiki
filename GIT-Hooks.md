@@ -1,6 +1,6 @@
 # GIT hooks with NodeJS
 
-To set up automatic GIT hooks triggered by commits, pushes, etc. (which can be effectively managed and enforced upstream) run `npm install husky commitlint --save-dev` and add the following to `package.json`:
+To set up automatic GIT hooks triggered by commits, pushes, etc. (which can be effectively managed and enforced upstream) run `npm install husky @commitlint/cli @commitlint/config-conventional --save-dev` and add the following to `package.json`:
 
 ```typescript
 {
