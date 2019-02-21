@@ -1,6 +1,7 @@
 - FE / Angular
   - [Angular](https://github.com/flowup/knowledge/wiki/Angular)
   - [Kickstart + Project Orchestration](https://github.com/flowup/knowledge/wiki/Angular-Project-Orchestration)
+  - [Prettier](https://github.com/flowup/knowledge/wiki/Prettier)
   - [Typescript](https://github.com/flowup/knowledge/wiki/Typescript)
   - [CSS](https://github.com/flowup/knowledge/wiki/CSS-and-styling)
   - [HTML](https://github.com/flowup/knowledge/wiki/HTML)
