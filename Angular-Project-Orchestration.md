@@ -147,6 +147,9 @@ scripts: {
 }
 ```
 
+# Prettier 
+Add [Prettier](https://github.com/flowup/knowledge/wiki/Prettier) as described here
+
 ## Additional schematics
 Add this in `angular.json` to the `schematics` inside the `@schematics/angular:component`
 ```
