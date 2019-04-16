@@ -32,8 +32,9 @@
   - [Golang](https://github.com/flowup/knowledge/wiki/Golang-editorconfig)
   - [Angular](https://github.com/flowup/knowledge/wiki/Angular2-editorconfig)
 
-- [GIT and Contributing](https://github.com/flowup/knowledge/wiki/GIT-and-Contributing)
-  - [GIT Hooks](https://github.com/flowup/knowledge/wiki/GIT-Hooks)
+- Agile process and SCRUM
+  - [GIT and Contributing](https://github.com/flowup/knowledge/wiki/GIT-and-Contributing)
+    - [GIT Hooks](https://github.com/flowup/knowledge/wiki/GIT-Hooks)
 
 - Internship
   - [FE Requirements](https://github.com/flowup/knowledge/wiki/Frontend-Internship-Requirements)
