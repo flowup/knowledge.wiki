@@ -1,5 +1,4 @@
-> When talking about Angular, we mean the new Angular 2, located on [angular.io](https://angular.io/) website.
-> When talking about javascript, we mean the ES6 standard. [Feature list](https://github.com/lukehoban/es6features).
+> When talking about javascript, we mean the ES6+ standard. [Feature list](https://github.com/lukehoban/es6features).
 > If no prerequisites are mentioned, there are simply no prerequisites :) .
 
 ## 1) Introduction
@@ -13,9 +12,9 @@
 
 ### What will be covered?
 - What is Scrum? How can we use it and what is good about it
-- Simple example of Scrum. Practicing planning poker
+- A simple example of Scrum. Practising planning poker
 - Scrum sprints. How we estimate them. Discussion about best practices
-- Git flow introduction. Simple example of usage within the scrum sprint
+- Git flow introduction. A simple example of usage within the scrum sprint
 - Feature, release and hotfix branches within the git flow system
 - Introduction to bootstrap CSS reference and concept of Angular
 
@@ -25,7 +24,7 @@
 - [Git flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/)
 - [Planning poker](https://www.mountaingoatsoftware.com/agile/planning-poker)
 
-## 2) Scrum and proper git flow, Angular basics (Hands-on)
+## 2) Scrum and git-flow like branching, Angular basics (Hands-on)
 
 ### Basic information
 - Workshop length: ~2h
@@ -38,8 +37,8 @@
 ### What will be covered?
 - Concept of Agile
 - What are epics in agile and why we need them?
-- Stand Ups
-- Practice of planning poker and sprint planning on the real project
+- Stand-Ups
+- The practice of planning poker and sprint planning on the real project
 - Using git flow for the real user stories
 - Building first angular components and sticking them together
 
@@ -47,7 +46,7 @@
 
 ## 3) Writing Angular components with wires to the REST API
 
-# Not yet defined, but planned
+# Not yet defined but planned
 - Introducing [Docker](https://www.docker.com/) (Where "It works on my computer" ends)
 - Hands-on bootstrap 3 (http://getbootstrap.com/)
 - What is [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) ?
@@ -66,16 +65,13 @@
 ### What will be covered?
 - Theory
   - What is gulp and why we need it?
-  - What are pipes?
+  - What are the pipes?
   - Diving into gulp tasks
   - Standard gulp methods (source, destination, watch)
 - Hands-on
   - Building a Typescript, Sass project with vendor libraries
   - Watching for changes in the project
   - Distributing the minimal project (generating `dist` folder)
-
-### Resources
-- [Gulp](http://gulpjs.com/) official documentation
 
 ## x) Agile
 
@@ -91,16 +87,12 @@
 - What is material design?
 - MD surface
 - Content and animation
-- Icons and colors
+- Icons and colours
 - Universal UI design
 
 ### Resources
 - [Material design](https://goo.gl/06wzEi) official documentation
 
-# FlowUp knowledge base workshop
-
-ng2gen
-using ng2gen to generate components
 
 Emmet
 https://designshack.net/articles/css/7-awesome-emmet-html-time-saving-tips/
@@ -108,6 +100,3 @@ http://www.sitepoint.com/faster-workflow-mastering-emmet-part-3/
 Cheat-sheet
 Syntax
 
-Plugins and stuff
-Atom
-pluginy "atom beautify"  "atom-typescript" "emmet" "linter"
