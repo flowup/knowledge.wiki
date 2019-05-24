@@ -7,21 +7,26 @@
 ## TypeScript
 - basics (type annotations; primitive types and `void`)
 - enums and union types
-- classes (`private` and `readonly` qualifiers; using decorators)
-- interfaces, generics, mapped types
+- classes (`private`, `static` and `readonly` qualifiers; using decorators)
+- interfaces, generics, `keyof`
 
 ## Angular
-- project setup and maintanance (Angular CLI, `.angular-cli.json`)
+- project setup and maintenance (Angular CLI, `angular.json`)
 - modules
   - Angular vs TypeScript modules
-  - declaration, provision, export, import
+  - declaration, providers, export, import
 - components
   - databinding
   - usage of common directives (`*ngIf`, `*ngFor`, `[ngClass]`, `[ngStyle]`)
   - inputs, outputs; implementation of 2-way-binding
-  - using getters for state minimization; using setters for optimization
+  - using `@Input()`-decorated setters
+- directives
+  - attribute vs structural directives (passively)
+  - implementation of attribute directives
+  - `@HostBinding()`, `@HostListener()`
 - services
-  - basics (reactive design and implementation; provision and injection)
+  - basics (reactive design and implementation; providers and injection)
+  - `HttpClient` usage
 - reactive forms
   - building (using `FormBuilder` and without it) and binding
   - management (setting and getting state, subscription)
@@ -29,22 +34,30 @@
   - custom controls (`ControlValueAccesor` implementation)
 - pipes
   - usage and implementation
+- interceptors
+- guards
+- routing
+  - routing module configuration
+  - router events; listening to route changes
   
 ## Asynchronous and Reactive Mechanisms
 - basics of Promises (manual creation; creation from Observables)
+- `async`, `await`
 - creation of Observables (`from[Event|Promise]`, `of`, `pipe`)
-- (un-)subscription (`[un]subscribe`, `takeUntil`, `async`)
-- common observable operators (`map`, `filter`, `switchMap`, `combineLatest`, `debounce`, ...)
+- (un-)subscription (`[un]subscribe`, `takeUntil`, `async` pipe)
+- common observable operators (`map`, `filter`, `switchMap`, `mergeMap`, `combineLatest`, `forkJoin`, `debounceTime`, `withLatestFrom`, `take`, `distinctUntilChanged`, `tap`...)
 - `Subject`, `ReplaySubject`, `BehaviorSubject`
 
 ## NgRx
 - ability to design useful state models
 - ability to implement action classes, reducers, effects and selectors
-- chaining with other observables; subscription (`subscribe`/`async`); dispatching
+- subscription (`subscribe`/`async`); dispatching
+- chaining with other observables
 
 ## Styling
 - CSS basics (common CSS3 selectors and properties)
 - flexbox layout and absolute/relative positioning
+- grid layout
 - transitions
 - common SCSS features (nesting, variables, mixins, compile-time expressions)
 
