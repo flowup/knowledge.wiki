@@ -69,3 +69,12 @@
   - smart and dumb components
   - observer pattern and reactive programming
   - flux pattern
+
+-----------------
+
+# References
+- [Tour of Heroes](https://angular.io/tutorial)
+- [Angular Complete Guide](https://www.udemy.com/the-complete-guide-to-angular-2) (ask for credentials)
+- [ReactiveJS](https://www.udemy.com/reactive-js-getting-ready-for-the-next-big-paradigm-shift) (ask for credentials)
+- [NgRx Docs](https://ngrx.io/guide)
+- [ECMAScript 2015+ Workshop Slides](https://github.com/flowup/knowledge/tree/master/talks/es-features)
