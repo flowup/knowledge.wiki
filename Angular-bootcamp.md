@@ -22,3 +22,12 @@ Zdroje:
   ...
 </html>
 ```
+
+# 3. část
+
+Zdroje:
+* [message-list.component.html](https://github.com/flowup/knowledge/blob/ng-bootcamp/ng-bootcamp/03-state-management/message-list.component.html)
+* [message-list.component.css](https://github.com/flowup/knowledge/blob/ng-bootcamp/ng-bootcamp/03-state-management/message-list.component.css)
+* [message.model.ts](https://github.com/flowup/knowledge/blob/ng-bootcamp/ng-bootcamp/03-state-management/message.model.ts)
+* [author.model.ts](https://github.com/flowup/knowledge/blob/ng-bootcamp/ng-bootcamp/03-state-management/author.model.ts)
+* [utils.ts](https://github.com/flowup/knowledge/blob/ng-bootcamp/ng-bootcamp/03-state-management/utils.ts)
