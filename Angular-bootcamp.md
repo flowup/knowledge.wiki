@@ -31,3 +31,31 @@ Zdroje:
 * [message.model.ts](https://github.com/flowup/knowledge/blob/ng-bootcamp/ng-bootcamp/03-state-management/message.model.ts)
 * [author.model.ts](https://github.com/flowup/knowledge/blob/ng-bootcamp/ng-bootcamp/03-state-management/author.model.ts)
 * [utils.ts](https://github.com/flowup/knowledge/blob/ng-bootcamp/ng-bootcamp/03-state-management/utils.ts)
+
+# 4. část
+
+# 5. část
+
+# 6. část
+
+```ts
+const replacements = [
+  { pattern: /:-?\)/g, emoji: '\uD83D\uDE42' },
+  { pattern: /:-?D/g, emoji: '\uD83D\uDE04' },
+  { pattern: /;-?\)/g, emoji: '\uD83D\uDE09' },
+  { pattern: /XD/g, emoji: '\uD83D\uDE06' },
+  { pattern: /:-?\*/g, emoji: '\uD83D\uDE18' },
+  { pattern: /\^\^/g, emoji: '\uD83D\uDE0A' },
+  { pattern: /:-?P/g, emoji: '\uD83D\uDE1B' },
+  { pattern: /;-?P/g, emoji: '\uD83D\uDE1C' },
+  { pattern: /:-?\|/g, emoji: '\uD83D\uDE10' },
+  { pattern: /8-?\)/g, emoji: '\uD83D\uDE0E' },
+  { pattern: /:-?\(/g, emoji: '\uD83D\uDE1E' },
+  { pattern: /:-?[oO]/g, emoji: '\uD83D\uDE2E' },
+  { pattern: /:'-?\(/g, emoji: '\uD83D\uDE22' },
+  { pattern: /></g, emoji: '\uD83D\uDE16' },
+  { pattern: /\+1/g, emoji: '\uD83D\uDC4D' },
+  { pattern: /-1/g, emoji: '\uD83D\uDC4E' },
+  { pattern: /<3/g, emoji: '\uD83D\uDC93' },
+];
+```
