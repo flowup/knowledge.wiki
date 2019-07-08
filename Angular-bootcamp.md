@@ -64,3 +64,34 @@ const replacements = [
   { pattern: /<3/g, emoji: '\uD83D\uDC93' },
 ];
 ```
+
+# 7. část
+
+Zdroje:
+* [like.model.ts](https://github.com/flowup/knowledge/blob/ng-bootcamp/ng-bootcamp/07-advanced-rxjs/like.model.ts)
+* úprava `index.html`:
+```html
+<html lang="en">
+  <head>
+    ...
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+  </head>
+  ...
+</html>
+```
+* úprava `message.component.html`:
+```html
+<div class="message">
+  ...
+  <div class="text-wrapper">
+    <div class="text">{{ message.text | emoji }}</div>
+    <div class="likes">
+      <i class="material-icons like-icon">thumb_up</i>
+      <span class="likes-count">LIKES</span>
+    </div>
+  </div>
+</div>
+```
