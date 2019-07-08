@@ -1,7 +1,7 @@
 # 1. část
 
 # 2. část
-Slidy: [Google Slides](https://docs.google.com/presentation/d/1cJiNRHYA3rU1GTtvrXnI-cbpLNuMKmlj3NXb_bgnSD8/edit?usp=sharing)
+Slidy: [Google Slides](https://docs.google.com/presentation/d/1prMT-mzkXOF-PLgy8o4U0wiMTurdmVp0PgLaT9fEuNI/edit?usp=sharing)
 
 Zdroje:
 * [message.component.html](https://github.com/flowup/knowledge/blob/ng-bootcamp/ng-bootcamp/02-typescript-components/message.component.html)
