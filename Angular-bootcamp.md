@@ -37,6 +37,10 @@ Zdroje:
 
 # 5. část
 
+Zdroje:
+* [message-form.component.html](https://github.com/flowup/knowledge/blob/ng-bootcamp/ng-bootcamp/05-forms/message-form.component.html)
+* [message-form.component.css](https://github.com/flowup/knowledge/blob/ng-bootcamp/ng-bootcamp/05-forms/message-form.component.css)
+
 # 6. část
 
 ```ts
