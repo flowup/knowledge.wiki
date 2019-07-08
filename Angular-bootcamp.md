@@ -95,3 +95,26 @@ Zdroje:
   </div>
 </div>
 ```
+
+# 8. část
+
+Zdroje:
+* úprava `message.component.css`:
+```css
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.message {
+  padding: 20px 25px;
+  animation: fade-in 1s ease-in;
+}
+
+...
+```
