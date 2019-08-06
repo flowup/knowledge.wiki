@@ -4,11 +4,13 @@
 
 All workshop materials can be found after workshops [here](https://drive.google.com/open?id=0B8-mo-EiVU5NelBySmJoZHVjMDQ)
 
-### Contribution notes
-
-- contact [Peter](https://github.com/petomalina) or [Vojto](https://github.com/vmasek) for now.
-
 ## Working With This Wiki
+
+- :wrench: [I want to contribute to an area]()
+- :wrench: [I had a workshop, what now?]()
+- :wrench: [Something is missing]()
+
+In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or [Vojto](https://github.com/vmasek) for now.
 
 ## Knowledge Areas Index
 
