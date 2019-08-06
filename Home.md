@@ -12,6 +12,7 @@ All workshop materials can be found after workshops [here](https://drive.google.
 
 - :heavy_check_mark: [Golang]()
 - :wrench: [Cloud]()
+  - :wrench: [Docker]()
   - :heavy_check_mark: [Kubernetes]()
   - :heavy_check_mark: [Istio]()
   - :wrench: [Terraform]()
