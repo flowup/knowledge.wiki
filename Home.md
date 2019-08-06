@@ -30,3 +30,10 @@ In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or 
   - :wrench: [Culture]()
 
 ## Workshop Registry
+
+- :wrench: [Cloud]()
+  - :wrench: [Docker]()
+  - :wrench: [Kubernetes]()
+  - :wrench: [Istio]()
+  - :wrench: [Terraform]()
+  - :wrench: [Cloud Build]()
