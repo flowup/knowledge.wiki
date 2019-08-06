@@ -8,7 +8,7 @@ All workshop materials can be found after workshops [here](https://drive.google.
 
 - contact [Peter](https://github.com/petomalina) or [Vojto](https://github.com/vmasek) for now.
 
-## Knowledge Areas
+## Knowledge Areas Index
 
 - :heavy_check_mark: [Golang]()
 - :wrench: [Cloud]()
@@ -24,3 +24,5 @@ All workshop materials can be found after workshops [here](https://drive.google.
 - [SEO]()
 - :wrench: [DevOps]()
   - :wrench: [Culture]()
+
+## Workshop Registry
