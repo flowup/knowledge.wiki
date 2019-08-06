@@ -8,6 +8,8 @@ All workshop materials can be found after workshops [here](https://drive.google.
 
 - contact [Peter](https://github.com/petomalina) or [Vojto](https://github.com/vmasek) for now.
 
+## Working With This Wiki
+
 ## Knowledge Areas Index
 
 - :heavy_check_mark: [Golang]()
