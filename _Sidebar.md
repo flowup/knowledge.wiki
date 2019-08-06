@@ -9,8 +9,6 @@
   - [HTML](https://github.com/flowup/knowledge/wiki/HTML)
   - [RxJS](https://github.com/flowup/knowledge/wiki/RxJS)
   - [NgRx](https://github.com/flowup/knowledge/wiki/NgRx)
-  - [Moment.js](https://github.com/flowup/knowledge/wiki/Moment.js)
-  - [Tether](https://github.com/flowup/knowledge/wiki/Tether)
   - [Common project modules](https://github.com/flowup/knowledge/wiki/Common-project-modules)
   - [Code constructions](https://github.com/flowup/knowledge/wiki/Code)
   - [d3](https://github.com/flowup/knowledge/wiki/d3)
