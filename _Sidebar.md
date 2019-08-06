@@ -26,7 +26,7 @@
   - [CI/CD: Google Cloud Builder](https://github.com/flowup/knowledge/wiki/Google-Cloud-Builder)
   - [Kubernetes](https://github.com/flowup/knowledge/wiki/Kubernetes)
   - [Helm](https://github.com/flowup/knowledge/wiki/Helm)
-  - [IaaS: Terraform](https://github.com/flowup/knowledge/wiki/Terraform)
+  - [IaaC: Terraform](https://github.com/flowup/knowledge/wiki/Terraform)
 
 - [Editorconfig](https://github.com/flowup/knowledge/wiki/Editorconfig)
   - [Golang](https://github.com/flowup/knowledge/wiki/Golang-editorconfig)
