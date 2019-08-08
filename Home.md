@@ -23,6 +23,7 @@ In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or 
   - :wrench: [Cloud Build]()
   - :wrench: [Certifications]()
 - [Angular]()
+  - [Codestyle]()
   - [RxJS]()
   - [SSR]()
 - [SEO]()
