@@ -25,10 +25,11 @@ In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or 
   - :wrench: [Codestyle]()
   - :wrench: [RxJS]()
   - :wrench: [SSR]()
-- [SEO]()
+- :wrench: [SEO]()
 - :wrench: [DevOps]()
   - :wrench: [Culture]()
   - :wrench: [Continuous Integration/Delivery]()
+- :thinking: [GSuite]()
 
 ## Workshop Registry
 
