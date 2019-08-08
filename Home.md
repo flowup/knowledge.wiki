@@ -39,3 +39,4 @@ In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or 
   - :wrench: [Istio]()
   - :wrench: [Terraform]()
   - :wrench: [Cloud Build]()
+- :wrench: [Angular]()
