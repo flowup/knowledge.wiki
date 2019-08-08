@@ -14,21 +14,21 @@ In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or 
 
 ## Knowledge Areas Index
 
-- :heavy_check_mark: [Golang]()
+- :heavy_check_mark: [(Beginner) Golang]()
 - :wrench: [Cloud]()
   - :wrench: [Docker]()
+  - :wrench: [Terraform]()
   - :heavy_check_mark: [Kubernetes]()
   - :heavy_check_mark: [Istio]()
-  - :wrench: [Terraform]()
-  - :wrench: [Cloud Build]()
   - :wrench: [Certifications]()
-- [Angular]()
-  - [Codestyle]()
-  - [RxJS]()
-  - [SSR]()
+- :wrench: [Angular]()
+  - :wrench: [Codestyle]()
+  - :wrench: [RxJS]()
+  - :wrench: [SSR]()
 - [SEO]()
 - :wrench: [DevOps]()
   - :wrench: [Culture]()
+  - :wrench: [Continuous Integration/Delivery]()
 
 ## Workshop Registry
 
