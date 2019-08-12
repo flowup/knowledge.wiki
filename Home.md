@@ -18,7 +18,7 @@ In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or 
 - :wrench: [Cloud]()
   - :wrench: [Docker]()
   - :wrench: [Terraform]()
-  - :heavy_check_mark: [Kubernetes]()
+  - :heavy_check_mark: [Kubernetes](https://github.com/flowup/knowledge/wiki/Kubernetes-Knowledge-Path)
   - :heavy_check_mark: [Istio]()
   - :wrench: [Certifications]()
 - :wrench: [Angular]()
