@@ -16,7 +16,7 @@ In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or 
 
 - :heavy_check_mark: [(Beginner) Golang]()
 - :wrench: [Cloud]()
-  - :wrench: [Docker]()
+  - :heavy_check_mark: [Docker](https://github.com/flowup/knowledge/wiki/Docker-Knowledge-Path)
   - :wrench: [Terraform]()
   - :heavy_check_mark: [Kubernetes](https://github.com/flowup/knowledge/wiki/Kubernetes-Knowledge-Path)
   - :heavy_check_mark: [Istio](https://github.com/flowup/knowledge/wiki/Istio-Knowledge-Path)
