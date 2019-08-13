@@ -5,5 +5,5 @@
 
 ## Casual Slack Channels
 
-- [Gaming](https://app.slack.com/client/T0MQ67H0E/CMAQKUA4Q) is dedicated to pc and mobile gaming discussions.
+- [#gaming](https://app.slack.com/client/T0MQ67H0E/CMAQKUA4Q) is dedicated to pc and mobile gaming discussions.
 - [#liga-fotbalek](https://app.slack.com/client/T0MQ67H0E/CH9PDNHR9) is dedicated to the table football league.
