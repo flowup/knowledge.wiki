@@ -1,0 +1,9 @@
+## Main Slack Channels
+
+- [#gcp-training](https://app.slack.com/client/T0MQ67H0E/CFZ1XQNHF) is dedicated to training on the Google Cloud Platform.
+- [#share-tech](https://app.slack.com/client/T0MQ67H0E/CMD00BQ0N) is dedicated to announcing *workshops* and technological announcements.
+
+## Casual Slack Channels
+
+- [Gaming](https://app.slack.com/client/T0MQ67H0E/CMAQKUA4Q) is dedicated to pc and mobile gaming discussions.
+- [#liga-fotbalek](https://app.slack.com/client/T0MQ67H0E/CH9PDNHR9) is dedicated to the table football league.
