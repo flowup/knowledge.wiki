@@ -12,6 +12,10 @@ All workshop materials can be found after workshops [here](https://drive.google.
 
 In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or [Vojto](https://github.com/vmasek) for now.
 
+## Slack & Communication
+
+[Whole Page]() is dedicated to this topic.
+
 ## Knowledge Areas Index
 
 - :heavy_check_mark: [(Beginner) Golang](https://github.com/flowup/knowledge/wiki/Go-Knowledge-Path)
