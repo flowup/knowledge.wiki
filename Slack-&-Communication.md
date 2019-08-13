@@ -7,3 +7,7 @@
 
 - [#gaming](https://app.slack.com/client/T0MQ67H0E/CMAQKUA4Q) is dedicated to pc and mobile gaming discussions.
 - [#liga-fotbalek](https://app.slack.com/client/T0MQ67H0E/CH9PDNHR9) is dedicated to the table football league.
+
+## Invite-Only Channels
+
+- [#education](https://app.slack.com/client/T0MQ67H0E/GM3HRFXFB) is dedicated to creating new content, courses and workshops (@peto for possible invites)
