@@ -1,22 +1,22 @@
 # Welcome to FlowUp knowledgebase.
 
-### Workshops
-
-All workshop materials can be found after workshops [here](https://drive.google.com/open?id=0B8-mo-EiVU5NelBySmJoZHVjMDQ)
-
-## Working With This Wiki
+## :wrench: Working With This Wiki
 
 - :wrench: [I want to contribute to an area]()
 - :wrench: [I had a workshop, what now?]()
 - :wrench: [Something is missing]()
 
-In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or [Vojto](https://github.com/vmasek) for now.
+In case you are unsure, please contact [Peter](https://github.com/petomalina) or [Vojto](https://github.com/vmasek) for now.
 
-## Slack & Communication
+## :speech_balloon: Slack & Communication
 
 [Whole Page](https://github.com/flowup/knowledge/wiki/Slack-&-Communication) is dedicated to this topic.
 
-## Knowledge Areas Index
+## :hammer_and_wrench: Workshops
+
+All workshop materials can be found after workshops [here](https://drive.google.com/open?id=0B8-mo-EiVU5NelBySmJoZHVjMDQ)
+
+## :bulb: Knowledge Areas Index
 
 - :heavy_check_mark: [(Beginner) Golang](https://github.com/flowup/knowledge/wiki/Go-Knowledge-Path)
 - :wrench: [Cloud]()
@@ -35,7 +35,7 @@ In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or 
   - :wrench: [Continuous Integration/Delivery]()
 - :thinking: [GSuite]()
 
-## Workshop Registry
+## :hammer_and_wrench: Workshop Registry
 
 - :wrench: [Cloud]()
   - :wrench: [Docker]()
@@ -45,7 +45,7 @@ In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or 
   - :wrench: [Cloud Build]()
 - :wrench: [Angular]()
 
-## Bootcamps
+## :tent: Bootcamps
 
 - :wrench: [Angular]()
 - :wrench: [Golang]()
