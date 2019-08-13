@@ -28,6 +28,7 @@ All workshop materials can be found after workshops [here](https://drive.google.
 - :wrench: [Angular]()
   - :wrench: [Codestyle]()
   - :wrench: [RxJS]()
+  - :wrench: [State Management]()
   - :wrench: [SSR]()
 - :wrench: [SEO]()
 - :wrench: [DevOps]()
