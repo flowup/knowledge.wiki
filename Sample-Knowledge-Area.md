@@ -1,5 +1,6 @@
 # Writing Knowledge Areas
 
+* Estimated Time: 1md
 * Prerequisites: none
 * Description: The individual learns what is Kubernetes, what are the advantages and disadvantages of running application in Kubernetes. This skill includes knowledge of basic Kubernetes resources – Pod, Service, Deployment, Configmap, Secret.
 * Reference:     [Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/)
