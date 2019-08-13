@@ -1,14 +1,14 @@
 # Writing Knowledge Areas
 
-:hourglass: **Estimated Time**
+### :hourglass_flowing_sand: Estimated Time :hourglass_flowing_sand: 
 
 1MD
 
-:notebook: **Prerequisites**
+### :spiral_notepad: Prerequisites
 
-none
+- Markdown
 
-:pencil2: **Description**
+### :pencil2: Description
 
 The individual learns what is Kubernetes, what are the advantages and disadvantages of running application in Kubernetes. This skill includes knowledge of basic Kubernetes resources – Pod, Service, Deployment, Configmap, Secret.
 
@@ -18,7 +18,7 @@ The individual learns what is Kubernetes, what are the advantages and disadvanta
 
 :guardsman: **Principal**:
 
--
+Samuel Lakatoš
 
 :pen: **Curriculum**
 
@@ -29,4 +29,4 @@ The individual learns what is Kubernetes, what are the advantages and disadvanta
 
 :1st_place_medal: **Test**
 
--
+- wqeqweqe
