@@ -14,7 +14,7 @@ In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or 
 
 ## Knowledge Areas Index
 
-- :heavy_check_mark: [(Beginner) Golang]()
+- :heavy_check_mark: [(Beginner) Golang](https://github.com/flowup/knowledge/wiki/Go-Knowledge-Path)
 - :wrench: [Cloud]()
   - :heavy_check_mark: [Docker](https://github.com/flowup/knowledge/wiki/Docker-Knowledge-Path)
   - :wrench: [Terraform]()
