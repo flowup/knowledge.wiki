@@ -18,7 +18,7 @@ All workshop materials can be found after workshops [here](https://drive.google.
 
 ## :bulb: Knowledge Areas Index
 
-- :heavy_check_mark: [(Beginner) Golang](https://github.com/flowup/knowledge/wiki/Go-Knowledge-Path)
+- :heavy_check_mark: [Golang](https://github.com/flowup/knowledge/wiki/Go-Knowledge-Path)
 - :wrench: [Cloud]()
   - :heavy_check_mark: [Docker](https://github.com/flowup/knowledge/wiki/Docker-Knowledge-Path)
   - :wrench: [Terraform]()
