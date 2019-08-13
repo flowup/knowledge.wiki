@@ -14,7 +14,7 @@ In case you are unsure, pleasecontact [Peter](https://github.com/petomalina) or 
 
 ## Slack & Communication
 
-[Whole Page]() is dedicated to this topic.
+[Whole Page](https://github.com/flowup/knowledge/wiki/Slack-&-Communication) is dedicated to this topic.
 
 ## Knowledge Areas Index
 
