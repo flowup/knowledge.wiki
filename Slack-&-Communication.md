@@ -10,4 +10,6 @@
 
 ## Invite-Only Channels
 
-- [#education](https://app.slack.com/client/T0MQ67H0E/GM3HRFXFB) is dedicated to creating new content, courses and workshops (@peto for possible invites)
+These channels are dedicated to work-groups that have a limited number of members but often invite outside collaborators to their meetings. Please contact their captains in case you want to join them.
+
+- [#education](https://app.slack.com/client/T0MQ67H0E/GM3HRFXFB) is dedicated to creating new content, courses, and workshops (@peto for possible invites)
