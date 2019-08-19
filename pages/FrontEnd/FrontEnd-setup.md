@@ -1,18 +1,18 @@
-Repositories to install latest nodejs and npm, solving node issues with not existing or old repos and versions
+# FrontEnd setup
+
+## Code style
+ 1) Save this file somewhere on your disk
+    - [Coding style XML file](https://github.com/flowup/knowledge/blob/master/FlowUp%20Coding%20Style.xml)
+2) Open IDE WebStorm/Idea/GoLand
+    - **File**->**Settings**->**Editor**->**Code Style**->**Manage**->**Import**
+
+## NodeJS & NPM
+ - sometimes it is a problem to install LTS NodeJS from linux distro repository.
+ 
+ **NOTICE: Always make sure you have LTS installed**
+ 
+ These are repositories to install LTS/latest nodejs and npm, solving node issues with not existing or old repos and versions
 
 https://github.com/nodesource/distributions
 
 https://github.com/nodesource/distributions#rpm
-
-#### Fedora/CentOS/RHEL/...
-
-```bash
-curl -sL https://rpm.nodesource.com/setup_5.x | bash -
-sudo dnf install -y nodejs
-```
-
-if this doesn't work, try this one:
-
-```bash
-wget -qO- https://gist.githubusercontent.com/trajakovic/ad9f91776dea3b495db0/raw/fedora-install-nodejs.sh | sudo bash
-```
