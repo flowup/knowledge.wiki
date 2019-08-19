@@ -18,6 +18,6 @@ Finally, add a `commitlint.config.js` file to project root with the following co
 
 ```javascript
 module.exports = {
-  extends: ['@commitlint/config-conventional']
+  extends: ['@commitlint/config-conventional'],
 };
 ```

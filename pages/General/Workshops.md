@@ -4,13 +4,16 @@
 ## 1) Introduction
 
 ### Basic information
+
 - Workshop length: ~1-2h
 
 ### Prerequisites
+
 - [Git basics](https://git-scm.com/)
 - Knowledge of any programming language
 
 ### What will be covered?
+
 - What is Scrum? How can we use it and what is good about it
 - A simple example of Scrum. Practising planning poker
 - Scrum sprints. How we estimate them. Discussion about best practices
@@ -19,6 +22,7 @@
 - Introduction to bootstrap CSS reference and concept of Angular
 
 ### Resources
+
 - [What is Scrum? (video)](https://www.youtube.com/watch?v=XU0llRltyFM)
 - [Bootstrap CSS reference](http://getbootstrap.com/css/)
 - [Git flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/)
@@ -27,14 +31,17 @@
 ## 2) Scrum and git-flow like branching, Angular basics (Hands-on)
 
 ### Basic information
+
 - Workshop length: ~2h
 
 ### Prerequisites
+
 - Base knowledge of the Scrum (stories, release, sprinting, planning poker)
 - [Git flow](http://danielkummer.github.io/git-flow-cheatsheet/) theory based on the previous workshop
 - [Angular architecture](https://angular.io/docs/ts/latest/guide/architecture.html) basics
 
 ### What will be covered?
+
 - Concept of Agile
 - What are epics in agile and why we need them?
 - Stand-Ups
@@ -47,6 +54,7 @@
 ## 3) Writing Angular components with wires to the REST API
 
 # Not yet defined but planned
+
 - Introducing [Docker](https://www.docker.com/) (Where "It works on my computer" ends)
 - Hands-on bootstrap 3 (http://getbootstrap.com/)
 - What is [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) ?
@@ -59,10 +67,12 @@
 ## x) Working with [Gulp](http://gulpjs.com/)
 
 ### Prerequisites
+
 - Installed [Nodejs > 5.6.0](https://nodejs.org/en/)
 - Basics of Javascript (Typescript is welcome)
 
 ### What will be covered?
+
 - Theory
   - What is gulp and why we need it?
   - What are the pipes?
@@ -76,6 +86,7 @@
 ## x) Agile
 
 ### What will be covered?
+
 - What is Agile development?
 - What is Scrum?
 
@@ -84,6 +95,7 @@
 ## x) [Material design](https://goo.gl/06wzEi) introduction
 
 ### What will be covered?
+
 - What is material design?
 - MD surface
 - Content and animation
@@ -91,12 +103,11 @@
 - Universal UI design
 
 ### Resources
-- [Material design](https://goo.gl/06wzEi) official documentation
 
+- [Material design](https://goo.gl/06wzEi) official documentation
 
 Emmet
 https://designshack.net/articles/css/7-awesome-emmet-html-time-saving-tips/
 http://www.sitepoint.com/faster-workflow-mastering-emmet-part-3/
 Cheat-sheet
 Syntax
-

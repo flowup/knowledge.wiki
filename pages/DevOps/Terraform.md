@@ -4,15 +4,15 @@ Terraform is tool for managing infrastructure as a code. We should aim to have a
 
 [Terraform Provider](https://www.terraform.io/docs/providers/) is a set of resources that can be declared in a code. Common used providers @FlowUp:
 
-* [Google Cloud](https://www.terraform.io/docs/providers/google/index.html)
-* [GitHub](https://www.terraform.io/docs/providers/github/index.html)
-* [Helm](https://www.terraform.io/docs/providers/helm/index.html)
-* [Kubernetes](https://www.terraform.io/docs/providers/kubernetes/index.html)
-* [Template](https://www.terraform.io/docs/providers/template/index.html)
+- [Google Cloud](https://www.terraform.io/docs/providers/google/index.html)
+- [GitHub](https://www.terraform.io/docs/providers/github/index.html)
+- [Helm](https://www.terraform.io/docs/providers/helm/index.html)
+- [Kubernetes](https://www.terraform.io/docs/providers/kubernetes/index.html)
+- [Template](https://www.terraform.io/docs/providers/template/index.html)
 
 # Modules
 
-Modules are used within Terraform to create reusable parts of the infrastructure. Modules wrap different resources from different providers. 
+Modules are used within Terraform to create reusable parts of the infrastructure. Modules wrap different resources from different providers.
 
 ## Testing
 
@@ -22,9 +22,10 @@ Modules can be tested with Terraform testing framework [Terratest](https://githu
 
 ## Remote state
 
-Each Terraform configuration should include configuration of remote state. Remote state is needed to make sure that everyone who is responsible for infrastructure uses the same state. Otherwise, this can lead to inconsistencies between environment and state file. 
+Each Terraform configuration should include configuration of remote state. Remote state is needed to make sure that everyone who is responsible for infrastructure uses the same state. Otherwise, this can lead to inconsistencies between environment and state file.
 
 State can be defined by adding this to `main.tf`:
+
 ```hcl
 terraform {
   backend "gcs" {

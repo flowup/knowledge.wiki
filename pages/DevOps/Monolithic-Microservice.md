@@ -3,9 +3,11 @@ Monolithic Microservice is an approach that recommends lower levels of abstracti
 > :bulb: Don't use this approach on multi-database or multi-purpose services. Use classic MVC or another layering method instead.
 
 ## The Classical Approach
+
 The classical approach prohibits usage of global objects and singleton, making every part of the project abstract - everything needed is passed into the constructor or function.
 
 The service may then look like this:
+
 ```go
 type Users struct {
   DB *gorm.DB
@@ -30,6 +32,7 @@ This approach makes testing really easy as all we really need to do is mock all 
 ## The Monolithic Microservice Approach
 
 We'll describe a single service that is implemented with the package abstraction. The monolithic packaging looks like this:
+
 ```
 users/
 ├── providers/

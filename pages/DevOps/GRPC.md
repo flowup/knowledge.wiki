@@ -3,6 +3,7 @@ https://github.com/grpc/grpc-go
 https://developers.google.com/protocol-buffers/docs/proto3
 
 Run GRPC Server
+
 ```go
 svc := NewDummyService()
 lis, err := net.Listen("tcp", viper.GetString("server.binds.grpc"))
@@ -17,7 +18,9 @@ if err := s.Serve(lis); err != nil {
     log.Fatalf("grpc: failed to serve: %v", err)
 }
 ```
+
 Run GRPC HTTP Gateway
+
 ```go
 ctx := context.Background()
 ctx, cancel := context.WithCancel(ctx)

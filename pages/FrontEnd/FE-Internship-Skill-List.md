@@ -1,16 +1,19 @@
 # Minimum Knowledge Gained in Successful FE Internship
 
 ## JavaScript
+
 - everything listed in ES2015+ workshop slides
 - Node, NPM, `package.json` (basic understanding)
 
 ## TypeScript
+
 - basics (type annotations; primitive types and `void`)
 - enums and union types
 - classes (`private`, `static` and `readonly` qualifiers; using decorators)
 - interfaces, generics, `keyof`
 
 ## Angular
+
 - project setup and maintenance (Angular CLI, `angular.json`)
 - modules
   - Angular vs TypeScript modules
@@ -37,10 +40,12 @@
 - interceptors
 - guards
 - routing
+
   - routing module configuration
   - router events; listening to route changes
-  
+
 ## Asynchronous and Reactive Mechanisms
+
 - basics of Promises (manual creation; creation from Observables)
 - `async`, `await`
 - creation of Observables (`from[Event|Promise]`, `of`, `pipe`)
@@ -49,12 +54,14 @@
 - `Subject`, `ReplaySubject`, `BehaviorSubject`
 
 ## NgRx
+
 - ability to design useful state models
 - ability to implement action classes, reducers, effects and selectors
 - subscription (`subscribe`/`async`); dispatching
 - chaining with other observables
 
 ## Styling
+
 - CSS basics (common CSS3 selectors and properties)
 - flexbox layout and absolute/relative positioning
 - grid layout
@@ -62,6 +69,7 @@
 - common SCSS features (nesting, variables, mixins, compile-time expressions)
 
 ## Principles, Paradigms, Architectures and Habits
+
 - knowledge of commonly used design/implementation patterns at FlowUp
 - active knowledge of functional constructs in JS/TS
 - intuitive theoretical understanding of:
@@ -70,9 +78,10 @@
   - observer pattern and reactive programming
   - flux pattern
 
------------------
+---
 
 # References
+
 - [Tour of Heroes](https://angular.io/tutorial)
 - [Angular Complete Guide](https://www.udemy.com/the-complete-guide-to-angular-2) (ask for credentials)
 - [ReactiveJS](https://www.udemy.com/reactive-js-getting-ready-for-the-next-big-paradigm-shift) (ask for credentials)

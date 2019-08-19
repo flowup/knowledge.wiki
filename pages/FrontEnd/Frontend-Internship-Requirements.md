@@ -10,6 +10,7 @@ We use Git as a versioning tool for each project we do. Projects are commonly ho
 also comes with the ability to use Git and Github.
 
 Here are handy links that may teach you how to use these tools:
+
 - [Git Official page](https://git-scm.com/) - you can download git here
 - [Learn Git by Github (and Codecademy)](https://try.github.io) - this is where you may want to start
 - [Git & Github course of Udacity](https://www.udacity.com/course/how-to-use-git-and-github--ud775)
@@ -17,6 +18,7 @@ Here are handy links that may teach you how to use these tools:
 ## Technologies
 
 Frontend internships are gonna teach you a lot about [Angular](https://angular.io/), but there are several prerequisites that you should be familiar with.
+
 - [Angular](https://malcoded.com/posts/angular-beginners-guide) beginner's guide
 - [HTML & CSS at Codecademy](https://www.codecademy.com/learn/web) should help you to understand basics of web pages if you are a newcomer
 - [SCSS](http://sass-lang.com/) helps to better organize CSS code and is widely used within FlowUp

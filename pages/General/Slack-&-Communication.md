@@ -1,7 +1,7 @@
 ## Main Slack Channels
 
 - [#gcp-training](https://app.slack.com/client/T0MQ67H0E/CFZ1XQNHF) is dedicated to training on the Google Cloud Platform.
-- [#share-tech](https://app.slack.com/client/T0MQ67H0E/CMD00BQ0N) is dedicated to announcing *workshops* and technological announcements.
+- [#share-tech](https://app.slack.com/client/T0MQ67H0E/CMD00BQ0N) is dedicated to announcing _workshops_ and technological announcements.
 - [#events](https://app.slack.com/client/T0MQ67H0E/CMD04UF8E) is dedicated to announcing work-related events.
 
 ## Casual Slack Channels

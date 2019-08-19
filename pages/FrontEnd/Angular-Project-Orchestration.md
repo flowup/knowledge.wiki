@@ -1,24 +1,28 @@
 # Creating new Angular project
- - **Important**: Please do not skip steps when creating a new Angular project
+
+- **Important**: Please do not skip steps when creating a new Angular project
 
 ## Generate project
- - When creating new project always use the Angular CLI tool (`ng`)
-   - if already installed **verify** that it is in version **^6.0.0** with `ng -v`
- - generate new project with 
-   `ng new {{customer-project}} --style=scss --prefix={{prefix}} --routing=true`
-    - `{{customer-project}}` is pair of customer name and project name, for example: `kvasar-permweb`, `kiwi-kapla` or `flowup-web`
-      - sometimes there needs to be added a frontend suffix like `customer-project-fe`
-    - `--style=scss` will set default style to SCSS
-    - `{{prefix}}` will represent application prefix, in most of the existing projects we have the default `app` prefix, however, the best prefix is something that will identify projects components *(name of the project or customer, alternatively combination of customer and project initials)*
+
+- When creating new project always use the Angular CLI tool (`ng`)
+  - if already installed **verify** that it is in version **^6.0.0** with `ng -v`
+- generate new project with
+  `ng new {{customer-project}} --style=scss --prefix={{prefix}} --routing=true`
+  - `{{customer-project}}` is pair of customer name and project name, for example: `kvasar-permweb`, `kiwi-kapla` or `flowup-web`
+    - sometimes there needs to be added a frontend suffix like `customer-project-fe`
+  - `--style=scss` will set default style to SCSS
+  - `{{prefix}}` will represent application prefix, in most of the existing projects we have the default `app` prefix, however, the best prefix is something that will identify projects components _(name of the project or customer, alternatively combination of customer and project initials)_
 
 ## First steps after generating new project
- - run `npm audit fix --all` to audit and update packages with vulnerabilities
- - run `npm install @angular/language-service --save-dev` to activate Angular language service support in WebStorm (or other supported IDE)
- - copypaste these additional useful files to the project's root
+
+- run `npm audit fix --all` to audit and update packages with vulnerabilities
+- run `npm install @angular/language-service --save-dev` to activate Angular language service support in WebStorm (or other supported IDE)
+- copypaste these additional useful files to the project's root
 
 ### Angular CLI configuration
 
 add the following to angular.json's `architect.build.options` property:
+
 ```json
       "stylePreprocessorOptions": {
         "includePaths": [
@@ -28,10 +32,11 @@ add the following to angular.json's `architect.build.options` property:
 ```
 
 - thanks to include paths `"."` you should be able to import scss files with relative path names
+
 ```scss
 @import 'variables'; // style located at src/
 @import '~@angular/material/prebuilt-themes/indigo-pink.css'; // style from node_modules
-``` 
+```
 
 ### Default style reset
 
@@ -40,7 +45,8 @@ put this style to your `style.scss` in `src`
 ```css
 /** WARNING: Do NOT import this file in any component style */
 
-html, body {
+html,
+body {
   height: 100%;
 }
 
@@ -55,13 +61,15 @@ body {
   box-sizing: border-box;
 }
 
-input {  /* stylelint-disable-line selector-max-type */
+input {
+  /* stylelint-disable-line selector-max-type */
   border: none;
   background: none;
 }
 ```
 
 ### TS Lint immutable
+
 - run `npm install tslint-immutable --save-dev` to install tslint-immutable
 
 ### TS Lint
@@ -71,7 +79,9 @@ put [tslint.json](https://github.com/flowup/knowledge/blob/master/tslint.json) i
 **note** do not forget to change the component prefix rule to match the project `{{prefix}}`
 
 **note** do not forget that after adding this TS Lint, you might need to resolve some errors in generated files, these are some of them:
- - methods return types in `app.po.ts`
+
+- methods return types in `app.po.ts`
+
 ```typescript
 import { browser, by, element } from 'protractor';
 import { promise as wdpromise } from 'selenium-webdriver';
@@ -87,7 +97,7 @@ export class /* CLI generated class name */ {
 }
 ```
 
- - karma loaded function in `test.ts`
+- karma loaded function in `test.ts`
 
 ```typescript
 declare const __karma__: any;
@@ -101,11 +111,13 @@ __karma__.loaded = function(): any {
 - rewrite console.log to console.info
 
 ```typescript
-platformBrowserDynamic().bootstrapModule(AppModule)
+platformBrowserDynamic()
+  .bootstrapModule(AppModule)
   .catch(err => console.info(err));
 ```
 
- - add compiler option to `tsconfig.json` in project's root
+- add compiler option to `tsconfig.json` in project's root
+
 ```json
   "compilerOptions": {
       ...
@@ -119,7 +131,8 @@ platformBrowserDynamic().bootstrapModule(AppModule)
       ...
   }
 ```
- - run `ng lint --fix` or `ng-lint {{project-source-code}} --fix` if it fails because of multiple projects (e2e)
+
+- run `ng lint --fix` or `ng-lint {{project-source-code}} --fix` if it fails because of multiple projects (e2e)
 
 ### Style lint
 
@@ -128,6 +141,7 @@ for "stylelint": "^8.2.0"
 
 run `npm install stylelint --save-dev`
 add this line in `package.json`
+
 ```typescript
 scripts: {
 ...
@@ -139,6 +153,7 @@ scripts: {
 ### HTML lint
 
 For basic HTML linting add [.htmlhintrc](https://github.com/flowup/knowledge/blob/master/.htmlhintrc) into the project root, run `npm install htmlhint --save-dev` and add the following line to `package.json`:
+
 ```typescript
 scripts: {
 ...
@@ -147,17 +162,22 @@ scripts: {
 }
 ```
 
-# Prettier 
+# Prettier
+
 Add [Prettier](https://github.com/flowup/knowledge/wiki/Prettier) as described here
 
 ## Additional schematics
+
 Add this in `angular.json` to the `schematics` inside the `@schematics/angular:component`
+
 ```
 "changeDetection": "OnPush",
 ```
 
 # NGRX store, effect, tools
+
 - if project will use NGRX for state management, run `ng add @ngrx/store`, `ng add @ngrx/store-devtools`, `ng add @ngrx/effects`, `ng add @ngrx/entity`. Adding `entity` might show error about not supporting schematics, it is not a problem.
 
 # Material design
+
 - if project will use material design, run `ng add @angular/material`

@@ -1,4 +1,5 @@
 # How to enable Golang code checks during builds
+
 _This guide describes the use of the [mgechev/revive](https://github.com/mgechev/revive) project._
 
 <p align="center">
@@ -10,21 +11,26 @@ When you enable this _revive_, every build will fail unless it meets the require
 Since `revive` lints the individual files in separate goroutines, it outperforms `golint` about 4 times. Also, `revive` can be extended by [custom rules](https://github.com/mgechev/revive#custom-rule).
 
 ## Enabling checks
+
 To enable checks during a build, two additional lines are required in **Dockerfile**:
+
 ```dockerfile
 RUN go get -u github.com/mgechev/revive
 RUN revive -formatter stylish -config revive-config.toml -exclude ./vendor/... ./...
 ```
 
-The first command downloads the package via `go get`. 
+The first command downloads the package via `go get`.
 The second command invokes the check:
+
 - `-formatter stylish` formats the output message to the most suitable form for a build log. The list of available formatter can be found [here](https://github.com/mgechev/revive#available-formatters).
 - `-config revive-config.toml` passes the configuration file to _revive_. The content of the configuration file will be described below.
 - `-exclude ./vendor/...` excludes the vendor directory from checks.
 - `./...` will check every file in a project.
 
 ### Configuration file
+
 This is an example of recommended configuration:
+
 ```toml
 # When set to false, ignores files with "GENERATED" header, similar to golint
 ignoreGeneratedHeader = true
@@ -70,4 +76,3 @@ warningCode = 11
 Description of used configuration can be found [here](https://github.com/mgechev/revive#configuration).
 
 The list of available rules with description can be found here [here](https://github.com/mgechev/revive#available-rules).
-

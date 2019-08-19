@@ -8,13 +8,14 @@
 > :framed_picture: These concepts are all working with the [Testify](https://github.com/stretchr/testify) framework.
 
 We will define a simple fibonacci function for the purpose of direct testing and table testing.
+
 ```go
 func Fib(n int) int {...}
 ```
 
 ### Direct testing
 
-Direct testing relays on the ability of code to be directly executed and asserted. These are the most simple tests, however, they are not as flexible as *Table tests*.
+Direct testing relays on the ability of code to be directly executed and asserted. These are the most simple tests, however, they are not as flexible as _Table tests_.
 
 > :robot: Use direct testing when there is no way of generalization of the given problem
 
@@ -51,7 +52,7 @@ Any cases which caused bugs can be rapidly tested thanks to the table tests. All
 
 ### Testing with mocks
 
-Testing with mocks and HTTP testing require more advanced scenario, e.g. *User registration process*. We will cover this scenario with our Auth service.
+Testing with mocks and HTTP testing require more advanced scenario, e.g. _User registration process_. We will cover this scenario with our Auth service.
 
 ```go
 // MailService is a service that is able to send mails to users

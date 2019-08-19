@@ -21,7 +21,7 @@ clean:
 	docker-compose down
 ```
 
-#### 🐞  Error: Missing separator. Stop.
+#### 🐞 Error: Missing separator. Stop.
 
 Makefile only supports tabs, not spaces. When this error occurs, use your IDE to convert indent from spaces to tabs.
 
@@ -49,14 +49,14 @@ services:
     build: .
     image: ${ORGANIZATION}/${PROJECT_NAME}
     volumes:
-     - .:${PROJECT_PATH}:Z
+      - .:${PROJECT_PATH}:Z
     working_dir: ${PROJECT_PATH}
     command: bash -c "glide init --non-interactive"
   dev:
     build: .
     image: ${ORGANIZATION}/${PROJECT_NAME}
     volumes:
-     - .:${PROJECT_PATH}:Z
+      - .:${PROJECT_PATH}:Z
     working_dir: ${PROJECT_PATH}
     command: bash -c "glide install && go install ${CMD_GOPATH} && ${PROJECT_CMD_NAME}"
     ports:
@@ -64,29 +64,29 @@ services:
       - 3001:3001
       - 8080:8080
     links:
-     - dev_db
+      - dev_db
   test-dev:
     build: .
     image: ${ORGANIZATION}/${PROJECT_NAME}
     volumes:
-     - .:${PROJECT_PATH}:Z
+      - .:${PROJECT_PATH}:Z
     working_dir: ${PROJECT_PATH}
     command: bash -c ""
   empty:
     build: .
     image: ${ORGANIZATION}/${PROJECT_NAME}
     volumes:
-     - .:${PROJECT_PATH}:Z
+      - .:${PROJECT_PATH}:Z
     working_dir: ${PROJECT_PATH}
     command: tail -f /dev/null
   dev_db:
     image: postgres
     container_name: ${PROJECT_NAME}_dev_db
     environment:
-     - POSTGRES_USER=goo
-     - POSTGRES_PASSWORD=goo
+      - POSTGRES_USER=goo
+      - POSTGRES_PASSWORD=goo
     ports:
-     - 5432:5432
+      - 5432:5432
 ```
 
 ### Development mode

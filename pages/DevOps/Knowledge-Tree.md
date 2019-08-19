@@ -1,6 +1,9 @@
 # Knowledge
+
 ## Front-end
+
 ### Structure
+
 - HTML
   - data-attributes
   - _Angular 2_ templates
@@ -8,6 +11,7 @@
 - YAML
 
 ### Styles
+
 - CSS
   - flexbox
 - SCSS
@@ -17,6 +21,7 @@
   - extends + mixins
 
 ### Scripting
+
 - ES5
   - closures
   - prototype
@@ -29,7 +34,9 @@
     - `interface`
 
 ## Team collab
+
 ### GIT
+
 - basics
   - commiting and pushing
   - pulling, merging and rebasing

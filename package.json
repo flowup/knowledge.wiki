@@ -1,0 +1,13 @@
+{
+  "name": "flowup-knowledge-wiki",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flowup/knowledge.wiki.git"
+  },
+  "scripts": {
+    "prettier": "prettier --write \"**/*.md\""
+  },
+  "devDependencies": {
+    "prettier": "^1.18.2"
+  }
+}

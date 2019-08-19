@@ -1,9 +1,11 @@
 ## 1.
+
 To add prettier install this Angular schematic locally without adding it to the dependencies (package.json)
 
 `npm install @schuchard/prettier`
 
 ## 2.
+
 Then run in an Angular CLI project's root directory:
 
 `ng g @schuchard/prettier:add`
@@ -11,9 +13,11 @@ Then run in an Angular CLI project's root directory:
 It will ask you some questions and you can hit enter (choose default) every time, config will be changed to our custom instead of default.
 
 ## 3.
+
 **Add our [custom config](https://github.com/flowup/knowledge/blob/master/prettier.config.js)**
 
 ## 4.
+
 Don't forget to add all generated files/folders to `.prettierignore` file
 
 ## 5.

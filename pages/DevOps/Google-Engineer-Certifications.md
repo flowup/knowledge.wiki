@@ -1,6 +1,6 @@
 # Associate Cloud Engineer
 
-### :hourglass_flowing_sand: Estimated Time :hourglass_flowing_sand: 
+### :hourglass_flowing_sand: Estimated Time :hourglass_flowing_sand:
 
 10MD
 
@@ -29,22 +29,22 @@ An Associate Cloud Engineer deploys applications, monitors operations, and manag
 Dávid Mikuš
 
 :pen: **Curriculum**
-* Learn about [Compute Engine](https://cloud.google.com/compute/docs/)
-    - most questions are from this
-    - [Virtual Machines](https://cloud.google.com/compute/docs/instances/)
-    - [Storage Options](https://cloud.google.com/compute/docs/disks/)
-    - [Access Control](https://cloud.google.com/compute/docs/access/) 
-    - [Load Balancing](https://cloud.google.com/load-balancing/docs/network/)
-* Learn about [IAM](https://cloud.google.com/iam/docs/overview)
-* Learn about [Storage](https://cloud.google.com/storage/docs/)
-* Learn about [Database](https://cloud.google.com/products/databases/)
-    - [Cloud Spanner](https://cloud.google.com/spanner/docs/)
-    - [Cloud SQL](https://cloud.google.com/sql/docs/) 
-    - [BigTable](https://cloud.google.com/bigtable/docs/)
-    - [Firestore](https://cloud.google.com/firestore/docs/)
-    - [BigQuery](https://cloud.google.com/bigquery/docs/)
+
+- Learn about [Compute Engine](https://cloud.google.com/compute/docs/)
+  - most questions are from this
+  - [Virtual Machines](https://cloud.google.com/compute/docs/instances/)
+  - [Storage Options](https://cloud.google.com/compute/docs/disks/)
+  - [Access Control](https://cloud.google.com/compute/docs/access/)
+  - [Load Balancing](https://cloud.google.com/load-balancing/docs/network/)
+- Learn about [IAM](https://cloud.google.com/iam/docs/overview)
+- Learn about [Storage](https://cloud.google.com/storage/docs/)
+- Learn about [Database](https://cloud.google.com/products/databases/)
+  - [Cloud Spanner](https://cloud.google.com/spanner/docs/)
+  - [Cloud SQL](https://cloud.google.com/sql/docs/)
+  - [BigTable](https://cloud.google.com/bigtable/docs/)
+  - [Firestore](https://cloud.google.com/firestore/docs/)
+  - [BigQuery](https://cloud.google.com/bigquery/docs/)
 
 :1st_place_medal: **Test**
 
 [Official sample test](https://cloud.google.com/certification/practice-exam/cloud-engineer/)
-
