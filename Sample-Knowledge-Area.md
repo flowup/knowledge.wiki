@@ -24,8 +24,6 @@ Peter Malina
 
 :pen: **Curriculum**
 
-- 
-
 :1st_place_medal: **Test**
 
-- You should be able to write your own knowledge area section
+- You should be able to write your own knowledge area section with all the required information
