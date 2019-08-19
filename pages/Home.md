@@ -25,7 +25,7 @@ All workshop materials can be found after workshops [here](https://drive.google.
   - :heavy_check_mark: [Kubernetes](https://github.com/flowup/knowledge/wiki/Kubernetes-Knowledge-Path)
   - :heavy_check_mark: [Istio](https://github.com/flowup/knowledge/wiki/Istio-Knowledge-Path)
   - :wrench: [Certifications]()
-    - :heavy_check_mark: [Google Engineer](https://github.com/flowup/knowledge/wiki/Google-Engineer-Certifications)
+    - :heavy_check_mark: [Google Associate Engineer](https://github.com/flowup/knowledge/wiki/Google-Engineer-Certifications)
 - :wrench: [Angular]()
   - :wrench: [Codestyle]()
   - :wrench: [RxJS]()
