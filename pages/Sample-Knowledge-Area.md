@@ -8,7 +8,7 @@
 
 ### :spiral_notepad: Prerequisites
 
-- Markdown
+- Markdown [[Mastering Markdown]](https://guides.github.com/features/mastering-markdown/)
 
 ### :pencil2: Description
 
@@ -16,7 +16,8 @@ You will learn about the writing of knowledge areas that are then maintained in 
 
 :arrow_right_hook: **Reference**
 
-[Writing Knowledge Areas](https://github.com/flowup/knowledge/wiki/Sample-Knowledge-Area)
+- [Writing Knowledge Areas](https://github.com/flowup/knowledge/wiki/Sample-Knowledge-Area)
+- [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
 
 :guardsman: **Principal**:
 
