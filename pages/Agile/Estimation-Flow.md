@@ -6,4 +6,4 @@ Generally, before estimating the task, we should be able to respond to these que
 - Does it require a code refactor?
 - How it affects current UI/Routing?
 - Should we extract some functionality?
-- Are changes in Contentful needed?
+- Are changes in CMS needed?
