@@ -31,6 +31,7 @@ All workshop materials can be found after workshops [here](https://drive.google.
   - :wrench: [RxJS]()
   - :wrench: [State Management]()
   - :wrench: [SSR]()
+  - :wrench: [Unit Testing]()
 - :wrench: [SEO]()
 - :wrench: [DevOps]()
   - :wrench: [Culture]()
