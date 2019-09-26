@@ -7,3 +7,13 @@
 -- [Wikipedia](https://en.wikipedia.org/wiki/Search_engine_optimization) (2019-09-26)
 
 **Note:** Some social networks, IMs and other [IPC](https://en.wikipedia.org/wiki/Interpersonal_communication) tools  use crawlers to obtain information about resources posted/shared by users. E.g. the [Facebook crawler](https://developers.facebook.com/docs/sharing/webmasters/crawler/) scrapes HTML documents at shared URLs and uses the retrieved information to display previews. As the optimization of sites/apps for these tools is technically very similar to some SEO techniques (e.g. the usage of `<meta>` tags), the rest of this Wiki page talks about **crawlability** in a general sense, not necessarily in relation to search engines.
+
+## Server-side Rendering
+
+## Metadata in `<head>`
+
+## HTTP Status Codes
+
+## robots.txt
+
+## Sitemaps
