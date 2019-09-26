@@ -1,0 +1,9 @@
+# SEO
+
+> Search engine optimization (SEO) is the process of increasing the quality and quantity of website traffic by increasing the visibility of a website or a web page to users of a web search engine.
+
+> Optimizing a website may involve editing its content, adding content, and modifying HTML and associated coding to both increase its relevance to specific keywords and remove barriers to the indexing activities of search engines.
+
+-- [Wikipedia](https://en.wikipedia.org/wiki/Search_engine_optimization) (2019-09-26)
+
+**Note:** Some social networks, IMs and other [IPC](https://en.wikipedia.org/wiki/Interpersonal_communication) tools  use crawlers to obtain information about resources posted/shared by users. E.g. the [Facebook crawler](https://developers.facebook.com/docs/sharing/webmasters/crawler/)) scrapes HTML documents at shared URLs and uses the retrieved information to display previews.
