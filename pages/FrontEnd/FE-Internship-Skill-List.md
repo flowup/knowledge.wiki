@@ -2,81 +2,98 @@
 
 ## JavaScript
 
-- everything listed in ES2015+ workshop slides
-- Node, NPM, `package.json` (basic understanding)
+- [ ] everything listed in [ES2015+ workshop slides](https://github.com/flowup/knowledge/tree/master/talks/es-features)
+  - [ ] declarations: const/let/var
+  - [ ] immutability
+  - [ ] template literals
+  - [ ] `{ prop }`, `{ [key]: value }`
+  - [ ] spread — array, object
+  - [ ] destructuring — array, object (defaults)
+  - [ ] arguments — spread, defaults, rest
+  - [ ] arrow functions (this — optional?)
+  - [ ] lazy evaluation patterns (`&&`, `||`)
+- [ ] Node, NPM, `package.json` (basic understanding)
 
 ## TypeScript
 
-- basics (type annotations; primitive types and `void`)
-- enums and union types
-- classes (`private`, `static` and `readonly` qualifiers; using decorators)
-- interfaces, generics, `keyof`
+- [ ] basics (type annotations; primitive types and `void`)
+- [ ] string literal types
+- [ ] enums and union types
+- [ ] classes (`private`, `static` and `readonly` qualifiers; using decorators)
+- [ ] interfaces, generics, `keyof`
+- [ ] built in [utility types](https://www.typescriptlang.org/docs/handbook/utility-types.html)
+- [ ] Tuples vs Arrays
+- [ ] TypeGuards
+- [ ] Null and Undefined checking (in addition to lazy evaluation)
+  - [ ] [Optional Chaining](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html#optional-chaining)
+  - [ ] [Nullish Coalescing](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html#nullish-coalescing)
 
 ## Angular
 
-- project setup and maintenance (Angular CLI, `angular.json`)
-- modules
-  - Angular vs TypeScript modules
-  - declaration, providers, export, import
-- components
-  - databinding
-  - usage of common directives (`*ngIf`, `*ngFor`, `[ngClass]`, `[ngStyle]`)
-  - inputs, outputs; implementation of 2-way-binding
-  - using `@Input()`-decorated setters
-- directives
-  - attribute vs structural directives (passively)
-  - implementation of attribute directives
-  - `@HostBinding()`, `@HostListener()`
-- services
-  - basics (reactive design and implementation; providers and injection)
-  - `HttpClient` usage
-- reactive forms
-  - building (using `FormBuilder` and without it) and binding
-  - management (setting and getting state, subscription)
-  - using and implementing validators
-  - custom controls (`ControlValueAccesor` implementation)
-- pipes
-  - usage and implementation
-- interceptors
-- guards
-- routing
-
-  - routing module configuration
-  - router events; listening to route changes
+- [ ] project setup and maintenance (Angular CLI, `angular.json`)
+- [ ] modules
+  - [ ] Angular vs TypeScript modules
+  - [ ] declaration, providers, export, import
+- [ ] components
+  - [ ] data-binding (`()`, `[]`, `[()]`)
+  - [ ] usage of common directives (`*ngIf`, `*ngFor`, `[ngClass]`, `[ngStyle]`)
+  - [ ] inputs, outputs; implementation of 2-way-binding
+  - [ ] using `@Input()` decorated setters
+- [ ] directives
+  - [ ] attribute vs structural directives (passively)
+  - [ ] implementation of attribute directives
+  - [ ] `@HostBinding()`, `@HostListener()`
+- [ ] services
+  - [ ] basics (reactive design and implementation; providers and injection)
+  - [ ] `HttpClient` usage
+- [ ] reactive forms
+  - [ ] building (using `FormBuilder` and without it) and binding
+  - [ ] management (setting and getting state, subscription)
+  - [ ] using and implementing validators
+  - [ ] custom controls (`ControlValueAccesor` implementation)
+- [ ] pipes
+  - [ ] usage and implementation
+  - [ ] difference between pure/impure
+  - [ ] useful impure pipes explanation (async, ...)
+- [ ] interceptors
+- [ ] guards
+- [ ] routing
+  - [ ] routing module configuration
+  - [ ] router events; listening to route changes
 
 ## Asynchronous and Reactive Mechanisms
 
-- basics of Promises (manual creation; creation from Observables)
-- `async`, `await`
-- creation of Observables (`from[Event|Promise]`, `of`, `pipe`)
-- (un-)subscription (`[un]subscribe`, `takeUntil`, `async` pipe)
-- common observable operators (`map`, `filter`, `switchMap`, `mergeMap`, `combineLatest`, `forkJoin`, `debounceTime`, `withLatestFrom`, `take`, `distinctUntilChanged`, `tap`...)
-- `Subject`, `ReplaySubject`, `BehaviorSubject`
+- [ ] basics of Promises (manual creation; creation from Observables)
+- [ ] `async`, `await`
+- [ ] creation of Observables (`from[Event|Promise]`, `of`, `pipe`)
+- [ ] (un-)subscription (`[un]subscribe`, `takeUntil`, `async` pipe)
+- [ ] common observable operators (`map`, `filter`, `switchMap`, `mergeMap`, `combineLatest`, `forkJoin`, `debounceTime`, `withLatestFrom`, `take`, `distinctUntilChanged`, `tap`...)
+- [ ] `Subject`, `ReplaySubject`, `BehaviorSubject`
 
 ## NgRx
 
-- ability to design useful state models
-- ability to implement action classes, reducers, effects and selectors
-- subscription (`subscribe`/`async`); dispatching
-- chaining with other observables
+- [ ] ability to design useful state models
+- [ ] ability to implement action classes, reducers, effects and selectors
+- [ ] subscription (`subscribe`/`async`); dispatching
+- [ ] chaining with other observables
 
 ## Styling
 
-- CSS basics (common CSS3 selectors and properties)
-- flexbox layout and absolute/relative positioning
-- grid layout
-- transitions
-- common SCSS features (nesting, variables, mixins, compile-time expressions)
+- [ ] CSS basics (common CSS3 selectors and properties)
+- [ ] flex-box layout and absolute/relative positioning
+- [ ] grid layout
+- [ ] transitions
+- [ ] common SCSS features (nesting, variables, mixins, compile-time expressions)
 
 ## Principles, Paradigms, Architectures and Habits
 
-- knowledge of commonly used design/implementation patterns at FlowUp
-- active knowledge of functional constructs in JS/TS
-- intuitive theoretical understanding of:
-  - OOP basics (classes, encapsulation, inheritance, polymorphism)
-  - smart and dumb components
-  - observer pattern and reactive programming
-  - flux pattern
+- [ ] knowledge of commonly used design/implementation patterns at FlowUp
+- [ ] active knowledge of functional constructs in JS/TS
+- [ ] intuitive theoretical understanding of:
+  - [ ] OOP basics (classes, encapsulation, inheritance, polymorphism)
+  - [ ] smart and dumb components
+  - [ ] observer pattern and reactive programming
+  - [ ] flux pattern
 
 ---
 
