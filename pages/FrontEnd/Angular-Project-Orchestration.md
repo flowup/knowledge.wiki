@@ -145,7 +145,7 @@ add this line in `package.json`
 ```typescript
 scripts: {
 ...
-"stylelint": "stylelint 'src/**/*.scss'",
+"lint:scss": "stylelint 'src/**/*.scss'",
 ...
 }
 ```
@@ -157,9 +157,17 @@ For basic HTML linting add [.htmlhintrc](https://github.com/flowup/knowledge/blo
 ```typescript
 scripts: {
 ...
-"htmllint": "htmlhint 'src/**/*.html'",
+"lint:html": "htmlhint 'src/**/*.html'",
 ...
 }
+```
+## Adjust the `"lint"` script to run all necessary linters
+
+```
+    "lint": "npm run lint:ts && npm run lint:html && npm run lint:scss",
+    "lint:ts": "npx ng lint",
+    "lint:html": "npx htmlhint 'src/**/*.html'",
+    "lint:scss": "npx stylelint 'src/**/*.scss'",
 ```
 
 # Prettier
@@ -180,4 +188,4 @@ Add this in `angular.json` to the `schematics` inside the `@schematics/angular:c
 
 # Material design
 
-- if project will use material design, run `ng add @angular/material`
+- if the project will use material design, run `ng add @angular/material`
