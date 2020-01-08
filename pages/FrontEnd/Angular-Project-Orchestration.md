@@ -142,25 +142,10 @@ for "stylelint": "^8.2.0"
 run `npm install stylelint --save-dev`
 add this line in `package.json`
 
-```typescript
-scripts: {
-...
-"lint:scss": "stylelint 'src/**/*.scss'",
-...
-}
-```
-
 ### HTML lint
 
 For basic HTML linting add [.htmlhintrc](https://github.com/flowup/knowledge/blob/master/.htmlhintrc) into the project root, run `npm install htmlhint --save-dev` and add the following line to `package.json`:
 
-```typescript
-scripts: {
-...
-"lint:html": "htmlhint 'src/**/*.html'",
-...
-}
-```
 ## Adjust the `"lint"` script to run all necessary linters
 
 ```
