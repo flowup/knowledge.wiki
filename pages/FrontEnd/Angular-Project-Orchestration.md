@@ -61,7 +61,7 @@ body {
   box-sizing: border-box;
 }
 
-input {
+input, button {
   /* stylelint-disable-line selector-max-type */
   border: none;
   background: none;
