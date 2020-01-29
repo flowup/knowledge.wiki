@@ -72,6 +72,10 @@ input, button {
 
 - run `npm install tslint-immutable --save-dev` to install tslint-immutable
 
+### RxJS TS Lint 
+
+- rub `npm i --save-dev rxjs-tslint`
+
 ### TS Lint
 
 put [tslint.json](https://github.com/flowup/knowledge/blob/master/tslint.json) into the project root
