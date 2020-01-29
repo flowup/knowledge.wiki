@@ -74,7 +74,7 @@ input, button {
 
 ### RxJS TS Lint 
 
-- rub `npm i --save-dev rxjs-tslint`
+- run `npm i --save-dev rxjs-tslint`
 
 ### TS Lint
 
