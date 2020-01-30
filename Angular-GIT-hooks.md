@@ -16,7 +16,7 @@ Add this to your `package.json`
 Install all needed packages
 `npm i --save-dev husky @commitlint/cli @commitlint/config-conventional`
 
-If you are using the `commitlint` do not forget to add `commitlint.config.js` file
+Finally, add a `commitlint.config.js` file to project root with the following content:
 ```
 module.exports = {
   extends: ['@commitlint/config-conventional'],
