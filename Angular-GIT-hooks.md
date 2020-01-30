@@ -1,5 +1,7 @@
 # Collection of our GIT hooks
 
+To set up automatic GIT hooks triggered by commits, pushes, etc. (which can be effectively managed and enforced upstream)
+
 **Important**: make sure you have all set up for the [Prettier](https://github.com/flowup/knowledge/wiki/Prettier) already in your project 
 
 Add this to your `package.json`
