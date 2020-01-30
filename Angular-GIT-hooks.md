@@ -1,5 +1,7 @@
 # Collection of our GIT hooks
 
+**Important**: make sure you have all set up for the [Prettier](https://github.com/flowup/knowledge/wiki/Prettier) already in your project 
+
 Add this to your `package.json`
 ```
   "husky": {
@@ -12,7 +14,7 @@ Add this to your `package.json`
 ```
 
 Install all needed packages
-`npm i --save-dev husky pretty-quick @commitlint/cli @commitlint/config-conventional`
+`npm i --save-dev husky @commitlint/cli @commitlint/config-conventional`
 
 If you are using the `commitlint` do not forget to add `commitlint.config.js` file
 ```
@@ -20,3 +22,4 @@ module.exports = {
   extends: ['@commitlint/config-conventional'],
 };
 ```
+
