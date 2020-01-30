@@ -170,6 +170,10 @@ For basic HTML linting add [.htmlhintrc](https://github.com/flowup/knowledge/blo
 
 Add [Prettier](https://github.com/flowup/knowledge/wiki/Prettier) as described here
 
+# GIT hooks
+
+- Integrate this collection of useful GIT hooks [Angular GIT hooks](https://github.com/flowup/knowledge/wiki/Angular-GIT-hooks)
+
 # Additional schematics
 
 Add this in `angular.json` to the `schematics` inside the `@schematics/angular:component`
