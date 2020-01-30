@@ -1,19 +1,19 @@
-# Creating new Angular project
+# Creating a new Angular project
 
 - **Important**: Please do not skip steps when creating a new Angular project
 
 ## Generate project
 
-- When creating new project always use the Angular CLI tool (`ng`)
+- When creating a new project always use the Angular CLI tool (`ng`)
   - if already installed **verify** that it is in version **^6.0.0** with `ng -v`
-- generate new project with
+- generate a new project with
   `ng new {{customer-project}} --style=scss --prefix={{prefix}} --routing=true`
   - `{{customer-project}}` is pair of customer name and project name, for example: `kvasar-permweb`, `kiwi-kapla` or `flowup-web`
     - sometimes there needs to be added a frontend suffix like `customer-project-fe`
   - `--style=scss` will set default style to SCSS
-  - `{{prefix}}` will represent application prefix, in most of the existing projects we have the default `app` prefix, however, the best prefix is something that will identify projects components _(name of the project or customer, alternatively combination of customer and project initials)_
+  - `{{prefix}}` will represent application prefix, in most of the existing projects we have the default `app` prefix, however, the best prefix is something that will identify projects components _(name of the project or customer, alternatively a combination of customer and project initials)_
 
-## First steps after generating new project
+## First steps after generating a new project
 
 - run `npm audit fix --all` to audit and update packages with vulnerabilities
 - run `npm install @angular/language-service --save-dev` to activate Angular language service support in WebStorm (or other supported IDE)
@@ -31,7 +31,7 @@ add the following to angular.json's `architect.build.options` property:
       },
 ```
 
-- thanks to include paths `"."` you should be able to import scss files with relative path names
+- thanks to including paths `"."` you should be able to import SCSS files with relative pathnames
 
 ```scss
 @import 'variables'; // style located at src/
@@ -80,9 +80,14 @@ input, button {
 
 put [tslint.json](https://github.com/flowup/knowledge/blob/master/tslint.json) into the project root
 
-**note** do not forget to change the component prefix rule to match the project `{{prefix}}`
+- run `ng lint --fix` or `ng-lint {{project-source-code}} --fix` if it fails because of multiple projects (e2e)
 
-**note** do not forget that after adding this TS Lint, you might need to resolve some errors in generated files, these are some of them:
+**note** do not forget to change the component prefix rule to match the project
+
+**note** you might need to resolve some errors in generated files, these are some of them:
+<details>
+  <summary>Click to expand!</summary>
+  
 
 - methods return types in `app.po.ts`
 
@@ -120,6 +125,10 @@ platformBrowserDynamic()
   .catch(err => console.info(err));
 ```
 
+</details>
+
+# TS Config
+
 - add compiler option to `tsconfig.json` in project's root
 
 ```json
@@ -135,8 +144,6 @@ platformBrowserDynamic()
       ...
   }
 ```
-
-- run `ng lint --fix` or `ng-lint {{project-source-code}} --fix` if it fails because of multiple projects (e2e)
 
 ### Style lint
 
@@ -163,7 +170,7 @@ For basic HTML linting add [.htmlhintrc](https://github.com/flowup/knowledge/blo
 
 Add [Prettier](https://github.com/flowup/knowledge/wiki/Prettier) as described here
 
-## Additional schematics
+# Additional schematics
 
 Add this in `angular.json` to the `schematics` inside the `@schematics/angular:component`
 
