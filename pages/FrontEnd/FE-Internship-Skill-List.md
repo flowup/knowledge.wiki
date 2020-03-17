@@ -98,7 +98,7 @@
 ---
 
 # References
-
+- [Angular Quick start](https://angular.io/start)
 - [Tour of Heroes](https://angular.io/tutorial)
 - [Angular Complete Guide](https://www.udemy.com/the-complete-guide-to-angular-2) (ask for credentials)
 - [ReactiveJS](https://www.udemy.com/reactive-js-getting-ready-for-the-next-big-paradigm-shift) (ask for credentials)
