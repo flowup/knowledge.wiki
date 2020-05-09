@@ -20,3 +20,8 @@ You may add a script to `package.json` scripts that should look like this `"pret
 
 Add pre-commit hook for prettier to run before each commit
 The setup here [Angular GIT hooks](https://github.com/flowup/knowledge/wiki/Angular-GIT-hooks)
+
+## 6.
+
+Enable Prettier on save in your IDE.
+Webstorm: use this glob `{**/*,*}.{js,ts,jsx,tsx,css,scss,html,yaml,yml,json,md}`
