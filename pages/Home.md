@@ -32,7 +32,7 @@ All workshop materials can be found after workshops [here](https://drive.google.
   - :wrench: [State Management]()
   - :wrench: [SSR]()
   - :wrench: [Unit Testing]()
-- :wrench: [SEO]()
+- :heavy_check_mark: [SEO](https://github.com/flowup/knowledge/wiki/SEO)
 - :wrench: [DevOps]()
   - :wrench: [Culture]()
   - :wrench: [Continuous Integration/Delivery]()
