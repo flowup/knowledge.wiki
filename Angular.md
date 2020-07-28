@@ -5,7 +5,7 @@
 - [Basic concepts](https://angular.io/guide/architecture)
 
 # 🎥 Courses
-- [Angular - The Complete Guide](https://www.udemy.com/course/the-complete-guide-to-angular-2/) (by Maximilian Schwarzmüller) - in-depth Udemy course (ask for credentials)
+- [Angular - The Complete Guide](https://www.udemy.com/course/the-complete-guide-to-angular-2/) - in-depth Udemy course (ask for credentials)
 
 # 🧱 Core concepts
 
