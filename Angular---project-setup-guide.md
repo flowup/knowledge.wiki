@@ -1,0 +1,46 @@
+# Prerequisites
+
+- [Node.js](https://nodejs.org/en/) (LTS version)
+
+# Creating a new Angular project
+
+1. Pick a project name (typically same as repository name, e.g. `flowup-web`) and short vendor prefix (e.g. `fu`).
+2. Run `npx ng new <project-name> --prefix=<prefix> --routing --strict --style=scss`.
+   - These flags set a selector prefix, include routing setup, set strict TypeScript compilation flags, and set up SCSS instead of CSS (see [CLI reference](https://angular.io/cli/new) for all available options).
+   - You can leave out `npx` in the above command if you've installed the Angular CLI globally, but first make sure it's up-to-date with `npm i -g @angular/cli@latest` (use `sudo` prefix on Unix systems).
+3. Verify setup by starting local development server with `ng serve` (or `npm start`) and visit http://localhost:4200/ in a browser.
+4. Optionally, you may also verify production build by running `ng build --prod` and then previewing resulting bundle via `npx lite-server --baseDir=dist/<project-name>`.
+
+# Next steps
+
+The following recommendations may not apply to all projects, so discuss with your teammates first if they're appropriate for your needs.
+
+## Styles
+
+- Modify `styles.scss` to include the following [CSS reset](https://raw.githubusercontent.com/flowup/knowledge/master/styles.scss).
+- In order to import SCSS variables without using relative paths (e.g. `import 'variables'` instead of `import '../../../variables'`), pick a styles directory (e.g. `src` or `src/styles`) and run `ng config projects.<project-name>.architect.build.options.stylePreprocessorOptions.includePaths[0] <styles-directory>` (or modify `angular.json` directly by adding `            "stylePreprocessorOptions": { "includePaths": ["<styles-directory>"] }`). If you then create a file named `_variables.scss` in the chosen directory, it may be imported as described above.
+
+## Schematics
+
+- To optimize for performance, it is recommended to use the [OnPush change detection strategy](https://netbasal.com/a-comprehensive-guide-to-angular-onpush-change-detection-strategy-5bac493074a4). Modify your existing components by adding `changeDetection: ChangeDetectionStrategy.OnPush` to their `@Component` decorator and ensure all generated components include it by default via `ng config projects.<project-name>.schematics.@schematics/angular:component.changeDetection OnPush` (or modifying `angular.json` directly).
+- Feel free to customize schematics further based on your preferences (e.g. avoid generating component `.spec.ts` files by setting `ng config projects.<project-name>.schematics.@schematics/angular:component.skipTests true`). Look up [`angular.json` schema](https://github.com/angular/angular-cli/wiki/angular-workspace) for all available options.
+
+## Linters
+
+TODO: TSLint, Stylelint
+
+## Formatting
+
+TODO: Prettier
+
+## Unit tests
+
+TODO: Jest
+
+## Git hooks
+
+TODO: Husky
+
+## Adding libraries
+
+TODO: NgRx, AngularFire, Angular Material, Apollo Angular, ...
