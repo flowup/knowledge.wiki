@@ -1,0 +1,9 @@
+# Official docs
+- [Quick start](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
+- [Advanced types](https://www.typescriptlang.org/docs/handbook/advanced-types.html)
+
+# Workshops
+- TODO
+
+# Talks
+- _Null checks in TypeScript_ by Matěj Chalk ([Google slides](https://docs.google.com/presentation/d/1BguYEs5yJJJT8atpf0d9KK6Lu4LVM4f1cZDI9ZTVQAc/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/ts-null-checks/slides.pdf))
