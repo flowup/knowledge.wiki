@@ -1,3 +1,5 @@
+[Angular](https://angular.io/) is framework for building desktop and mobile applications, developed by Google.
+
 # Official docs
 - [Quick start](https://angular.io/start)
 - [Basic concepts](https://angular.io/guide/architecture)
@@ -21,6 +23,7 @@
 # Related tech
 
 - [NgRx](https://ngrx.io/) - Redux state management for Angular
+- [Angular Universal](https://angular.io/guide/universal) - official server-side rendering implementation
 - [Ionic](https://ionicframework.com/docs) - hybrid mobile development framework
 - [AngularFire](https://github.com/angular/angularfire) - official Angular library for [Firebase](https://firebase.google.com/)
 - [Apollo client](https://www.apollographql.com/docs/angular/) - GraphQL client
