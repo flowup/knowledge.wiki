@@ -1,0 +1,29 @@
+# Official docs
+- [Quick start](https://angular.io/start)
+- [Basic concepts](https://angular.io/guide/architecture)
+
+# Courses
+- [Angular - The Complete Guide](https://www.udemy.com/course/the-complete-guide-to-angular-2/) (by Maximilian Schwarzmüller) - in-depth Udemy course (ask for credentials)
+
+# Core concepts
+
+- [components](https://angular.io/guide/architecture-components) & [templates](https://angular.io/guide/template-syntax)
+- [services](https://angular.io/guide/architecture-services) & [dependency injection](https://angular.io/guide/dependency-injection)
+- [routing](https://angular.io/guide/router)
+- observables - TODO
+- [pipes](https://angular.io/guide/pipes)
+- [reactive forms](https://angular.io/guide/reactive-forms)
+- [modules](https://angular.io/guide/ngmodules)
+- directives ([attribute](https://angular.io/guide/attribute-directives) & [structural](https://angular.io/guide/structural-directives))
+- [guards](https://angular.io/guide/router#preventing-unauthorized-access)
+- [interceptors](https://angular.io/guide/http#intercepting-requests-and-responses)
+
+# Related tech
+
+- [NgRx](https://ngrx.io/) - Redux state management for Angular
+- [Ionic](https://ionicframework.com/docs) - hybrid mobile development framework
+- [AngularFire](https://github.com/angular/angularfire) - official Angular library for [Firebase](https://firebase.google.com/)
+- [Apollo client](https://www.apollographql.com/docs/angular/) - GraphQL client
+- [Nx](https://nx.dev/angular) - monorepo tooling
+- [Angular Material](https://material.angular.io/) - Material Design UI library built by Angular team
+- [Formly](https://formly.dev/) - forms library for Angular
