@@ -1,18 +1,18 @@
 [Angular](https://angular.io/) is framework for building desktop and mobile applications, developed by Google.
 
-# Official docs
+# 📖 Official docs
 - [Quick start](https://angular.io/start)
 - [Basic concepts](https://angular.io/guide/architecture)
 
-# Courses
+# 🎥 Courses
 - [Angular - The Complete Guide](https://www.udemy.com/course/the-complete-guide-to-angular-2/) (by Maximilian Schwarzmüller) - in-depth Udemy course (ask for credentials)
 
-# Core concepts
+# 🧱 Core concepts
 
 - [components](https://angular.io/guide/architecture-components) & [templates](https://angular.io/guide/template-syntax)
 - [services](https://angular.io/guide/architecture-services) & [dependency injection](https://angular.io/guide/dependency-injection)
 - [routing](https://angular.io/guide/router)
-- observables - TODO
+- observables
 - [pipes](https://angular.io/guide/pipes)
 - [reactive forms](https://angular.io/guide/reactive-forms)
 - [modules](https://angular.io/guide/ngmodules)
@@ -20,7 +20,7 @@
 - [guards](https://angular.io/guide/router#preventing-unauthorized-access)
 - [interceptors](https://angular.io/guide/http#intercepting-requests-and-responses)
 
-# Related tech
+# 🛠️ Related tech
 
 - [NgRx](https://ngrx.io/) - Redux state management for Angular
 - [Angular Universal](https://angular.io/guide/universal) - official server-side rendering implementation
