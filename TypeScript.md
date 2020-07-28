@@ -1,3 +1,5 @@
+[TypeScript](https://www.typescriptlang.org/) is a typed superset of JavaScript that compiles to plain JavaScript. It enables JavaScript apps to scale by catching type errors at compile time, enabling intelisense tooling and transpiling modern language features to target ECMAScript version.
+
 # 📖 Official docs
 - [Quick start](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
 - [Advanced types](https://www.typescriptlang.org/docs/handbook/advanced-types.html)
