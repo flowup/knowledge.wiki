@@ -4,5 +4,5 @@
 - [custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/--*)
 
 # Preprocessors
-- [SCSS](https://sass-lang.com/guide)
+- [SCSS (aka Sass)](https://sass-lang.com/guide)
 - [Autoprefixer](https://autoprefixer.github.io/)
