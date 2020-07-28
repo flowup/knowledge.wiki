@@ -20,6 +20,10 @@
 - [guards](https://angular.io/guide/router#preventing-unauthorized-access)
 - [interceptors](https://angular.io/guide/http#intercepting-requests-and-responses)
 
+# ✍️ Articles
+- [_Typed translations in Angular_](https://medium.com/angular-in-depth/angular-typed-translations-29353f0a60bc) by Vojtech Mašek
+- [_Dependency injection in Angular libraries_](https://flowup.cz/en/article/dependency-injection-in-angular-libraries) by Matěj Chalk
+
 # 🛠️ Related tech
 
 - [NgRx](https://ngrx.io/) - Redux state management for Angular
