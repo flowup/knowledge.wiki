@@ -1,6 +1,7 @@
 # Official docs
 - [Quick start](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
 - [Advanced types](https://www.typescriptlang.org/docs/handbook/advanced-types.html)
+- [Playground](https://www.typescriptlang.org/play/)
 
 # Workshops
 - TODO
