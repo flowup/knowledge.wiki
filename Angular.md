@@ -26,6 +26,7 @@
 - [Angular Universal](https://angular.io/guide/universal) - official server-side rendering implementation
 - [Ionic](https://ionicframework.com/docs) - hybrid mobile development framework
 - [AngularFire](https://github.com/angular/angularfire) - official Angular library for [Firebase](https://firebase.google.com/)
+- [Sentry](https://sentry.io/for/angular2/) - error monitoring
 - [Apollo client](https://www.apollographql.com/docs/angular/) - GraphQL client
 - [Nx](https://nx.dev/angular) - monorepo tooling
 - [Angular Material](https://material.angular.io/) - Material Design UI library built by Angular team
