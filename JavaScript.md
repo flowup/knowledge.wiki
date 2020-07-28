@@ -3,3 +3,7 @@
 # Modern JavaScript
 - features introduced in ES2015 (aka ES6) - [see workshop slides](https://github.com/flowup/knowledge/tree/master/talks/es-features)
 - functional programming principles (declarative, immutable, pure)
+
+# Node & NPM
+- [Node.js](https://nodejs.org/en/) is a JavaScript runtime
+- [NPM](https://www.npmjs.com/) is the Node package manager
