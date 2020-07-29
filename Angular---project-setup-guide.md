@@ -27,7 +27,19 @@ The following recommendations may not apply to all projects, so discuss with you
 
 ## Linters
 
-TODO: TSLint, Stylelint
+### TSLint
+
+- The Angular CLI already integrates TSLint (with the Angular-specific [codelyzer](http://codelyzer.com/) plugin and a default set of rules).
+- In order to customize the lint rules according to our recommendations, perform the following steps:
+  - install the [tslint-immutable](https://github.com/jonaskello/tslint-immutable) rules preset with `npm i -D tslint-immutable`,
+  - install the [rxjs-tslint](https://github.com/ReactiveX/rxjs-tslint) plugin with `npm i -D rxjs-tslint`,
+  - copy the company standard [`tslint.json`](https://github.com/ReactiveX/rxjs-tslint) file (feel free to suggest changes [here](https://github.com/flowup/knowledge/projects/2) :slightly_smiling_face:). Replace occurences of `"fu"` with your own prefix.
+
+### Stylelint
+- If your team wants to lint stylesheets, you can integrate [stylelint](https://stylelint.io/) by:
+  - installing the package via `npm i -D stylelint`,
+  - copying the company standard [`.stylelintrc.json`](https://raw.githubusercontent.com/flowup/knowledge/master/.stylelintrc.json) file (feel free to suggest changes [here](https://github.com/flowup/knowledge/projects/2) :slightly_smiling_face:),
+  - adding the following script to your `package.json`: `"stylelint": "stylelint \"src/**/*.scss\""`.
 
 ## Formatting
 
