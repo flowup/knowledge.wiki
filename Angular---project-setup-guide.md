@@ -43,7 +43,7 @@ The following recommendations may not apply to all projects, so discuss with you
 
 ## Formatting
 
-TODO: Prettier
+In order to automate code formatting using [Prettier](https://prettier.io/), follow steps from [our guide](https://github.com/flowup/knowledge/wiki/Prettier).
 
 ## Unit tests
 
@@ -51,7 +51,7 @@ TODO: Jest
 
 ## Git hooks
 
-TODO: Husky
+To trigger commands to run on specific Git operations (e.g. commit, push), you may integrate [Husky](https://github.com/typicode/husky#readme). See [our guide](https://github.com/flowup/knowledge/wiki/Angular-GIT-hooks) for an example setup, but discuss which options actually make sense for your team. Common tasks include running linters, tests, formatters or code generators.
 
 ## Adding libraries
 
