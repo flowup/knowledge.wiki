@@ -51,7 +51,7 @@ TODO: Jest
 
 ## Git hooks
 
-To trigger commands to run on specific Git operations (e.g. commit, push), you may integrate [Husky](https://github.com/typicode/husky#readme). See [our guide](https://github.com/flowup/knowledge/wiki/Angular-GIT-hooks) for an example setup, but discuss which options actually make sense for your team. Common tasks include running linters, tests, formatters or code generators.
+To trigger commands to run on (and potentially block) specific Git operations (e.g. commit, push), you may integrate [Husky](https://github.com/typicode/husky#readme). See [our guide](https://github.com/flowup/knowledge/wiki/Angular-GIT-hooks) for an example setup, but discuss which options actually make sense for your team. Common tasks include running linters, tests, formatters or code generators.
 
 ## Adding libraries
 
