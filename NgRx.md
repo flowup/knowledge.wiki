@@ -10,6 +10,6 @@
 - [@ngrx/store](https://ngrx.io/guide/store) - core library (store, reducers, actions, selectors)
 - [@ngrx/store-devtools](https://ngrx.io/guide/store-devtools) - integrates with [Redux DevTools browser extension](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
 - [@ngrx/effects](https://ngrx.io/guide/effects) - includes side-effects
-- optional:
-  - [@ngrx/store-devtools](https://ngrx.io/guide/router-store) - synchronizes store with Angular router
+- other options:
+  - [@ngrx/router-store](https://ngrx.io/guide/router-store) - synchronizes store with Angular router
   - [@ngrx/entity](https://ngrx.io/guide/entity) - encapsulates normalization of data collections
