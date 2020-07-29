@@ -33,7 +33,8 @@ The following recommendations may not apply to all projects, so discuss with you
 - In order to customize the lint rules according to our recommendations, perform the following steps:
   - install the [tslint-immutable](https://github.com/jonaskello/tslint-immutable) rules preset with `npm i -D tslint-immutable`,
   - install the [rxjs-tslint](https://github.com/ReactiveX/rxjs-tslint) plugin with `npm i -D rxjs-tslint`,
-  - copy the company standard [`tslint.json`](https://raw.githubusercontent.com/flowup/knowledge/master/tslint.json) file (feel free to suggest changes [here](https://github.com/flowup/knowledge/projects/2) :slightly_smiling_face:). Replace occurences of `"fu"` with your own prefix.
+  - copy the company standard [`tslint.json`](https://raw.githubusercontent.com/flowup/knowledge/master/tslint.json) file (feel free to suggest changes [here](https://github.com/flowup/knowledge/projects/2) :slightly_smiling_face:). Replace occurences of `"fu"` with your own prefix,
+  - fix (or explicitly ignore) errors thay may be reported by `ng lint` (e.g. add `// tslint:disable-next-line:no-import-side-effect` before Zone.js imports).
 
 ### Stylelint
 - If your team wants to lint stylesheets, you can integrate [stylelint](https://stylelint.io/) by:
@@ -47,7 +48,7 @@ In order to automate code formatting using [Prettier](https://prettier.io/), fol
 
 ## Unit tests
 
-TODO: Jest
+If your team wishes to write unit tests, we recommend [Jest](https://jestjs.io/) over Karma & Jasmine. [This article](https://medium.com/angular-in-depth/angular-cli-ng-test-with-jest-in-3-minutes-v2-1060ddd7908d) provides instructions on migrating to Jest (you'll probably also want to set `esModuleInterop` and `allowJs` flags in `compilerOptions` in your `tsconfig.spec.json`).
 
 ## Git hooks
 
