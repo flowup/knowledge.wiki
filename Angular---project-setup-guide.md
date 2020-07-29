@@ -56,4 +56,30 @@ To trigger commands to run on (and potentially block) specific Git operations (e
 
 ## Adding libraries
 
-TODO: NgRx, AngularFire, Angular Material, Apollo Angular, ...
+Here are instructions on setting up some common libraries that you may wish integrate in your project using the Angular CLI.
+
+### [NgRx](https://github.com/flowup/knowledge/wiki/NgRx)
+
+```
+ng add @ngrx/store@latest
+ng add @ngrx/store-devtools
+ng add @ngrx/effects
+```
+
+### AngularFire
+
+```
+ng add @angular/fire
+```
+
+### Angular Material
+
+```
+ng add @angular/material
+```
+
+### Apollo Angular
+
+```
+ng add apollo-angular
+```
