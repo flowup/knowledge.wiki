@@ -29,14 +29,14 @@
 - [_Structural directives in Angular_](https://itnext.io/angular-structural-directives-b54ea21b39a7) by Vojtech Mašek
 
 # 💬 Talks
-- _Angular_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1zyFp0eGFxM5hap0ElPZOmPqVEHNgR9UZ_cuonBxpWhg/edit?usp=sharing))
+- _Angular_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1zyFp0eGFxM5hap0ElPZOmPqVEHNgR9UZ_cuonBxpWhg/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/angular/slides.pdf))
 - _Angular's providers and dependency injection_ by Jan Strapek ([Google slides](https://docs.google.com/presentation/d/1qxgxD9jBW5nvCHRw9iG8oTLH_jm2hp4BylGGP6MVJdA/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/ng-providers/slides.pdf))
-- _Effectively using change detection and pure pipes in Angular_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1XPvemGSP_adkzJK-htZBj12gDRgpd1aJyAv095iDITU/edit?usp=sharing), [repo](https://github.com/vmasek/ng-beer-pipes))
-- _Typed translations_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1w7L9asrqCZUwXFlxxW6_QrKPqO7GMkV8awWHQCm8yoQ/edit?usp=sharing))
-- _Unit testing in Angular and NgRx_ by Matěj Chalk ([Google slides](https://docs.google.com/presentation/d/1Eiqq1QNLQQDlUhFE_BlxWRILdG-gbRXv0rx19FY8BZY/edit?usp=sharing))
-- _Angular build, polyfills and size optimisation_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1ChSOWg3wxifk-2LDmEuPivYny0c0fdAEtqJ8vdhKDCs/edit?usp=sharing))
-- _Structural directives in Angular_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/16OQoThE5qQqfpZt8ZXkkTd37yqc7_A0JPf5j1losaSk/edit?usp=sharing), [YouTube video](https://www.youtube.com/watch?v=TBcAXgsVFtM), [repo](https://github.com/vmasek/ng-beer-directives))
-- _Dynamic Angular configuration_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1SLRVl_JooDOEB5ZdrHK4MWVWsB40yQKtPvF-ZAHyjNQ/edit?usp=sharing))
+- _Effectively using change detection and pure pipes in Angular_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1XPvemGSP_adkzJK-htZBj12gDRgpd1aJyAv095iDITU/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/ng-pipes/slides.pdf), [repo](https://github.com/vmasek/ng-beer-pipes))
+- _Typed translations_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1w7L9asrqCZUwXFlxxW6_QrKPqO7GMkV8awWHQCm8yoQ/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/ng-translations/slides.pdf))
+- _Unit testing in Angular and NgRx_ by Matěj Chalk ([Google slides](https://docs.google.com/presentation/d/1Eiqq1QNLQQDlUhFE_BlxWRILdG-gbRXv0rx19FY8BZY/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/unit-tests/slides.pdf))
+- _Angular build, polyfills and size optimisation_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1ChSOWg3wxifk-2LDmEuPivYny0c0fdAEtqJ8vdhKDCs/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/ng-optimization/slides.pdf))
+- _Structural directives in Angular_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/16OQoThE5qQqfpZt8ZXkkTd37yqc7_A0JPf5j1losaSk/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/ng-structural-directives/slides.pdf), [YouTube video](https://www.youtube.com/watch?v=TBcAXgsVFtM), [repo](https://github.com/vmasek/ng-beer-directives))
+- _Dynamic Angular configuration_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1SLRVl_JooDOEB5ZdrHK4MWVWsB40yQKtPvF-ZAHyjNQ/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/ng-dynamic-config/slides.pdf))
 
 # 🛠️ Related tech
 
