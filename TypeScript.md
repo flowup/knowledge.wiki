@@ -6,7 +6,7 @@
 - [Playground](https://www.typescriptlang.org/play/)
 
 # 🔨 Workshops
-- TODO
+- _Advanced types - part 1_ by Pavel Tobiáš (Gist - TODO, [repo](https://github.com/flowup/renderer-task))
 
 # 💬 Talks
 - _Null checks in TypeScript_ by Matěj Chalk ([Google slides](https://docs.google.com/presentation/d/1BguYEs5yJJJT8atpf0d9KK6Lu4LVM4f1cZDI9ZTVQAc/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/ts-null-checks/slides.pdf))
