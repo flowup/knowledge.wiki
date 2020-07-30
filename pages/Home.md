@@ -35,7 +35,7 @@ All workshop materials can be found after workshops [here](https://drive.google.
 - :heavy_check_mark: [SEO](https://github.com/flowup/knowledge/wiki/SEO)
 - :heavy_check_mark: [Angular](https://github.com/flowup/knowledge/wiki/Angular)
   - :heavy_check_mark: [project setup guide](https://github.com/flowup/knowledge/wiki/Angular-project-setup-guide)
-  - :heavy_check_mark: [RxJS](https://github.com/flowup/knowledge/wiki/Asynchronous-and-reactive-programming#-rxjs)
+  - :heavy_check_mark: [RxJS](https://github.com/flowup/knowledge/wiki/Asynchronous-and-reactive-programming-(Promises,-RxJS)#rxjs)
   - :heavy_check_mark: [state management (NgRx)](https://github.com/flowup/knowledge/wiki/NgRx-(state-management))
   - :wrench: [API clients (REST, GraphQL)]()
   - :wrench: [unit testing]()
