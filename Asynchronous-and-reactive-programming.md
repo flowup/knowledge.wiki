@@ -3,7 +3,7 @@ Client-side programming is asynchronous by nature, as changes to UI state are pr
 - [Promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) (now built into ECMAScript, including `async`/`await` syntax),
 - Observable pattern (more expressive, currently reliant on 3rd party implementations, e.g. [RxJS](https://rxjs-dev.firebaseapp.com/guide/overview)).
 
-# 😇 Promises
+# Promises
 
 ## 📖 Documentation
 - [constructing new Promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/Promise)
@@ -12,7 +12,7 @@ Client-side programming is asynchronous by nature, as changes to UI state are pr
   - [`async`/`await`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 - [Promise synchronization](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all)
 
-# ⏩ RxJS
+# RxJS
 
 ## 📖 Documentation
 - [official docs](https://rxjs-dev.firebaseapp.com/guide/overview)
