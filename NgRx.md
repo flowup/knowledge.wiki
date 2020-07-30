@@ -6,10 +6,13 @@
 
 ![State management lifecycle](https://ngrx.io/generated/images/guide/store/state-management-lifecycle.png)
 
-# Packages
+# 🛠️ Packages
 - [@ngrx/store](https://ngrx.io/guide/store) - core library (store, reducers, actions, selectors)
 - [@ngrx/store-devtools](https://ngrx.io/guide/store-devtools) - integrates with [Redux DevTools browser extension](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
 - [@ngrx/effects](https://ngrx.io/guide/effects) - includes side-effects
 - other options:
   - [@ngrx/router-store](https://ngrx.io/guide/router-store) - synchronizes store with Angular router
   - [@ngrx/entity](https://ngrx.io/guide/entity) - encapsulates normalization of data collections
+
+# 💬 Talks
+- _NgRx effects and web sockets_ by Pavel Tobiáš ([PDF slides](https://github.com/flowup/knowledge/raw/master/talks/websockets-ngrx/slajdy.pdf), [source code](https://github.com/flowup/knowledge/tree/master/talks/websockets-ngrx))
