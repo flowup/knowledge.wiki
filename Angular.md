@@ -21,7 +21,7 @@
 - [interceptors](https://angular.io/guide/http#intercepting-requests-and-responses)
 
 # 🦮 Guides
-- [setting up a new Angular project](https://github.com/flowup/knowledge/wiki/Angular---project-setup-guide)
+- [setting up a new Angular project](https://github.com/flowup/knowledge/wiki/Angular-project-setup-guide)
 
 # ✍️ Articles
 - [_Typed translations in Angular_](https://medium.com/angular-in-depth/angular-typed-translations-29353f0a60bc) by Vojtech Mašek
