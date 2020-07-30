@@ -25,7 +25,6 @@ Client-side programming is asynchronous by nature, as changes to UI state are pr
 
 ## 💬 Talks
 - _You don't need RxJS ... but it f**king helps_ by Pavel Tobiáš ([PDF slides](https://github.com/flowup/knowledge/raw/master/talks/rx-chart/slides.pdf), [source code](https://github.com/flowup/knowledge/tree/master/talks/rx-chart))
-- _NgRx effects and web sockets_ by Pavel Tobiáš ([PDF slides](https://github.com/flowup/knowledge/raw/master/talks/websockets-ngrx/slajdy.pdf), [source code](https://github.com/flowup/knowledge/tree/master/talks/websockets-ngrx))
 
 ## 🔨 Workshops
 - _RxJS operators and observable chain_ by Jan Strapek ([Google slides](https://docs.google.com/presentation/d/1IaUE5zZj3GftqOSByA4im8ckPCocnsJj85HUSv8kbFM/edit#slide=id.p), [PDF](https://github.com/flowup/knowledge/raw/master/workshops/rxjs-operators/slides.pdf))
