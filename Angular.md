@@ -41,7 +41,7 @@
 # 🛠️ Related tech
 
 - [NgRx](https://ngrx.io/) - Redux state management for Angular
-  - more info [here](https://github.com/flowup/knowledge/wiki/NgRx)
+  - more info [here](https://github.com/flowup/knowledge/wiki/NgRx-(state-management))
 - [Angular Universal](https://angular.io/guide/universal) - official server-side rendering implementation
 - [Ionic](https://ionicframework.com/docs) - hybrid mobile development framework
 - [AngularFire](https://github.com/angular/angularfire) - official Angular library for [Firebase](https://firebase.google.com/)
