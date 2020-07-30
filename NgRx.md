@@ -15,4 +15,5 @@
   - [@ngrx/entity](https://ngrx.io/guide/entity) - encapsulates normalization of data collections
 
 # 💬 Talks
+- _Storing router state_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/16xgIcWnM21wdrg0mZ0nYO6NPh1sn8jNjWRW9VfqQNXY/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/router-store/slides.pdf), [repo](https://github.com/vmasek/router-store-demo))
 - _NgRx effects and web sockets_ by Pavel Tobiáš ([PDF slides](https://github.com/flowup/knowledge/raw/master/talks/websockets-ngrx/slajdy.pdf), [source code](https://github.com/flowup/knowledge/tree/master/talks/websockets-ngrx))
