@@ -39,6 +39,7 @@ All workshop materials can be found after workshops [here](https://drive.google.
   - :heavy_check_mark: [state management (NgRx)](https://github.com/flowup/knowledge/wiki/NgRx-(state-management))
   - :wrench: [API clients (REST, GraphQL)]()
   - :wrench: [unit testing]()
+  - :wrench: [Sentry]()
   - :heavy_check_mark: [SSR (Angular Universal)](https://github.com/flowup/knowledge/wiki/Angular-Universal-(SSR))
   - :wrench: [Ionic]()
   - :wrench: [Nx]()
