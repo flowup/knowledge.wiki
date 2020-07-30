@@ -1,18 +1,13 @@
-- **Bootcamp**
-  - [Angular bootcamp (8.-9.7. 2019)](https://github.com/flowup/knowledge/wiki/Angular-bootcamp)
 - FE / Angular
 
   - [Angular](https://github.com/flowup/knowledge/wiki/Angular)
-  - [Kickstart + Project Orchestration](https://github.com/flowup/knowledge/wiki/Angular-Project-Orchestration)
-  - [Prettier](https://github.com/flowup/knowledge/wiki/Prettier)
-  - [Typescript](https://github.com/flowup/knowledge/wiki/Typescript)
-  - [CSS](https://github.com/flowup/knowledge/wiki/CSS-and-styling)
-  - [HTML](https://github.com/flowup/knowledge/wiki/HTML)
-  - [RxJS](https://github.com/flowup/knowledge/wiki/RxJS)
-  - [NgRx](https://github.com/flowup/knowledge/wiki/NgRx)
-  - [Common project modules](https://github.com/flowup/knowledge/wiki/Common-project-modules)
-  - [Code constructions](https://github.com/flowup/knowledge/wiki/Code)
-  - [d3](https://github.com/flowup/knowledge/wiki/d3)
+  - [Project setup](https://github.com/flowup/knowledge/wiki/Angular-project-setup-guide)
+  - [JavaScript](https://github.com/flowup/knowledge/wiki/JavaScript)
+  - [TypeScript](https://github.com/flowup/knowledge/wiki/TypeScript)
+  - [(S)CSS](https://github.com/flowup/knowledge/wiki/Styling-(CSS,-SCSS))
+  - [RxJS](https://github.com/flowup/knowledge/wiki/Asynchronous-and-reactive-programming-(Promises,-RxJS)#rxjs)
+  - [NgRx](https://github.com/flowup/knowledge/wiki/NgRx-(state-management))
+  - [SSR](https://github.com/flowup/knowledge/wiki/Angular-Universal-(SSR))
 
 - Golang
 
@@ -43,3 +38,6 @@
 
 - Internship
   - [FE Requirements](https://github.com/flowup/knowledge/wiki/Frontend-Internship-Requirements)
+
+- Bootcamp
+  - [Angular bootcamp (8.-9.7. 2019)](https://github.com/flowup/knowledge/wiki/Angular-bootcamp)
