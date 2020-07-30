@@ -28,7 +28,8 @@
 - [_Dependency injection in Angular libraries_](https://flowup.cz/en/article/dependency-injection-in-angular-libraries) by Matěj Chalk
 - [_Structural directives in Angular_](https://itnext.io/angular-structural-directives-b54ea21b39a7) by Vojtech Mašek
 
-# Talks
+# 💬 Talks
+- _Angular_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1zyFp0eGFxM5hap0ElPZOmPqVEHNgR9UZ_cuonBxpWhg/edit?usp=sharing))
 - _Angular's providers and dependency injection_ by Jan Strapek ([Google slides](https://docs.google.com/presentation/d/1qxgxD9jBW5nvCHRw9iG8oTLH_jm2hp4BylGGP6MVJdA/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/ng-providers/slides.pdf))
 - _Effectively using change detection and pure pipes in Angular_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1XPvemGSP_adkzJK-htZBj12gDRgpd1aJyAv095iDITU/edit?usp=sharing), [repo](https://github.com/vmasek/ng-beer-pipes))
 - _Typed translations_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1w7L9asrqCZUwXFlxxW6_QrKPqO7GMkV8awWHQCm8yoQ/edit?usp=sharing))
