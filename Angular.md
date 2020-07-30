@@ -12,7 +12,7 @@
 - [components](https://angular.io/guide/architecture-components) & [templates](https://angular.io/guide/template-syntax)
 - [services](https://angular.io/guide/architecture-services) & [dependency injection](https://angular.io/guide/dependency-injection)
 - [routing](https://angular.io/guide/router)
-- observables
+- [observables (RxJS)](https://github.com/flowup/knowledge/wiki/Asynchronous-and-reactive-programming#-rxjs)
 - [pipes](https://angular.io/guide/pipes)
 - [reactive forms](https://angular.io/guide/reactive-forms)
 - [modules](https://angular.io/guide/ngmodules)
