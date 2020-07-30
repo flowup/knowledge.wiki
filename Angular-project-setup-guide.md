@@ -58,7 +58,7 @@ To trigger commands to run on (and potentially block) specific Git operations (e
 
 Here are instructions on setting up some common libraries that you may wish integrate in your project using the Angular CLI.
 
-### [NgRx](https://github.com/flowup/knowledge/wiki/NgRx)
+### [NgRx](https://github.com/flowup/knowledge/wiki/NgRx-(state-management))
 
 ```
 ng add @ngrx/store@latest
