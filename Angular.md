@@ -46,7 +46,7 @@
 - [Ionic](https://ionicframework.com/docs) - hybrid mobile development framework
 - [AngularFire](https://github.com/angular/angularfire) - official Angular library for [Firebase](https://firebase.google.com/)
 - [Sentry](https://sentry.io/for/angular2/) - error monitoring
-- [Apollo client](https://www.apollographql.com/docs/angular/) - GraphQL client (typically in conjunction with [GraphQL Code Generator](https://graphql-code-generator.com/))
+- [Apollo client](https://www.apollographql.com/docs/angular/) - GraphQL client (typically combined with [GraphQL Code Generator](https://graphql-code-generator.com/))
 - [Nx](https://nx.dev/angular) - monorepo tooling
 - [Angular Material](https://material.angular.io/) - Material Design UI library built by Angular team
 - [Formly](https://formly.dev/) - forms library for Angular
