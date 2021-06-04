@@ -101,6 +101,12 @@
   - [ ] observer pattern and reactive programming
   - [ ] flux pattern
 
+## Development process
+
+- [ ] Git flow (commit messages, PRs, feature branch flow)
+- [ ] code review etiquette ([see Google guidelines](https://google.github.io/eng-practices/review/))
+- [ ] working in a Scrum team (standups, estimations, etc.)
+
 ---
 
 # References
