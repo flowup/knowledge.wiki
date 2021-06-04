@@ -83,6 +83,11 @@
 - [ ] subscription (`subscribe`/`async`); dispatching
 - [ ] chaining with other observables
 
+## Apollo Client
+- [ ] GraphQL concepts, GraphQL Playground
+- [ ] GraphQL Code Generator
+- [ ] configuring cache, HTTP middleware
+
 ## Styling
 
 - [ ] CSS basics (common CSS3 selectors and properties)
