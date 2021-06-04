@@ -28,6 +28,12 @@
   - [ ] [Optional Chaining](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html#optional-chaining)
   - [ ] [Nullish Coalescing](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html#nullish-coalescing)
 
+## Unit testing
+
+- [ ] Jest
+- [ ] test-driven development
+- [ ] mocking, etc.
+
 ## Angular
 
 - [ ] project setup and maintenance (Angular CLI, `angular.json`)
