@@ -76,6 +76,11 @@
 - [ ] common observable operators (`map`, `filter`, `switchMap`, `mergeMap`, `combineLatest`, `forkJoin`, `debounceTime`, `withLatestFrom`, `take`, `distinctUntilChanged`, `tap`...)
 - [ ] `Subject`, `ReplaySubject`, `BehaviorSubject`
 
+## Nx
+
+- [ ] Nx CLI
+- [ ] modular architecture, organizing code into libraries
+
 ## NgRx
 
 - [ ] ability to design useful state models
