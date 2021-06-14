@@ -39,6 +39,7 @@
 - _Unlocking the power of GraphQL in Angular_ by Matěj Chalk ([Google slides](https://docs.google.com/presentation/d/1zZSWHUEY1z2kC5F1m6L3BL4_Ojl9IhBrAWEHNWiG3UQ/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/apollo-angular/slides.pdf), [repo](https://github.com/matejchalk/apollo-angular-example))
 - _Structural directives in Angular_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/16OQoThE5qQqfpZt8ZXkkTd37yqc7_A0JPf5j1losaSk/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/ng-structural-directives/slides.pdf), [YouTube video](https://www.youtube.com/watch?v=TBcAXgsVFtM), [repo](https://github.com/vmasek/ng-beer-directives))
 - _Dynamic Angular configuration_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1SLRVl_JooDOEB5ZdrHK4MWVWsB40yQKtPvF-ZAHyjNQ/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/ng-dynamic-config/slides.pdf))
+- _Techniques for lazy loading your JS bundles in Angular_ by Vojtech Mašek ([Google slides](https://docs.google.com/presentation/d/1SpVj5hf6VYb2I9HzxyQCzBuAaW5kNdvaDI6p6ZmecIk/edit?usp=sharing), [PDF](https://github.com/flowup/knowledge/raw/master/talks/lazy-loading/slides.pdf), [YouTube video](https://youtu.be/diYL_mgU_jI?t=6624))
 
 # 🛠️ Related tech
 
