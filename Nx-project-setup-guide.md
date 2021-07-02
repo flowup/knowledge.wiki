@@ -14,21 +14,21 @@
 
 # Customizing workspace configuration
 
-## Set default base branch (if needed)
+## Customize Nx workspace settings (optional)
 
-By default, Nx assunes your default branch is named `master`. If this is not the case (e.g. GitHub now uses `main`), then modify `affected.defaultBase` in `nx.json` accordingly (so that `nx affected` 
- commands work properly).
+1. Change `npmScope` in `nx.json` with your workspace-wide prefix (Nx uses it for TypeScript path aliases in new libraries).
+2. By default, Nx assunes your default branch is named `master`. If this is not the case (e.g. GitHub now uses `main`), then modify `affected.defaultBase` in `nx.json` accordingly (so that `nx affected` commands work properly).
 
-<details>
-  <summary>Expand for instructions to push repository to GitHub</summary>
+   <details>
+     <summary>Expand for instructions to rename `master` to `main` and push repository to GitHub</summary>
 
-  Create empty repository on GitHub and then run (from your project directory):
-  ```sh
-  git remote add origin git@github.com:<owner>/<repo>.git
-  git branch -M main
-  git push -u origin main
-  ```
-</details>
+     Create empty repository on GitHub and then run (from your project directory):
+     ```sh
+     git remote add origin git@github.com:<owner>/<repo>.git
+     git branch -M main
+     git push -u origin main
+     ```
+   </details>
 
 ## Customize Prettier formatting
 
