@@ -33,7 +33,7 @@ To ensure strict type-checking across your entire workspace, add the following f
 ## Customize Nx workspace settings (optional)
 
 1. Change `npmScope` in `nx.json` with your workspace-wide prefix (Nx uses it for TypeScript path aliases in new libraries).
-2. By default, Nx assunes your default branch is named `master`. If this is not the case (e.g. GitHub now uses `main`), then modify `affected.defaultBase` in `nx.json` accordingly (so that `nx affected` commands work properly).
+2. By default, Nx assumes your default branch is named `master`. If this is not the case (e.g. GitHub now uses `main`), then modify `affected.defaultBase` in `nx.json` accordingly (so that `nx affected` commands work properly).
 
    <details>
      <summary>Expand for instructions to rename `master` to `main` and push repository to GitHub</summary>
@@ -98,7 +98,7 @@ To automatically set `OnPush` change detection strategy when generating new Angu
 
 ## Add Git hooks with Husky
 
-If you wish to automatically trigger actions (e.g. format, lint, test) based on Git events (e.g. commit, push), integrating [Husky](https://github.com/typicode/husky) allows you to share that configuration with the rest of your team.
+If you wish to automatically trigger actions (e.g. format, lint, test) based on locally executed Git commands (e.g. commit, push), integrating [Husky](https://github.com/typicode/husky) allows you to share that configuration with the rest of your team.
 
 1. Install Husky with:
    ```sh
@@ -121,6 +121,7 @@ If you wish to automatically trigger actions (e.g. format, lint, test) based on 
   <summary>Expand to see modified instructions if Nx workspace is a sub-directory within Git repo</summary>
 
   Let's say your Git repository places your Nx workspace inside a `Frontend` directory...
+  
   2. Set up `prepare` NPM script to ensure Husky gets installed:
      ```sh
      npm set-script prepare "cd .. && husky install Frontend/.husky"
