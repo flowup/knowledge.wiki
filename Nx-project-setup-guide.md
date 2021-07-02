@@ -14,6 +14,22 @@
 
 # Customizing workspace configuration
 
+## Customize TypeScript compiler defaults
+
+To ensure strict type-checking across your entire workspace, add the following flags to the root `tsconfig.base.json`:
+
+```json
+{
+  // ...
+  "compilerOptions": {
+    // ...
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noPropertyAccessFromIndexSignature": true,
+  },
+}
+```
+
 ## Customize Nx workspace settings (optional)
 
 1. Change `npmScope` in `nx.json` with your workspace-wide prefix (Nx uses it for TypeScript path aliases in new libraries).
@@ -59,3 +75,23 @@
      - Add `changeDetection: ChangeDetectionStrategy.OnPush` to `AppComponent`'s decorator metadata in `apps/<app>/src/app/app.component.ts`.
      - In `apps/<app>-e2e/src/support/commands.ts`, remove `Cypress` namespace declaration and replace `console.log` with `console.info`.
    </details>
+
+> **Tip**: If you intend to organize your workspace using Nx libraries (e.g. to reuse code across multiple apps, publish them to NPM/GPR, or just encourage a more modular architecture), consider using tags (defined in `nx.json`) as the base for dependency graph constraints (defined in root `.eslintrc.json`) - [see Nx docs for more info](https://nx.dev/latest/angular/structure/monorepo-tags).
+
+## Customize Angular schematics
+
+To automatically set `OnPush` change detection strategy when generating new Angular components (and optionally prevent automatically creating `*.component.spec.ts` file), extend the `@nrwl/angular:component` schematic in `angular.json`:
+
+```json
+{
+  // ...
+  "schematics": {
+    // ...
+    "@nrwl/angular:component": {
+      "style": "scss",
+      "changeDetection": "OnPush",
+      "skipTests": true
+    }
+  }
+}
+```
