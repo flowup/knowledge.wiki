@@ -95,3 +95,43 @@ To automatically set `OnPush` change detection strategy when generating new Angu
   }
 }
 ```
+
+## Add Git hooks with Husky
+
+If you wish to automatically trigger actions (e.g. format, lint, test) based on Git events (e.g. commit, push), integrating [Husky](https://github.com/typicode/husky) allows you to share that configuration with the rest of your team.
+
+1. Install Husky with:
+   ```sh
+   npm i -D husky
+   ```
+2. Set up `prepare` NPM script to ensure Husky gets installed:
+   ```sh
+   npm set-script prepare "husky install"
+   npm run prepare
+   ```
+3. Add a husky Git hook:
+   - E.g. to format files and fix lint errors on each commit:
+     ```sh
+     npx husky add .husky/pre-commit "npx nx affected:lint --uncommitted --fix"
+     npx husky add .husky/pre-commit "npx nx format:write --uncommitted"
+     npx husky add .husky/pre-commit "git add ."
+     ```
+
+<details>
+  <summary>Expand to see modified instructions if Nx workspace is a sub-directory within Git repo</summary>
+
+  Let's say your Git repository places your Nx workspace inside a `Frontend` directory...
+  2. Set up `prepare` NPM script to ensure Husky gets installed:
+     ```sh
+     npm set-script prepare "cd .. && husky install Frontend/.husky"
+     npm run prepare
+     ```
+  3. Add a husky Git hook:
+     - E.g. to format files and fix lint errors on each commit:
+       ```sh
+       npx husky add .husky/pre-commit "cd Frontend"
+       npx husky add .husky/pre-commit "npx nx affected:lint --uncommitted --fix"
+       npx husky add .husky/pre-commit "npx nx format:write --uncommitted"
+       npx husky add .husky/pre-commit "git add ."
+       ```
+</details>
