@@ -14,4 +14,48 @@
 
 # Customizing workspace configuration
 
-TODO
+## Set default base branch (if needed)
+
+By default, Nx assunes your default branch is named `master`. If this is not the case (e.g. GitHub now uses `main`), then modify `affected.defaultBase` in `nx.json` accordingly (so that `nx affected` 
+ commands work properly).
+
+<details>
+  <summary>Expand for instructions to push repository to GitHub</summary>
+
+  Create empty repository on GitHub and then run (from your project directory):
+  ```sh
+  git remote add origin git@github.com:<owner>/<repo>.git
+  git branch -M main
+  git push -u origin main
+  ```
+</details>
+
+## Customize Prettier formatting
+
+1. Replace contents of `.prettierrc` with company-standard [.prettierrc](https://github.com/flowup/knowledge/blob/master/.prettierrc).
+2. Apply new formatting rules to workspace files using `npx nx format --all`.
+
+> **Tip**: If you like, you can configure your IDE to automatically format saved files with Prettier ([see instructions for VS Code, WebStorm etc.](https://prettier.io/docs/en/editors.html)).
+
+## Customize ESLint configuration
+
+1. Replace contents of `.eslintrc.json` with company-standard [.eslintrc.json](https://github.com/flowup/knowledge/blob/master/.eslintrc.json).
+2. Remove `overrides` section from `apps/<project>/.eslintrc.json`. It's contents should then look something like:
+   ```json
+   {
+     "extends": ["../../.eslintrc.json"],
+     "ignorePatterns": ["!**/*"]
+   }
+   ```
+3. In root `.eslintrc.json`, replace `"fu"` in prefix rules with your project's prefix (typically 2-3 lowercase characters).
+4. If you're not using NgRx in your project, remove `rules` prefixed by `ngrx/` and remove `"ngrx"` from `plugins` in root `.eslintrc.json`.
+5. Install additional ESLint plugins with `npm i -D eslint-plugin-{functional,rxjs,ngrx}` (skip `eslint-plugin-ngrx` if not applicable - see previous point).
+6. Running `npx nx affected:lint` should now result in new lint errors based on the new rules. Fix these issues to make linter succeed.
+
+   <details>
+     <summary>Expand to see tips on fixing lint errors (for Nx 12)</summary>
+     
+     - Rename `AppComponent`'s selector in `apps/<app>/src/app/app.component.ts` and `apps/<app>/src/index.html` to match your chosen prefix.
+     - Add `changeDetection: ChangeDetectionStrategy.OnPush` to `AppComponent`'s decorator metadata in `apps/<app>/src/app/app.component.ts`.
+     - In `apps/<app>-e2e/src/support/commands.ts`, remove `Cypress` namespace declaration and replace `console.log` with `console.info`.
+   </details>
