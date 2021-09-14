@@ -110,11 +110,10 @@ If you wish to automatically trigger actions (e.g. format, lint, test) based on 
    npm run prepare
    ```
 3. Add a husky Git hook:
-   - E.g. to format files and fix lint errors on each commit:
+   - E.g. to format files on each commit:
      ```sh
-     npx husky add .husky/pre-commit "npx nx affected:lint --uncommitted --fix"
      npx husky add .husky/pre-commit "npx nx format:write --uncommitted"
-     npx husky add .husky/pre-commit "git add ."
+     npx husky add .husky/pre-commit "git add $(git diff --name-only --cached)"
      ```
 
 <details>
@@ -128,11 +127,10 @@ If you wish to automatically trigger actions (e.g. format, lint, test) based on 
      npm run prepare
      ```
   3. Add a husky Git hook:
-     - E.g. to format files and fix lint errors on each commit:
+     - E.g. to format files on each commit:
        ```sh
        npx husky add .husky/pre-commit "cd Frontend"
-       npx husky add .husky/pre-commit "npx nx affected:lint --uncommitted --fix"
        npx husky add .husky/pre-commit "npx nx format:write --uncommitted"
-       npx husky add .husky/pre-commit "git add ."
+       npx husky add .husky/pre-commit "git add $(git diff --name-only --cached)"
        ```
 </details>
