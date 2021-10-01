@@ -113,7 +113,7 @@ If you wish to automatically trigger actions (e.g. format, lint, test) based on 
    - E.g. to format files on each commit:
      ```sh
      npx husky add .husky/pre-commit "npx nx format:write --uncommitted"
-     npx husky add .husky/pre-commit "git add $(git diff --name-only --cached)"
+     npx husky add .husky/pre-commit "git add $(git diff --name-only --cached --diff-filter)"
      ```
 
 <details>
@@ -131,6 +131,6 @@ If you wish to automatically trigger actions (e.g. format, lint, test) based on 
        ```sh
        npx husky add .husky/pre-commit "cd Frontend"
        npx husky add .husky/pre-commit "npx nx format:write --uncommitted"
-       npx husky add .husky/pre-commit "git add $(git diff --name-only --cached)"
+       npx husky add .husky/pre-commit "git add $(git diff --name-only --cached --diff-filter=d)"
        ```
 </details>
