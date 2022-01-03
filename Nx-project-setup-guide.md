@@ -104,7 +104,7 @@ If you wish to automatically trigger actions (e.g. format, lint, test) based on 
    ```
 2. Set up `prepare` NPM script to ensure Husky gets installed:
    ```sh
-   npm set-script prepare "husky install" # is using an older version of NPM, replace npm with npx npm@7
+   npm set-script prepare "husky install" # if your NPM version is older than 7, replace npm with npx npm@7
    npm run prepare
    ```
 3. Add a husky Git hook:
@@ -122,7 +122,7 @@ If you wish to automatically trigger actions (e.g. format, lint, test) based on 
   
   2. Set up `prepare` NPM script to ensure Husky gets installed:
      ```sh
-     npm set-script prepare "cd .. && husky install Frontend/.husky"
+     npm set-script prepare "cd .. && husky install Frontend/.husky" # if your NPM version is older than 7, replace npm with npx npm@7
      npm run prepare
      ```
   3. Add a husky Git hook:
