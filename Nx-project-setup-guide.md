@@ -110,9 +110,9 @@ If you wish to automatically trigger actions (e.g. format, lint, test) based on 
 3. Add a husky Git hook:
    - E.g. to format files on each commit:
      ```sh
-     npx husky add .husky/pre-commit "npx nx format:write --uncommitted"
-     npx husky add .husky/pre-commit "npx nx format:write --files angular.json nx.json tsconfig.base.json"
-     npx husky add .husky/pre-commit "git add $(git diff --name-only --cached --diff-filter=d)"
+     npx husky add .husky/pre-commit 'FILES=$(git diff --name-only --cached --diff-filter=d)'
+     npx husky add .husky/pre-commit 'npx prettier --write $FILES'
+     npx husky add .husky/pre-commit 'git add $FILES'
      ```
 
 <details>
