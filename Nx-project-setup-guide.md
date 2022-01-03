@@ -33,18 +33,7 @@ To ensure strict type-checking across your entire workspace, add the following f
 ## Customize Nx workspace settings (optional)
 
 1. Change `npmScope` in `nx.json` with your workspace-wide prefix (Nx uses it for TypeScript path aliases in new libraries).
-2. By default, Nx assumes your default branch is named `master`. If this is not the case (e.g. GitHub now uses `main`), then modify `affected.defaultBase` in `nx.json` accordingly (so that `nx affected` commands work properly).
-
-   <details>
-     <summary>Expand for instructions to rename `master` to `main` and push repository to GitHub</summary>
-
-     Create empty repository on GitHub and then run (from your project directory):
-     ```sh
-     git remote add origin git@github.com:<owner>/<repo>.git
-     git branch -M main
-     git push -u origin main
-     ```
-   </details>
+2. Nx assumes a name for your default branch. If you wish to use another default branch name, then modify `affected.defaultBase` in `nx.json` accordingly (so that `nx affected` commands work properly).
 
 ## Customize Prettier formatting
 
