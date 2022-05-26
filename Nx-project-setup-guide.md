@@ -61,7 +61,7 @@ To ensure strict type-checking across your entire workspace, add the following f
    ```
 3. In root `.eslintrc.json`, replace `"fu"` in prefix rules with your project's prefix (typically 2-3 lowercase characters).
 4. If you're not using NgRx in your project, remove `rules` prefixed by `ngrx/` and remove `"ngrx"` from `plugins` in root `.eslintrc.json`.
-5. Install additional ESLint plugins with `npm i -D eslint-plugin-{functional,rxjs,import,ngrx,max-params-no-constructor}` (skip `eslint-plugin-ngrx` if not applicable - see previous point).
+5. Install additional ESLint plugins with `npm i -D eslint-plugin-{functional,rxjs,import,ngrx,max-params-no-constructor} eslint-import-resolver-typescript` (skip `eslint-plugin-ngrx` if not applicable - see previous point).
 6. Running `npx nx affected:lint` should now result in new lint errors based on the new rules. Fix these issues to make linter succeed.
 
    <details>
