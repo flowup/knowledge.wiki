@@ -39,7 +39,7 @@ To ensure strict type-checking across your entire workspace, add the following f
 
 1. Replace contents of `.prettierrc` with company-standard [.prettierrc](https://github.com/flowup/knowledge/blob/master/.prettierrc).
 2. Install Prettier plugins with `npm i -D @trivago/prettier-plugin-sort-imports`.
-3. Replace `@fu`-prefix with `npmScope` from `nx.json`.
+3. In `.prettierrc`, replace `@fu`-prefix with `npmScope` from `nx.json`.
 4. Apply new formatting rules to workspace files using `npx nx format --all`.
 
 > **Tip**: If you like, you can configure your IDE to automatically format saved files with Prettier ([see instructions for VS Code, WebStorm etc.](https://prettier.io/docs/en/editors.html)).
