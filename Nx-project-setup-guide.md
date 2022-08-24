@@ -136,9 +136,9 @@ If you wish to automatically trigger actions (e.g. format, lint, test) based on 
      - E.g. to format files on each commit:
        ```sh
        npx husky add .husky/pre-commit "cd Frontend"
-       npx husky add .husky/pre-commit "npx nx format:write --uncommitted"
-       npx husky add .husky/pre-commit "npx nx format:write --files angular.json nx.json tsconfig.base.json"
-       npx husky add .husky/pre-commit "cd .."
-       npx husky add .husky/pre-commit "git add $(git diff --name-only --cached --diff-filter=d)"
+       npx husky add .husky/pre-commit "CHANGED_FILES=$(git diff --name-only --cached --diff-filter=d --relative)"
+       npx husky add .husky/pre-commit "FORMATTED_FILES=$(npx prettier --write --ignore-unknown --no-error-on-unmatched-pattern --list-different $CHANGED_FILES)"
+       npx husky add .husky/pre-commit "echo Formatted files: $FORMATTED_FILES"
+       npx husky add .husky/pre-commit "git add $FORMATTED_FILES"
        ```
 </details>
