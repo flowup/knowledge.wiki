@@ -65,6 +65,18 @@ To ensure strict type-checking across your entire workspace, add the following f
 6. Running `npx nx affected:lint` should now result in new lint errors based on the new rules. Fix these issues to make linter succeed.
 
    <details>
+     <summary>Expand to see tips on fixing lint errors (for Nx 14)</summary>
+     
+     - Rename `AppComponent`'s selector in `apps/<app>/src/app/app.component.ts` and `apps/<app>/src/index.html` to match your chosen prefix.
+     - Add `changeDetection: ChangeDetectionStrategy.OnPush` to `AppComponent`'s decorator metadata in `apps/<app>/src/app/app.component.ts`.
+     - Add `// eslint-disable-next-line import/no-unassigned-import` comment before `import 'zone.js';` in `apps/<app>/src/polyfills.ts`.
+     - Fix `@typescript-eslint/no-confusing-void-expression` error in `.catch`-method in `apps/<app>/src/main.ts` by putting function body in curly braces (`err => { console.error(err); }`).
+     - In `apps/<app>-e2e/src/support/commands.ts`, disable `@typescript-eslint/consistent-type-definitions` rule via comment for line with `Chainable` interface declaration, convert method signatures to function properties, and replace `console.log` with `console.info`.
+     - In `apps/<app>-e2e/src/support/e2e.ts`, disable `import/no-unassigned-import` via comment for line with `import './commands';`.
+     - In `apps/<app>-e2e/.eslintrc.json`, add new item in `overrides` array item for `*.ts` files - `"rules": {  "@typescript-eslint/explicit-function-return-type": "off", "import/no-default-export": "off", "import/no-extraneous-dependencies": "off" }`.
+   </details>
+
+   <details>
      <summary>Expand to see tips on fixing lint errors (for Nx 13)</summary>
      
      - Rename `AppComponent`'s selector in `apps/<app>/src/app/app.component.ts` and `apps/<app>/src/index.html` to match your chosen prefix.
