@@ -1,8 +1,14 @@
+ > # ⚠️ This list is deprecated, please use the copy of [google doc template](https://docs.google.com/document/d/1KfiT7CtxhTZf2Os8_r04FnQZ4ys4_LHhrep9nbxJyi4/edit?usp=sharing). ⚠️
+
+
+***
+
+
 # Minimum Knowledge Gained in Successful FE Internship
 
 ## JavaScript
 
-- [ ] everything listed in [ES2015+ workshop slides](https://github.com/flowup/knowledge/tree/master/talks/es-features)
+- [ ] everything listed in [ES2015+ workshop slides]()
   - [ ] declarations: const/let/var
   - [ ] immutability
   - [ ] template literals
