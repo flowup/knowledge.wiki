@@ -1,4 +1,4 @@
- > # ⚠️ This list is deprecated, please use the copy of [google doc template](https://docs.google.com/document/d/1KfiT7CtxhTZf2Os8_r04FnQZ4ys4_LHhrep9nbxJyi4/edit?usp=sharing). ⚠️
+ > # ⚠️ This list is deprecated, please use the copy of [google doc template](https://docs.google.com/document/d/1KfiT7CtxhTZf2Os8_r04FnQZ4ys4_LHhrep9nbxJyi4/edit?usp=sharing).
 
 
 ***
